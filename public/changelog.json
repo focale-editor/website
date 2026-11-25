@@ -2,6 +2,36 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.0.24",
+      "date": "2026-11-25",
+      "changes": [
+        {
+          "kind": "FIX",
+          "description": "Fixed a bug with path clipping."
+        },
+        {
+          "kind": "FIX",
+          "description": "Fixed a bug with wrong SVG files."
+        },
+        {
+          "kind": "FIX",
+          "description": "Fixed a problem with the Mac App Store not displaying all locales."
+        },
+        {
+          "kind": "FIX",
+          "description": "Fixed some insufficient memory errors that were occurring during panoramerge."
+        },
+        {
+          "kind": "FIX",
+          "description": "Fixed some insufficient memory errors that were occurring with some filters."
+        },
+        {
+          "kind": "FIX",
+          "description": "Now asking the user to reopen the tool if its preview no longer matches the target."
+        }
+      ]
+    },
+    {
       "version": "0.0.23",
       "date": "2026-11-19",
       "changes": [

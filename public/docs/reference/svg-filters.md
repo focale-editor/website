@@ -15,6 +15,8 @@ A filtered element must reference exactly one local `<filter>` through
 | Primitive | Native kind | Supported attributes |
 | --- | --- | --- |
 | `feGaussianBlur` | `blur` | `stdDeviation` (one or two values), `edgeMode="none"` |
+| `feTurbulence` | `turbulence` | One or two base frequencies, seed, 0–8 octaves, fractal noise or turbulence, optional tile stitching |
+| `feDisplacementMap` | `displacement` | `in2`, signed `scale`, independent R/G/B/A selectors for X and Y |
 | `feOffset` | `offset` | `dx`, `dy` |
 | `feFlood` | `flood` | `flood-color` (including `currentColor`), `flood-opacity` |
 | `feColorMatrix` | `matrix` | `type` `matrix` (20 values), `saturate` (0–1), `hueRotate`, `luminanceToAlpha` |
@@ -34,8 +36,7 @@ accept `objectBoundingBox` and `userSpaceOnUse`; the filter region defaults to
 
 Import fails with an explicit error instead of approximating the result for:
 
-* any other primitive, such as lighting, turbulence, morphology, convolution,
-  displacement, tile or image;
+* any other primitive, such as lighting, morphology, convolution, tile or image;
 * `BackgroundImage`, `BackgroundAlpha`, `FillPaint` and `StrokePaint` inputs, unknown
   result names and forward references;
 * unknown attributes (except `class`, `data-*` and `aria-*`), repeated transfer

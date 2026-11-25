@@ -3,8 +3,8 @@
   "references": [
     {
       "file": "focale-format.md",
-      "bytes": 139282,
-      "sha256": "f8a2301416f75b0b53f4f218b592349f8eb76e7e86493c7e10189b3139cff87c"
+      "bytes": 139599,
+      "sha256": "3a2b863128a00eb5ccba2e9888d776d281d41e97a7f3566f464f99cb1f3f10d9"
     },
     {
       "file": "fvector.md",
@@ -13,13 +13,13 @@
     },
     {
       "file": "vectors.md",
-      "bytes": 105793,
-      "sha256": "a59ec86c4278123daaed2d15f27274ba32ab088b6839aaa9114433cc53a0b28e"
+      "bytes": 105816,
+      "sha256": "ec817c055b939db014e9fa892de1e6a8944d8173f6c5a9a2d4d8380e71f77d53"
     },
     {
       "file": "svg-filters.md",
-      "bytes": 3058,
-      "sha256": "3e22423e53cd61e1a994e8645fa859d68f2495b5146b66cd572f7e0056bb42f5"
+      "bytes": 3277,
+      "sha256": "1ca9b6fec32c58672849332c3803aa5307f63c4c174fa94881e4f969ad5032f9"
     },
     {
       "file": "resource-collection.md",

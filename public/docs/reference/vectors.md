@@ -1347,7 +1347,7 @@ preview. Generated ordinary path/group children provide the rendered snapshot.
 They are private to tracing until explicit expansion removes `imageTrace`.
 
 The options object contains exactly `version: 1`, `mode` (`monochrome` or `color`),
-`geometry` (`regions` or `centerlines`), `threshold` (integer 0–255), `colors`
+`geometry` (`regions`, `centerlines` or `variableCenterlines`), `threshold` (integer 0–255), `colors`
 (integer 2–32), `noiseRadius` (integer 0–2), `minimumArea` (integer 1–4096),
 `curveTolerance` (finite 0–0.45), `maximumDimension` (integer 0–1024, zero means
 original pixels), `strokeWidth` (finite 0.1–256), boolean `ignoreWhite`, and

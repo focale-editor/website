@@ -2333,7 +2333,11 @@ are restored). These fields are absent on ordinary new documents.
 Layer `compositing` optionally stores `blendSpace` and `compositeSpace`
 (`document` or `linear`), `clipToBackdrop` and `legacyAlpha`. Missing values use
 ordinary document-space source-over composition. The canonical compositor
-implements nonstandard rules even in an RGB8 sRGB document.
+implements nonstandard rules even in an RGB8 sRGB document. The optional
+`function` names a retained GIMP formula within the selected blend family
+(`grainMerge`, `lchColor`, `hsvHue`, `hsvValue`, `addition`, `subtract`,
+`divide`, `dodge`, `burn` or `linearLight`). Absence uses the ordinary editor
+blend mode. A different selected blend family supersedes the imported formula.
 
 Text layers optionally store `importedRasterAssetId`, `importedRasterSize`
 (`[width, height]`) and `importedRasterContent` (the baseline TextContent JSON).

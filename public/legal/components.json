@@ -259,9 +259,9 @@
     },
     {
       "name": "Sentry Cocoa",
-      "version": "9.34.0",
+      "version": "9.35.0",
       "license": "MIT / BSD-3-Clause / APSL-2.0",
-      "sourceUrl": "https://github.com/getsentry/sentry-cocoa/tree/9.34.0",
+      "sourceUrl": "https://github.com/getsentry/sentry-cocoa/tree/9.35.0",
       "notice": "sentry-cocoa.txt",
       "sha256": "73dc92e27cad67ea745220f2122883da458f350e3124278fd47573011afdb208"
     },
