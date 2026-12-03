@@ -2,6 +2,72 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.0.25",
+      "date": "2026-12-03",
+      "changes": [
+        {
+          "kind": "PERF",
+          "description": "Reduced freeform pen frame times on complex drawings."
+        },
+        {
+          "kind": "PERF",
+          "description": "Reused displayed pixels while tracing selections."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added SVG copying for selected artwork."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added a Crop vector tool."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added artwork color selection, replacement and linking."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added optimized web exports with currentColor support."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added spacing measurements and equal-gap snapping."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added the ability to export images as PDF files."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added the ability to open PDF files as images."
+        },
+        {
+          "kind": "FIX",
+          "description": "Handed off GL contexts around GTK painting on X11."
+        },
+        {
+          "kind": "FIX",
+          "description": "Kept closing X11 renderers alive through presentation."
+        },
+        {
+          "kind": "FIX",
+          "description": "Preserved long linear ramps on OpenGL ES."
+        },
+        {
+          "kind": "FIX",
+          "description": "Preserved multi-selection when dragging paths with Direct Selection."
+        },
+        {
+          "kind": "CHORE",
+          "description": "Updated the SVG export dialog."
+        },
+        {
+          "kind": "CHORE",
+          "description": "Updated the links to ONNX."
+        }
+      ]
+    },
+    {
       "version": "0.0.24",
       "date": "2026-11-25",
       "changes": [

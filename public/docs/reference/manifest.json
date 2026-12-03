@@ -8,13 +8,13 @@
     },
     {
       "file": "fvector.md",
-      "bytes": 12711,
-      "sha256": "295fc622d2d5084ded67ffcc07669a6cf140991809e70a233bafa342445089d5"
+      "bytes": 12334,
+      "sha256": "7ab3ab2c7530eb57d27baf27be1ab0278ffd1a8b72997ee01fe1427b57e0d8d4"
     },
     {
       "file": "vectors.md",
-      "bytes": 105816,
-      "sha256": "ec817c055b939db014e9fa892de1e6a8944d8173f6c5a9a2d4d8380e71f77d53"
+      "bytes": 70908,
+      "sha256": "ae0d2d94c5083f6550f4bedb54740635e3931edb7b6c7592d2a0af7ef2c469ed"
     },
     {
       "file": "svg-filters.md",

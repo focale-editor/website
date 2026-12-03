@@ -40,8 +40,8 @@ represented by a supported model can be lost when the document is saved.
 | `aiOrigin` | object, optional | Retained Illustrator bytes and native-editing provenance. |
 
 The optional origin records do not replace `scene`. The scene holds the current
-editable artwork. See [retained SVG](vectors.md#retained-svg-source-unreleased-version-1),
-[PDF](vectors.md#pdf-interchange-and-shared-graphics-unreleased-version-1) and
+editable artwork. See [retained SVG](vectors.md#retained-svg-source),
+[PDF](vectors.md#pdf-interchange-and-shared-graphics) and
 [Illustrator](vectors.md#retained-illustrator-source) for origin schemas.
 
 ## Scene record
@@ -114,13 +114,13 @@ The following optional object families are specified in the companion reference:
 
 | Fields | Detailed schema |
 | --- | --- |
-| `paintStack`, `style`, `stylePatterns`, `filters` | [Ordered paints](vectors.md#ordered-object-paints-unpublished-version-1), [filter stacks](vectors.md#editable-filter-stacks-and-common-output) and [SVG filter graphs](svg-filters.md) |
-| `widthProfile`, `brush` | [Variable-width strokes](vectors.md#retained-variable-width-strokes-unreleased-version-1) and [vector brushes](vectors.md#retained-vector-brushes-unreleased-versions-1-and-2) |
-| `symbolId`, `symbolOverrides`, `graphicStyleId` | [Symbols](vectors.md#document-symbols-unpublished-version-1) and [graphic styles](vectors.md#linked-document-graphic-styles-unpublished-version-1) |
-| `livePaint`, `blend`, `repeat`, `geometryEffects`, `mesh` | [Live Paint](vectors.md#retained-live-paint-unreleased-versions-1-and-2), [blends](vectors.md#retained-object-blends-unpublished-version-1), [repeats](vectors.md#retained-object-repeats-unpublished-version-1), [effects](vectors.md#retained-geometry-effects-unpublished-version-1) and [meshes](vectors.md#authored-gradient-mesh-grids-unpublished-version-1) |
-| `mask`, `softMask`, `filterMask`, mask settings, `adjustment` | [Common editable artwork](vectors.md#common-editable-artwork-unreleased-version-1) |
-| Text frames, linked styles and path bindings | [Text frames](vectors.md#linked-text-frames-unpublished-version-1), [text styles](vectors.md#named-text-styles-unpublished-version-1) and [text paths](vectors.md#editable-text-path-sources-unpublished-version-1) |
-| Glyph placement, `glyphProgram`, `deferredPdf`, overprint fields | [PDF graphics](vectors.md#pdf-interchange-and-shared-graphics-unreleased-version-1) and [printing inks](vectors.md#named-printing-inks-unpublished-version-1) |
+| `paintStack`, `style`, `stylePatterns`, `filters` | [Ordered paints](vectors.md#ordered-object-paints), [filter stacks](vectors.md#editable-filter-stacks-and-common-output) and [SVG filter graphs](svg-filters.md) |
+| `widthProfile`, `brush` | [Variable-width strokes](vectors.md#retained-variable-width-strokes) and [vector brushes](vectors.md#retained-vector-brushes) |
+| `symbolId`, `symbolOverrides`, `graphicStyleId` | [Symbols](vectors.md#document-symbols) and [graphic styles](vectors.md#linked-document-graphic-styles) |
+| `livePaint`, `blend`, `repeat`, `geometryEffects`, `mesh` | [Live Paint](vectors.md#retained-live-paint), [blends](vectors.md#retained-object-blends), [repeats](vectors.md#retained-object-repeats), [effects](vectors.md#retained-geometry-effects) and [meshes](vectors.md#authored-gradient-mesh-grids) |
+| `mask`, `softMask`, `filterMask`, mask settings, `adjustment` | [Common editable artwork](vectors.md#common-editable-artwork) |
+| Text frames, wrapping, linked styles and path bindings | [Text frames](vectors.md#linked-text-frames), [wrapping](vectors.md#text-wrapping), [text styles](vectors.md#named-text-styles) and [text paths](vectors.md#editable-text-path-sources) |
+| Glyph placement, `glyphProgram`, `deferredPdf`, overprint fields | [PDF graphics](vectors.md#pdf-interchange-and-shared-graphics) and [printing inks](vectors.md#named-printing-inks) |
 
 ## Binary resources and portability
 
@@ -135,7 +135,7 @@ bytes, embedded fonts, ICC profiles and embedded pattern payloads. Nested projec
 are opaque byte payloads with their own envelopes and resource tables. Every
 declared resource must be consumed by a recognized field. Missing resources,
 incorrect hashes or lengths, extra record fields and unused entries are rejected.
-See [shared binary resources](vectors.md#shared-binary-resources-unpublished-version-1)
+See [shared binary resources](vectors.md#shared-binary-resources)
 for the complete field list and per-field bounds.
 
 Equal payloads can share one resource without merging the identities of their
