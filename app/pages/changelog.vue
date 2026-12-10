@@ -2,9 +2,19 @@
 import catalogue from '../../public/changelog.json'
 import { readChangelog } from '~/utils/changelog'
 
-const { t } = useI18n()
+const { t, locale } = useI18n()
 const localePath = useLocalePath()
-const releases = readChangelog(catalogue)
+const changes = readChangelog(catalogue)
+const loadNotes = import.meta.glob<Record<string, string>>('../../i18n/release-notes/*.json', { import: 'default' })
+const { data: notes } = await useAsyncData(() => `release-notes-${locale.value}`, async () => {
+  const load = loadNotes[`../../i18n/release-notes/${locale.value}.json`]
+  return load ? await load() : {}
+})
+const releases = computed(() => changes.map(release => ({
+  ...release,
+  changes: release.changes.map(change => ({ ...change, description: notes.value?.[change.description] ?? change.description })),
+})))
+const hasOriginalNotes = computed(() => changes.some(release => release.changes.some(change => !notes.value?.[change.description])))
 
 usePageSeo(() => ({ title: t('changelog.title'), description: t('changelog.description') }))
 </script>
@@ -22,7 +32,10 @@ usePageSeo(() => ({ title: t('changelog.title'), description: t('changelog.descr
     </header>
 
     <template v-if="releases.length">
-      <p class="changelog-language">
+      <p
+        v-if="hasOriginalNotes"
+        class="changelog-language"
+      >
         {{ t('changelog.originalLanguage') }}
       </p>
       <ChangelogHistory :releases="releases" />

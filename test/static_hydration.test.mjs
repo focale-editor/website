@@ -1,15 +1,15 @@
 import assert from 'node:assert/strict'
-import {readFile} from 'node:fs/promises'
-import {webcrypto} from 'node:crypto'
-import {fileURLToPath} from 'node:url'
-import {resolve} from 'node:path'
+import { readFile } from 'node:fs/promises'
+import { webcrypto } from 'node:crypto'
+import { fileURLToPath } from 'node:url'
+import { resolve } from 'node:path'
 import test from 'node:test'
 import vm from 'node:vm'
-import {JSDOM, VirtualConsole} from 'jsdom'
+import { JSDOM, VirtualConsole } from 'jsdom'
 
 const output = resolve(process.env.FOCALE_OUTPUT || fileURLToPath(new URL('../.output/public', import.meta.url)))
 const origin = 'https://focale-editor.app'
-const locales = ['en', 'fr', 'es', 'it', 'pt', 'de']
+const locales = ['en', 'fr', 'es', 'it', 'pt', 'de', 'pl', 'ru', 'ja', 'zh-Hans', 'zh-Hant']
 
 async function source(url) {
   const { pathname } = new URL(url)
@@ -285,6 +285,11 @@ for (const locale of locales) {
     const route = `${path}changelog`
     const translations = JSON.parse(await readFile(new URL(`../i18n/locales/${locale}.json`, import.meta.url), 'utf8'))
     const catalogue = JSON.parse(await source(`${origin}/changelog.json`))
+    const translationsFile = new URL(`../i18n/release-notes/${locale}.json`, import.meta.url)
+    const notes = await readFile(translationsFile, 'utf8').then(JSON.parse).catch((error) => {
+      if (error.code === 'ENOENT') return {}
+      throw error
+    })
     const dom = new JSDOM(await source(`${origin}${route}`))
     try {
       const document = dom.window.document
@@ -298,7 +303,7 @@ for (const locale of locales) {
       for (const release of catalogue.releases) {
         const article = document.getElementById(`v${release.version}`)
         assert.equal(article?.querySelector('time')?.dateTime, release.date)
-        assert.deepEqual([...article.querySelectorAll('.release-changes li span')].map(item => item.textContent), release.changes.map(change => change.description))
+        assert.deepEqual([...article.querySelectorAll('.release-changes li span')].map(item => item.textContent), release.changes.map(change => notes[change.description] ?? change.description))
         assert.equal(article.querySelectorAll('script, img').length, 0, 'notes cannot inject HTML')
       }
     }
@@ -364,6 +369,12 @@ for (const locale of locales) {
     finally {
       dom.window.close()
     }
+  })
+}
+
+for (const [language, script] of [['zh-CN', 'zh-Hans'], ['zh-TW', 'zh-Hant'], ['zh-Hans-HK', 'zh-Hans']]) {
+  test(`redirects the ${language} browser to the ${script} site`, async () => {
+    await hydrate({ language, expectedLocale: script, expectedPath: `/${script}` })
   })
 }
 

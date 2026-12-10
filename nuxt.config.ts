@@ -83,9 +83,7 @@ export default defineNuxtConfig({
       'Inter': [400, 500, 600],
       'JetBrains Mono': [400, 500],
     },
-    // Every locale the site ships is Latin-scripted, so the Cyrillic, Greek and
-    // Vietnamese subsets would be pure download weight.
-    subsets: ['latin', 'latin-ext'],
+    subsets: ['latin', 'latin-ext', 'cyrillic'],
     display: 'swap',
     download: true,
     preload: true,
@@ -101,6 +99,11 @@ export default defineNuxtConfig({
       { code: 'it', language: 'it-IT', name: 'Italiano', file: 'it.json', dir: 'ltr' },
       { code: 'pt', language: 'pt-BR', name: 'Português', file: 'pt.json', dir: 'ltr' },
       { code: 'de', language: 'de-DE', name: 'Deutsch', file: 'de.json', dir: 'ltr' },
+      { code: 'pl', language: 'pl-PL', name: 'Polski', file: 'pl.json', dir: 'ltr' },
+      { code: 'ru', language: 'ru-RU', name: 'Русский', file: 'ru.json', dir: 'ltr' },
+      { code: 'ja', language: 'ja-JP', name: '日本語', file: 'ja.json', dir: 'ltr' },
+      { code: 'zh-Hans', language: 'zh-Hans', name: '简体中文', file: 'zh-Hans.json', dir: 'ltr' },
+      { code: 'zh-Hant', language: 'zh-Hant', name: '繁體中文', file: 'zh-Hant.json', dir: 'ltr' },
     ],
     defaultDirection: 'ltr',
     baseUrl: 'https://focale-editor.app',

@@ -1,0 +1,3219 @@
+{
+  "meta": {
+    "home": {
+      "title": "Zaawansowany edytor obrazów działający lokalnie",
+      "description": "Focale to edytor zdjęć i grafiki wektorowej na Linuksa, Windows i macOS, dostępny również w przeglądarce. Oferuje warstwy, maski, odwracalne korekty, edytowalne obiekty wektorowe, filtry i efekty warstw oraz obsługę plików programu Photoshop, SVG i PDF."
+    }
+  },
+  "common": {
+    "skipToContent": "Przejdź do treści"
+  },
+  "nav": {
+    "home": "Focale — wróć na stronę główną",
+    "homePage": "Home",
+    "contribute": "Wesprzyj projekt",
+    "primary": "Nawigacja główna",
+    "secondary": "Stopka",
+    "features": "Funkcje",
+    "preview": "Podgląd",
+    "language": "Język",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "badge": "Edytor zdjęć i grafiki wektorowej",
+    "title": "Retuszuj, komponuj i twórz",
+    "titleAccent": "z dbałością o szczegóły.",
+    "subtitle": "Retuszuj zdjęcia, układaj wielowarstwowe kompozycje i rysuj ilustracje wektorowe w jednej aplikacji działającej na Twoim urządzeniu. Otwórz obok siebie zdjęcie i ilustrację, by swobodnie pracować nad jednym i drugim.",
+    "platformsLabel": "Dostępny na"
+  },
+  "webEdition": {
+    "name": "Focale Web",
+    "action": "Otwórz Focale Web",
+    "title": "Focale w przeglądarce",
+    "description": "Edytuj zdjęcia i projektuj grafikę wektorową bez instalowania aplikacji. Dokumenty są przetwarzane na Twoim urządzeniu.",
+    "saveHint": "Zapisz lub wyeksportuj dokument, aby pobrać jego kopię. Dostępne funkcje zależą od przeglądarki.",
+    "discover": "Poznaj wersję przeglądarkową"
+  },
+  "principles": {
+    "advanced": {
+      "title": "Zaawansowane narzędzia edycji",
+      "description": "Wywołuj pliki RAW, pracuj z warstwami, maskami i obiektami inteligentnymi, stosuj odwracalne korekty i automatyzuj czynności. Na każdym etapie możesz wrócić do wcześniejszych decyzji."
+    },
+    "crossPlatform": {
+      "title": "Na komputerze i w przeglądarce",
+      "description": "Używaj Focale w systemie Linux, Windows lub macOS albo otwórz wersję przeglądarkową bez instalowania aplikacji."
+    },
+    "photoshop": {
+      "title": "Zgodność z formatami programu Photoshop",
+      "description": "Zabierz ze sobą swoje projekty i biblioteki. Focale otwiera dokumenty PSD, pędzle ABR, desenie PAT oraz kształty własne CSH."
+    }
+  },
+  "origins": {
+    "title": "Jak powstał Focale",
+    "need": "Potrzebowałem wygodnego, zaawansowanego edytora, w którym mógłbym obrabiać zdjęcia lokalnie w Linuksie. Nie znalazłem programu pasującego do mojego sposobu pracy.",
+    "alternatives": "Wypróbowałem kilka narzędzi. KolourPaint był dla mnie za prosty, Krita skupiała się na rysowaniu, a Photopea była przede wszystkim aplikacją internetową z reklamami. Z kolei przyzwyczajenie się do obsługi GIMP-a przychodziło mi z trudem.",
+    "linux": "Photoshop i Affinity nie miały wersji dla Linuksa. Żeby z nich korzystać, musiałbym uruchamiać Photoshopa na maszynie wirtualnej albo Affinity przez Wine.",
+    "vision": "Zacząłem więc pisać edytor, którego mi brakowało. Focale powstał na Linuksie, a dziś rozwijam go również na Windows i macOS. Nadal zależy mi na zaawansowanych narzędziach, znajomym interfejsie i zdjęciach, które zostają na Twoim komputerze."
+  },
+  "preview": {
+    "eyebrow": "Zajrzyj do edytora",
+    "title": "Nowoczesny edytor z przejrzystym, znajomym interfejsem.",
+    "description": "Pasek menu, karty dokumentów, pasek narzędzi, panele warstw i historii — Focale ma układ znany z innych edytorów grafiki, więc możesz od razu zacząć pracę.",
+    "tag": "Wersja rozwojowa",
+    "caption": "Zrzuty ekranu z wersji rozwojowej. Wygląd interfejsu nadal się zmienia.",
+    "notes": {
+      "menus": "Klasyczny pasek menu i skróty klawiaturowe tam, gdzie ich szukasz.",
+      "panels": "Warstwy, kanały, ścieżki, historia i próbki kolorów w dokowanych panelach.",
+      "canvas": "Przybliżaj obraz pod kursorem i przesuwaj płótno za pomocą gładzika."
+    },
+    "carouselLabel": "Zrzuty ekranu z edytora Focale",
+    "carouselRole": "karuzela",
+    "slideRole": "slajd",
+    "interfaceTheme": "Motyw interfejsu",
+    "chooseView": "Wybierz widok",
+    "previous": "Poprzedni zrzut ekranu",
+    "next": "Następny zrzut ekranu",
+    "slidePosition": "Zrzut ekranu {current} z {total}",
+    "slideStatus": "{title}. Zrzut ekranu {current} z {total}. Motyw: {theme}.",
+    "themes": {
+      "dark": "Ciemny",
+      "light": "Światło"
+    },
+    "slides": {
+      "editor": {
+        "title": "Edytor",
+        "alt": "Pejzaż z zorzą polarną w Focale. Obok obrazu widać panel warstw, maskę warstwy i jej ustawienia."
+      },
+      "photo": {
+        "title": "Zdjęcie",
+        "alt": "Zdjęcie portu w Riomaggiore w Focale z warstwami dopasowania, ustawieniami intensywności kolorów i punktowym pędzlem korygującym."
+      },
+      "curves": {
+        "title": "Krzywe",
+        "alt": "Korekcja krzywych w Focale z podglądem obrazu i punktami kontrolnymi."
+      },
+      "typography": {
+        "title": "Ilustracja wektorowa",
+        "alt": "Plakat „Zaćmienie” w edytorze wektorowym Focale. Widać edytowalny tekst i kształty, listę obiektów i ustawienia typograficzne."
+      },
+      "brushes": {
+        "title": "Pędzle",
+        "alt": "Obraz letniego ogrodu w Focale z narzędziem Pędzel, jego ustawieniami i panelem Pędzle."
+      },
+      "home": {
+        "title": "Home",
+        "alt": "Ekran główny Focale z opcjami utworzenia dokumentu, otwarcia pliku i listą ostatnich dokumentów."
+      }
+    }
+  },
+  "features": {
+    "eyebrow": "Funkcje",
+    "title": "Od retuszu zdjęć po ilustrację wektorową.",
+    "description": "Wszystkie poniższe funkcje możesz już wypróbować w wersji alfa. Focale jest młodym projektem. Każde wydanie przynosi poprawki i zwiększa stabilność programu.",
+    "items": {
+      "localFirst": {
+        "title": "Przetwarzanie na Twoim urządzeniu",
+        "description": "Dokumenty są przetwarzane na Twoim urządzeniu zarówno w aplikacji, jak i w przeglądarce. Zdjęcia i ilustracje pozostają u Ciebie."
+      },
+      "layers": {
+        "title": "Warstwy i grupy",
+        "description": "Łącz warstwy rastrowe, tekstowe, kształtów, wypełnienia i dopasowania. Twórz zagnieżdżone grupy i maski przycinające, zmieniaj kolejność przez przeciąganie i korzystaj z trybów mieszania, blokad oraz miniatur aktualizowanych na bieżąco."
+      },
+      "nonDestructive": {
+        "title": "Odwracalne korekty",
+        "description": "Poziomy, krzywe, ekspozycja, balans kolorów i tablice LUT. Zestawiaj obsługiwane korekty w edytowalnych stosach lub na warstwach dopasowania, zachowując oryginalne piksele."
+      },
+      "smartObjects": {
+        "title": "Obiekty inteligentne i filtry",
+        "description": "Osadzaj pliki lub umieszczaj je jako łącza, edytuj ich zawartość i stosuj odwracalne przekształcenia oraz filtry. W razie potrzeby odśwież plik źródłowy lub utwórz niezależną kopię."
+      },
+      "raw": {
+        "title": "Wywoływanie plików RAW",
+        "description": "W osobnej przestrzeni roboczej ustaw balans bieli, ekspozycję i krzywe, zredukuj szum, skoryguj wady obiektywu i dopracuj wybrane obszary. Te same narzędzia są dostępne dla warstw w filtrze Camera Raw."
+      },
+      "photoMerge": {
+        "title": "Panoramy i obrazy HDR",
+        "description": "Złóż panoramę z kilku ujęć lub połącz ekspozycje w obraz HDR. Wynik otworzy się jako nowy dokument, a każde zdjęcie panoramy pozostanie na osobnej warstwie z edytowalną maską."
+      },
+      "colorManagement": {
+        "title": "Kolor i wysoka precyzja",
+        "description": "Pracuj z dokumentami RGB i CMYK o głębi 8, 16 lub 32 bitów na kanał. Przypisuj profile ICC i konwertuj między nimi. Projekty Focale zachowują dane rastrowe w pierwotnym trybie kolorów i z pierwotną precyzją."
+      },
+      "tools": {
+        "title": "Malowanie i retusz",
+        "description": "Korzystaj z konfigurowalnych pędzli, pędzla mieszającego, gumek, stempli, pędzli korygujących, łatki i przesuwania z uwzględnieniem zawartości obrazu. Dopracuj efekt kadrowaniem, przekształceniami, gradientem, rozjaśnianiem i przyciemnianiem."
+      },
+      "masks": {
+        "title": "Zaznaczenia i maski",
+        "description": "Wybieraj między lassem odręcznym, wielokątnym i magnetycznym, różdżką, szybkim zaznaczaniem i pędzlem zaznaczenia. Łącz zaznaczenia i dopracowuj widoczne obszary za pomocą masek malowanych pędzlem lub masek wektorowych."
+      },
+      "vector": {
+        "title": "Przestrzeń do grafiki wektorowej",
+        "description": "Twórz ilustracje, znaki graficzne i plakaty z edytowalnych obiektów na obszarach roboczych. Otwieraj obok siebie dokumenty zdjęciowe i wektorowe, a grafikę wektorową zapisuj w projektach .fvector."
+      },
+      "filters": {
+        "title": "Filtry i galeria filtrów",
+        "description": "Rozmywaj, zniekształcaj, wyostrzaj, dodawaj szum i efekty artystyczne. Korzystaj z podglądu i cofania zmian. Łącz efekty w galerii i układaj obsługiwane filtry inteligentne w edytowalne stosy."
+      },
+      "layerEffects": {
+        "title": "Efekty i style warstw",
+        "description": "Stosuj fazowanie, obrysy, cienie, blaski, satynę i nakładanie koloru, gradientu lub desenia. Zapisuj zestawy efektów jako style Focale, a biblioteki ASL programu Photoshop importuj i eksportuj."
+      },
+      "presets": {
+        "title": "Biblioteki ustawień predefiniowanych",
+        "description": "Przechowuj pędzle, desenie, kształty, style, próbki kolorów, gradienty, krzywe i kontury w bibliotekach do wielokrotnego użytku. Możesz też importować biblioteki programu Photoshop w formatach ABR, PAT, CSH, ASL, ACO, GRD i ACV."
+      },
+      "automation": {
+        "title": "Akcje i przetwarzanie wsadowe",
+        "description": "Nagrywaj i odtwarzaj sekwencje operacji, a następnie udostępniaj je jako pliki .faction. Przetwarzaj folder lub otwarte dokumenty, dobierając opcje eksportu i sposób nadawania nazw plikom."
+      },
+      "animation": {
+        "title": "Edycja animowanych GIF-ów",
+        "description": "Otwórz plik GIF jako zestaw edytowalnych klatek, dostosuj ich czas wyświetlania i widoczność, a następnie obejrzyj zapętlony podgląd. Zachowaj animację w projekcie .focale i wyeksportuj ją jako GIF."
+      },
+      "workspaces": {
+        "title": "Przestrzeń robocza po Twojemu",
+        "description": "Dokuj i grupuj panele lub przenoś je do osobnych okien. Zapisz własny układ, odszukaj polecenie w wyszukiwarce i przypisz mu wygodny skrót klawiaturowy."
+      },
+      "formats": {
+        "title": "Otwieraj, edytuj i eksportuj",
+        "description": "Otwieraj obrazy, wielowarstwowe pliki PSD, PSB i XCF oraz edytowalną grafikę SVG, SVGZ, PDF i pliki AI zgodne z PDF. Zachowaj projekt w formacie .focale lub .fvector, a gotową pracę wyeksportuj do Internetu lub do druku, korzystając z funkcji obsługiwanych przez dany format."
+      },
+      "recovery": {
+        "title": "Autozapis i odzyskiwanie dokumentów",
+        "description": "Migawki są zapisywane oddzielnie od Twojego pliku. Odzyskany dokument otwiera się jako niezapisany, dzięki czemu przypadkowo nie nadpiszesz oryginału."
+      },
+      "vectorDrawing": {
+        "title": "Ścieżki, kształty i kolor",
+        "description": "Rysuj piórem, edytuj punkty kontrolne i łącz kształty narzędziem do ich budowania. Zmieniaj szerokość obrysów, korzystaj z pędzli wektorowych i malowania interaktywnego lub twórz płynne przejścia kolorów na siatkach gradientowych."
+      },
+      "vectorTypography": {
+        "title": "Typografia w projektach",
+        "description": "Poprowadź tekst przez połączone ramki, wzdłuż ścieżki lub wewnątrz kształtu. Używaj ponownie stylów znakowych i akapitowych. Gdy projekt tego wymaga, zamień tekst na edytowalne krzywe."
+      },
+      "vectorResources": {
+        "title": "Grafika wektorowa do wielokrotnego użytku",
+        "description": "Zmień symbol, by od razu uaktualnić wszystkie jego wystąpienia. Wykorzystuj wspólne nazwane kolory i style graficzne. Z edytowalnych obiektów twórz przejścia oraz powtórzenia w siatce, promieniste i lustrzane."
+      }
+    },
+    "showLess": "Pokaż mniej funkcji",
+    "showMore": "Więcej funkcji"
+  },
+  "footer": {
+    "tagline": "Zaawansowany edytor zdjęć i grafiki wektorowej działający lokalnie w systemach Linux, Windows i macOS oraz w przeglądarce.",
+    "copyright": "Copyright © {year} Hugo Delaunay. Wszelkie prawa zastrzeżone.",
+    "madeIn": "Stworzone w Europie",
+    "sections": {
+      "product": "Produkt",
+      "openSource": "Otwarty kod źródłowy"
+    }
+  },
+  "social": {
+    "title": "Obserwuj projekt",
+    "description": "Postępy prac, wskazówki i kulisy powstawania Focale znajdziesz na Pixels in Progress.",
+    "footer": "Obserwuj",
+    "label": "Pixels in Progress w serwisie {network}"
+  },
+  "error": {
+    "notFound": {
+      "title": "Ta strona nie istnieje.",
+      "description": "Odnośnik mógł się zmienić albo strona jeszcze nie powstała. Witryna rozwija się wraz z edytorem."
+    },
+    "unexpected": {
+      "title": "Coś poszło nie tak.",
+      "description": "Nie udało się wyświetlić strony. Spróbuj ją odświeżyć. Jeśli to nie pomoże, problem leży po naszej stronie."
+    },
+    "backHome": "Wróć na stronę główną"
+  },
+  "downloads": {
+    "eyebrow": "Windows, macOS i Linux",
+    "title": "Pobierz Focale",
+    "available": "Dostępna wersja {version}",
+    "release": "Dostępna jest wersja {version}. Zobacz, co się zmieniło: {notes}.",
+    "releaseNotes": "informacje o wydaniu",
+    "toggle": "Pobierz",
+    "optionsFor": "Opcje pobierania dla systemu {platform}",
+    "downloadFor": "Pobierz dla systemu {platform}",
+    "installer": "Instalator {format}",
+    "archive": "Archiwum {format}",
+    "installerHint": "Pobierz plik i otwórz go, aby zainstalować Focale.",
+    "storeHint": "Instalacją i aktualizacjami zajmuje się {store}.",
+    "snapHint": "Otwiera stronę Focale w Snap Store.",
+    "archiveHint": "Pobierz archiwum i wykonaj kroki opisane w instrukcji instalacji.",
+    "unsignedPreview": "Ta wersja nie jest jeszcze podpisana publicznym certyfikatem.",
+    "soon": "Wkrótce",
+    "storeSoon": "Aplikacja nie jest jeszcze dostępna w sklepie.",
+    "flatpakHint": "Otwiera instalację w centrum oprogramowania, które później zajmuje się aktualizacjami.",
+    "oneCommand": "Instalacja jednym poleceniem",
+    "oneCommandHint": "Pobiera najnowszą wersję i instaluje ją w Twoim katalogu domowym.",
+    "copyCommand": "Kopiuj polecenie",
+    "commandCopied": "Skopiowano polecenie",
+    "autoUpdateTitle": "Automatyczne aktualizacje",
+    "autoUpdate": "Po instalacji Focale powiadomi Cię o nowych wersjach, gdy tylko się ukażą.",
+    "installHint": "Przed zainstalowaniem nowej wersji zapisz projekty i zamknij Focale.",
+    "loading": "Wczytywanie plików do pobrania…",
+    "unavailable": "Odnośniki do pobierania są chwilowo niedostępne. Nadal możesz pobrać Focale z serwisu GitHub.",
+    "browseReleases": "Zobacz wydania w serwisie GitHub",
+    "archiveInstructionsTitle": "Instalacja z archiwum ZIP",
+    "archiveExtract": "Pobierz archiwum ZIP i rozpakuj całą jego zawartość do jednego folderu.",
+    "archiveRun": "Otwórz terminal w rozpakowanym folderze i wykonaj polecenie:",
+    "linuxRequirements": "Działa w aktualnych dystrybucjach Linuksa udostępniających GTK 3.",
+    "terminalStep": "Otwórz terminal, skopiuj poniższe polecenie i wykonaj je:",
+    "commandCopyError": "Nie udało się skopiować polecenia. Zaznacz je i skopiuj ręcznie.",
+    "close": "Zamknij"
+  },
+  "docs": {
+    "title": "Dokumentacja",
+    "overview": "Przegląd",
+    "navigation": "Nawigacja po dokumentacji",
+    "description": "Poradniki krok po kroku, objaśnienia i dokumentacja techniczna Focale, edytora zdjęć i grafiki wektorowej działającego na Twoim urządzeniu.",
+    "licenses": {
+      "title": "Licencje i podziękowania",
+      "description": "Biblioteki, modele i dane wykorzystywane przez Focale.",
+      "rightsTitle": "Twoje prawa",
+      "rights": "Focale zawiera zastrzeżony kod aplikacji oraz komponenty innych autorów. Każdy komponent zachowuje własną licencję i wynikające z niej prawa, w tym prawo do modyfikacji i inżynierii wstecznej w celu debugowania zmian w komponentach objętych LGPL.",
+      "offlineTitle": "Dostępne bez połączenia z Internetem",
+      "offline": "Otwórz O programie Focale → Licencje, aby przeszukać informacje dołączone do zainstalowanej wersji. Treść licencji i adresy kodu źródłowego są dostępne bez połączenia z siecią.",
+      "dataTitle": "Profile obiektywów i dane językowe",
+      "data": "Bazę obiektywów Lensfun przekształcono w zwarty katalog JSON, wybierając pola i ujednolicając wpisy. Opracowanie zachowuje licencję CC BY-SA 3.0 i informacje o autorach Lensfun. Wzorce dzielenia wyrazów, dane Unicode i model wykrywania twarzy zachowują własne informacje licencyjne.",
+      "catalogueTitle": "Pozostałe informacje o komponentach",
+      "catalogueDescription": "Ten katalog obejmuje biblioteki natywne i dołączone dane. Pełny zestaw informacji dla danej wersji, w tym dla pakietów Flutter i Dart, znajduje się w zainstalowanej aplikacji."
+    },
+    "sources": {
+      "title": "Kod źródłowy innych autorów",
+      "description": "Pobierz odpowiedni kod źródłowy i ponownie skompiluj wymienne biblioteki natywne.",
+      "downloadTitle": "Znajdź swoją wersję",
+      "download": "Przycisk Kod źródłowy tej wersji w oknie O programie → Licencje otwiera odpowiednie archiwum. Możesz je także znaleźć wśród plików danego publicznego wydania. Dopasuj zarówno wersję, jak i numer kompilacji. Najnowszy kod z repozytorium biblioteki może się różnić.",
+      "releases": "Przeglądaj opublikowane wydania",
+      "contentsTitle": "Zawartość archiwum",
+      "contents": "Archiwum zawiera dokładne wersje publicznych pakietów RawKit, ImcodecNative i dbus, archiwa źródeł kodeków, poprawki stosowane przez przepisy kompilacji, informacje licencyjne i instrukcje ponownej kompilacji. Manifest zawiera wersje i sumy kontrolne SHA-256. Kod samej aplikacji Focale jest przechowywany osobno.",
+      "rebuildTitle": "Ponowna kompilacja biblioteki",
+      "rebuild": "Zainstaluj Python 3.12 lub nowszy, CMake 3.25 lub nowszy i narzędzia kompilacji C/C++ dla swojego systemu. Rozpakuj archiwum, wykonaj pierwsze polecenie, zmodyfikuj bibliotekę w katalogu work/ i skompiluj wybrany moduł pośredniczący. Opcje architektury i kompilatora opisano w README.txt.",
+      "replaceTitle": "Używanie zmodyfikowanej biblioteki",
+      "replace": "Zamknij Focale i podmień odpowiednią bibliotekę w kopii aplikacji, w której masz prawo zapisu. Zachowaj nazwę pliku oraz zgodność interfejsu C. Pozostaw oryginalną instalację na wypadek konieczności przywrócenia aplikacji.",
+      "macos": "W macOS skrypt replace_macos.py tworzy osobną aplikację podpisaną lokalnie, zawierającą przebudowaną bibliotekę. Oficjalna aplikacja zachowuje dotychczasowe zasady podpisywania. Lokalna kopia nie jest już poświadczonym przez Apple wydaniem Focale.",
+      "managed": "W przypadku instalacji z Microsoft Store lub Flatpak postępuj według instrukcji z archiwum, aby utworzyć zapisywalną kopię poza instalacją zarządzaną przez sklep. Zachowaj zgodne środowisko uruchomieniowe i architekturę.",
+      "patentsTitle": "Patenty dotyczące kodeków",
+      "patents": "Prawa patentowe są odrębne od licencji na oprogramowanie. Informacje licencyjne i archiwum źródłowe nie udzielają ogólnej licencji patentowej, zwłaszcza w odniesieniu do HEVC/HEIC."
+    },
+    "groups": {
+      "overview": "Przegląd",
+      "guides": "Pierwsze kroki",
+      "tutorials": "Poradniki",
+      "learn": "Podstawy",
+      "reference": "Informacje techniczne",
+      "nativeFormats": "Natywne formaty plików",
+      "about": "Licencje i źródła"
+    },
+    "browse": "Przeglądaj dokumentację",
+    "startHere": "Dopiero poznajesz Focale? Zacznij od sekcji „Pierwsze kroki”. W poradnikach przejdziesz krok po kroku przez typowe zadania. W części „Podstawy” przeczytasz o warstwach, maskach i kolorze, a w informacjach technicznych znajdziesz opis platform i formatów plików.",
+    "developmentNote": "Opis sprawdzono na podstawie kodu aplikacji 7 listopada 2026 r. Focale jest aktywnie rozwijane, dlatego dostępne polecenia i opublikowane pakiety mogą się różnić między wersjami.",
+    "onThisPage": "Na tej stronie",
+    "screenshotNote": "Ilustracja pochodzi z galerii zrzutów ekranu edytora. W Twojej wersji interfejs może wyglądać nieco inaczej.",
+    "completeReference": "Pełne specyfikacje formatów",
+    "referenceDescription": "Pobierz pełne specyfikacje w formacie Markdown. Angielska dokumentacja obejmuje schematy, zasady walidacji i informacje o zgodności.",
+    "downloadReference": "Pobierz {file}",
+    "otherGuides": "Inne strony dokumentacji",
+    "articles": {
+      "gettingStarted": {
+        "title": "Pierwsze kroki",
+        "description": "Otwórz obraz, wprowadź pierwsze zmiany i zapisz projekt do dalszej edycji.",
+        "sections": {
+          "first": {
+            "title": "Twój pierwszy dokument",
+            "steps": [
+              "W sekcji pobierania na stronie wybierz i zainstaluj pakiet dla swojego systemu operacyjnego i procesora.",
+              "Na ekranie głównym otwórz obraz lub utwórz dokument. W oknie „Nowy dokument” wybierz obraz albo grafikę wektorową, a następnie ustaw wymiary, rozdzielczość, tryb koloru, głębię bitową i tło.",
+              "Zapisz kopię roboczą poleceniem Plik → Zapisz jako. Do zdjęć użyj formatu .focale, a do grafiki wektorowej .fvector. Zachowasz w ten sposób warstwy i możliwość dalszej edycji.",
+              "Zaznacz warstwę, wybierz narzędzie i wprowadź zmianę. Polecenia „Cofnij” i „Ponów” pozwolą Ci porównać różne rezultaty.",
+              "Aby udostępnić gotowy obraz, wybierz Plik → Eksportuj. Do dalszej pracy zachowaj projekt .focale."
+            ]
+          },
+          "workspace": {
+            "title": "Poznaj układ edytora",
+            "paragraphs": [
+              "Pasek narzędzi znajduje się po lewej stronie, opcje narzędzia nad płótnem, a panele, takie jak Warstwy i Historia, po prawej. Każdy otwarty dokument ma osobną kartę.",
+              "Kliknij grupę narzędzi prawym przyciskiem, aby wybrać inne narzędzie z tej grupy. W panelu Warstwy wskaż element do edycji. Kliknij miniaturę obrazu, aby zmieniać piksele, lub miniaturę maski, aby zmieniać stopień widoczności warstwy."
+            ]
+          },
+          "save": {
+            "title": "Zapisz i eksportuj",
+            "paragraphs": [
+              "Zapisanie projektu .focale zachowuje strukturę dokumentu. Eksport generuje oddzielny obraz lub dokument wymiany w wybranym formacie. Nie zastępuje on edytowalnego projektu.",
+              "Edycja nie zmienia importowanych obrazów ani źródłowych plików RAW. Połączony obiekt inteligentny może jednak korzystać z pliku zewnętrznego. Przed udostępnieniem projektu upewnij się, że plik będzie dostępny, lub osadź go w dokumencie."
+            ]
+          },
+          "recover": {
+            "title": "Chroń swoją pracę",
+            "paragraphs": [
+              "Włącz migawki odzyskiwania w Preferencjach → Automatyczne zapisywanie. Żyją one w pamięci aplikacji i nie nadpisują pliku projektu.",
+              "Jeśli sesja została przerwana, odzyskaj wybrane dokumenty i zapisz je. Odzyskany dokument otwiera się jako niezapisany, aby można było wybrać miejsce zapisu."
+            ]
+          }
+        }
+      },
+      "userGuide": {
+        "title": "Przewodnik po edycji",
+        "description": "Warstwy, zaznaczenia, maski, dopasowania, retusz i powtarzanie często wykonywanych czynności.",
+        "sections": {
+          "layers": {
+            "title": "Wybierz warstwę do edycji",
+            "paragraphs": [
+              "Umieszczaj piksele, tekst, kształty i dopasowania na osobnych warstwach. Nadawaj warstwom nazwy i grupuj powiązane elementy. Dzięki temu łatwiej poruszisz się po dokumencie.",
+              "Widoczność, nieprzezroczystość i tryb mieszania zmieniają sposób, w jaki warstwa przyczynia się do kompozytu. Wybierz poprawną miniaturę przed malowaniem. Maska otrzymuje pokrycie, a nie kolor."
+            ]
+          },
+          "selections": {
+            "title": "Ograniczenie edycji za pomocą zaznaczenia",
+            "paragraphs": [
+              "Narzędzia Marquee, lasso, szybki wybór i magiczna różdżka określają miejsce zastosowania edycji. Dodawanie, odejmowanie i przecinanie udoskonala zaznaczenie. Zaznaczanie i maskowanie udoskonala jego granice.",
+              "Maska warstwy ukrywa zawartość bez usuwania pikseli. Maluj czernią, aby ukrywać, bielą, aby odsłaniać, i szarością, aby częściowo odsłonić warstwę. Jeśli pędzel działa tylko na części obrazu, sprawdź, czy nie pozostało aktywne zaznaczenie, i je usuń."
+            ]
+          },
+          "adjustments": {
+            "title": "Dostosuj tonalność i kolory",
+            "paragraphs": [
+              "Użyj warstwy dopasowania, jeśli chcesz zachować możliwość zmiany korekty. Do krzywych, poziomów i innych dopasowań możesz wracać niezależnie od pikseli zdjęcia.",
+              "Destrukcyjne korekty i filtry zmieniają piksele rastrowe i są zapisywane w historii. Obiekty inteligentne mogą zachować edytowalne stosy filtrów inteligentnych dla obsługiwanych operacji. Przed zastosowaniem korekty należy sprawdzić aktywną warstwę i zaznaczenie."
+            ]
+          },
+          "retouch": {
+            "title": "Retuszowanie zdjęcia",
+            "paragraphs": [
+              "Pędzel i gumka zmieniają piksele lub zaznaczoną maskę. Niewielkie obszary możesz retuszować pędzlem korygującym i stemplem. Jeśli narzędzie korzysta z próbki, wskaż źródło zgodnie z jego opcjami.",
+              "Zacznij od średniej wielkości pędzla i obejrzyj efekt w powiększeniu 100%. Rozmiar, twardość, krycie i dynamika wpływają na różne cechy pociągnięcia. Obsługa nacisku zależy od tabletu i systemu operacyjnego."
+            ]
+          },
+          "text": {
+            "title": "Dodawanie tekstu i kształtów",
+            "paragraphs": [
+              "Warstwy tekstu zachowują edytowalną typografię. Warstwy kształtów zachowują geometrię wektorową; narzędzia do kształtów mogą również tworzyć ścieżki lub piksele, więc wybierz tryb wyjściowy przed rysowaniem.",
+              "Czcionki są rozpoznawane na komputerze. Brakujące czcionki mogą być zastąpione w celu wyświetlenia, podczas gdy żądana rodzina pozostaje w dokumencie. Zainstaluj oryginalną czcionkę, aby odtworzyć zamierzony układ."
+            ]
+          },
+          "workflow": {
+            "title": "Uporządkuj panele i zautomatyzuj powtarzalne czynności",
+            "paragraphs": [
+              "W menu Okno → Przestrzeń robocza znajdziesz układy Podstawowy, Fotografia, Malowanie i Przygotowanie do druku. Przenoś karty paneli między obszarami dokowania lub odłączaj je w obrębie edytora. Możesz zapisać własny układ.",
+              "W panelu Operacje możesz rejestrować i odtwarzać obsługiwane czynności. Przetwarzanie wsadowe pozwala zastosować operację do wielu plików. Sprawdź nieobsługiwane kroki i wypróbuj nową operację na kopiach plików."
+            ]
+          },
+          "exports": {
+            "title": "Eksportuj dokument lub wybrane warstwy",
+            "paragraphs": [
+              "Plik → Eksport kontroluje format, wymiary i opcje obsługiwane przez ten kodek. Szybki eksport ponownie używa ostatniego ustawienia rastrowego, włączając skale wyjściowe i sufiksy.",
+              "Menu kontekstowe Warstwy umożliwia również eksportowanie wybranych warstw, grup i obszarów roboczych. Zwykłe warstwy używają widocznych granic. Obszary robocze zachowują własny prostokąt canvas."
+            ]
+          }
+        }
+      },
+      "vectorGuide": {
+        "title": "Ilustracja wektorowa",
+        "description": "Rysuj edytowalne ścieżki, maluj, wykorzystuj ponownie elementy grafiki i eksportuj gotowe prace do SVG, PDF lub AI.",
+        "sections": {
+          "start": {
+            "title": "Utwórz dokument wektorowy",
+            "paragraphs": [
+              "W oknie „Nowy dokument” wybierz typ dokumentu „Grafika wektorowa”. Możesz też otworzyć projekt .fvector albo plik SVG, SVGZ, PDF lub AI zgodny z PDF. Focale zamieni grafikę na obiekty, które możesz dalej edytować.",
+              "Dokumenty fotograficzne i wektorowe pozostają otwarte obok siebie w oddzielnych zakładkach. Aktywny dokument decyduje, które narzędzia, panele i polecenia są dostępne. Nie ma osobnego trybu przełączania."
+            ]
+          },
+          "draw": {
+            "title": "Rysowanie ścieżek i kształtów",
+            "paragraphs": [
+              "Piórem i Piórem krzywizny rysujesz ścieżki Béziera. Narzędzia kształtów tworzą prostokąty, elipsy, wielokąty, gwiazdy i linie, których parametry możesz zmieniać do chwili zamiany na ścieżki. Zaznaczanie bezpośrednie pozwala edytować poszczególne punkty kotwiczenia, uchwyty i odcinki.",
+              "Narzędzie Tworzenie kształtów łączy lub odejmuje obszary wyznaczone przez nakładające się kształty. Nożyczki rozcinają ścieżkę, Nóż przecina ją wzdłuż prostej, a Gumka wektorowa wymazuje zamalowany obszar. Do dyspozycji masz też narzędzia do rysowania łuków, spiral i siatek prostokątnych lub biegunowych."
+            ]
+          },
+          "paint": {
+            "title": "Wypełnienie, obrys i kolor",
+            "paragraphs": [
+              "Obiekt może mieć kilka wypełnień i pociągnięć. Paint stack wymienia je od początku do końca: dodaj, zmienij kolejność i edytuj je, a następnie zastosuj wynik jako jeden krok cofania.",
+              "Siatka gradientu pozwala uzyskać płynne przejścia między kolorami przypisanymi jej węzłom. Aktywne malowanie wypełnia obszary wyznaczone przez nakładające się ścieżki, również przy niewielkich szczelinach. Po przesunięciu ścieżek wypełnienie przemieszcza się wraz z nimi.",
+              "Narzędzie Szerokość zmienia grubość pociągnięcia wzdłuż ścieżki; nacisk pióra może utworzyć ten sam profil. Pędzel wektorowy stosuje pędzle kaligraficzne, artystyczne lub wzorcowe wzdłuż edytowalnej ścieżki. Pędzel wektorowy"
+            ]
+          },
+          "reuse": {
+            "title": "Ponowne wykorzystanie kolorów i grafiki",
+            "items": [
+              "W panelu Kolory dokumentu zapisujesz kolory nazwane i farby dodatkowe. Zmiana nazwanego koloru obejmuje wszystkie obiekty, które z niego korzystają.",
+              "Symbole zamieniają grafikę w master: każda instancja podąża za edycją mastera i zachowuje własne umieszczenie.",
+              "Polecenie „Interpoluj obiekty” tworzy edytowalne przejście między dwoma kształtami. Powtórzenie w siatce, promieniste lub lustrzane buduje całą kompozycję z jednego edytowalnego obiektu źródłowego.",
+              "Efekty geometrii dodają przesunięcia, zaokrąglone narożniki lub gięcie bez zmiany pierwotnej ścieżki."
+            ]
+          },
+          "text": {
+            "title": "Układ tekstu",
+            "paragraphs": [
+              "Ramki tekstowe mogą być połączone, dzięki czemu historia przepływa z jednej ramki do drugiej. Wskaźnik pokazuje tekst, który nie pasuje. Tekst umieszczony na ścieżce lub wewnątrz kształtu pozostaje z nim połączony: edycja ścieżki powoduje zmianę zawijania tekstu.",
+              "Style tekstu dokumentu definiują nazwane formaty znaków i akapitów. Funkcja Utwórz kontury tekstu konwertuje tekst na edytowalne ścieżki glifów, na przykład przed wysłaniem pliku do osoby, która nie posiada czcionek. Zachowaj kopię edytowalną: tekstu z konturami nie można już edytować jako tekstu."
+            ]
+          },
+          "inspect": {
+            "title": "Wektoryzacja i kontrola grafiki",
+            "paragraphs": [
+              "Polecenie „Wektoryzuj obraz” zamienia umieszczony obraz rastrowy na edytowalne kolorowe ścieżki. Zanim zatwierdzisz wynik, możesz porównać go z oryginałem w podglądzie.",
+              "Widok siatki przewodów pokazuje geometrię bez malowania. Kontrola ścieżek raportuje otwarte kontury, izolowane kotwice, samoprzecięcia i nakładki, w tym na ukrytych i zablokowanych obiektach, i może wybrać odpowiednie obiekty."
+            ]
+          },
+          "export": {
+            "title": "Zapisywanie, eksportowanie i drukowanie",
+            "paragraphs": [
+              "Zapisz projekt jako .fvector, aby zachować możliwość edycji każdego obiektu, efektu i współdzielonego zasobu. Dokument wektorowy można też umieścić w projekcie fotograficznym .focale jako edytowalny obiekt inteligentny.",
+              "Przed zapisem do SVG, SVGZ lub PDF Focale wyświetla elementy, których dany format nie pozwala w pełni edytować. Dla każdego możesz wybrać zachowanie, rozwinięcie lub rasteryzację. Plik zostanie zapisany dopiero po zatwierdzeniu.",
+              "Podgląd i kontrola przed drukiem pokazują wyciągi CMYK i kolorów dodatkowych oraz wskazują brakujące fonty, ograniczenia ich osadzania i obrazy o niskiej rozdzielczości. Po wybraniu wyjściowego profilu CMYK możesz wyeksportować PDF do druku, także w standardzie PDF/X-4."
+            ]
+          }
+        }
+      },
+      "shortcuts": {
+        "title": "Skróty klawiszowe",
+        "description": "Domyślne skróty klawiaturowe w aplikacji komputerowej i ich dostosowywanie.",
+        "sections": {
+          "defaults": {
+            "title": "Najczęstsze polecenia",
+            "paragraphs": [
+              "Ctrl jest podstawowym modyfikatorem w Linux i Windows; Command (Cmd) jest używany w macOS. Tabela zawiera listę domyślnych ustawień. Etykiety menu i wyszukiwanie poleceń pokazują efektywne przypisania."
+            ],
+            "table": {
+              "headers": [
+                "Polecenie",
+                "Linux / Windows",
+                "macOS"
+              ],
+              "rows": [
+                [
+                  "Nowy dokument",
+                  "Ctrl+N",
+                  "Cmd+N"
+                ],
+                [
+                  "Otwórz",
+                  "Ctrl+O",
+                  "Cmd+O"
+                ],
+                [
+                  "Zapisz",
+                  "Ctrl+S",
+                  "Cmd+S"
+                ],
+                [
+                  "Zapisz jako",
+                  "Ctrl+Shift+S",
+                  "Cmd+Shift+S"
+                ],
+                [
+                  "Wyeksportuj jako",
+                  "Ctrl+Alt+Shift+W",
+                  "Cmd+Option+Shift+W"
+                ],
+                [
+                  "Cofnij",
+                  "Ctrl+Z",
+                  "Cmd+Z"
+                ],
+                [
+                  "Ponów",
+                  "Ctrl+Shift+Z",
+                  "Cmd+Shift+Z"
+                ],
+                [
+                  "Zaznacz wszystko",
+                  "Ctrl+A",
+                  "Cmd+A"
+                ],
+                [
+                  "Usuń zaznaczenie",
+                  "Ctrl+D",
+                  "Cmd+D"
+                ],
+                [
+                  "Odwróć zaznaczenie",
+                  "Ctrl+Shift+I",
+                  "Cmd+Shift+I"
+                ],
+                [
+                  "Transformacja swobodna",
+                  "Ctrl+T",
+                  "Cmd+T"
+                ],
+                [
+                  "Nowa warstwa rastrowa",
+                  "Ctrl+Shift+N",
+                  "Cmd+Shift+N"
+                ],
+                [
+                  "Grupuj warstwy",
+                  "Ctrl+G",
+                  "Cmd+G"
+                ],
+                [
+                  "Warstwa poprzez kopię",
+                  "Ctrl+J",
+                  "Cmd+J"
+                ],
+                [
+                  "Dopasuj do okna",
+                  "Ctrl+0",
+                  "Cmd+0"
+                ],
+                [
+                  "Rzeczywisty rozmiar",
+                  "Ctrl+1",
+                  "Cmd+1"
+                ],
+                [
+                  "Ustawienia",
+                  "Ctrl+K",
+                  "Cmd+K"
+                ],
+                [
+                  "Szukaj poleceń",
+                  "Ctrl+Shift+P",
+                  "Cmd+Shift+P"
+                ]
+              ]
+            }
+          },
+          "tools": {
+            "title": "Grupy narzędzi",
+            "paragraphs": [
+              "Skróty zwykłych liter wybierają grupę narzędzi: V Przenieś, M Marker, L Lasso, W Zaznaczenie, C Przycinanie, I Próbkowanie, J Korekta, B Malowanie, S Klonowanie, Y Historia, E Gumka, G Wypełnienie, O Toning, P Pióro, A zaznaczenie ścieżki, T Tekst, K Ramka, U Kształt i Z Zoom.",
+              "Shift w połączeniu ze skrótem grupy przełącza między jej narzędziami. Grupa zapamiętuje ostatnio używane narzędzie. Podczas wpisywania tekstu skróty narzędzi nie przechwytują znaków."
+            ]
+          },
+          "customize": {
+            "title": "Dostosuj swoje skróty",
+            "paragraphs": [
+              "Otwórz Okno → Skróty klawiaturowe, znajdź polecenie i wybierz „Zmień”. „Usuń” usuwa przypisanie. „Przywróć” przywraca domyślny skrót jednego polecenia, a „Przywróć domyślne” usuwa wszystkie własne przypisania.",
+              "Przypisanie zajętego skrótu przenosi go do nowego polecenia. Poprzednie polecenie traci skrót. Przestrzenie robocze i ustawienia skrótów są zapisywane w aplikacji, poza plikami projektu .focale."
+            ]
+          }
+        }
+      },
+      "platforms": {
+        "title": "Obsługiwane platformy",
+        "description": "Obsługiwane systemy komputerowe i procesory oraz sposób instalacji.",
+        "sections": {
+          "desktop": {
+            "title": "Wersje na komputery",
+            "paragraphs": [
+              "Poniższe platformy są skonfigurowane w aplikacji. Pakiety opublikowane dla konkretnej wersji znajdziesz w sekcji pobierania. Sama konfiguracja platformy nie oznacza, że jej instalator jest już dostępny."
+            ],
+            "table": {
+              "headers": [
+                "Platforma",
+                "Procesor",
+                "Pakiet / wymaganie"
+              ],
+              "rows": [
+                [
+                  "Linux",
+                  "x86-64",
+                  "Kompletny pakiet ZIP; GTK 3 i system kompatybilny z Ubuntu 22.04 build baseline."
+                ],
+                [
+                  "Windows",
+                  "x86-64",
+                  "Instalator systemowy. Sprawdź wymagania podane przy opublikowanej wersji."
+                ],
+                [
+                  "macOS",
+                  "Apple Silicon / arm64",
+                  "Obraz DMG z Focale.app dla macOS 12 lub nowszego."
+                ],
+                [
+                  "macOS",
+                  "Intel / x86-64",
+                  "Osobny obraz DMG dla komputerów z procesorem Intel, przeznaczony dla macOS 12 lub nowszego."
+                ]
+              ]
+            }
+          },
+          "linux": {
+            "title": "Instalacja na Linuksie",
+            "paragraphs": [
+              "Rozpakuj cały plik ZIP do folderu, zamknij Focale i uruchom z tego folderu dołączony skrypt install.sh. Skrypt instaluje aplikację dla bieżącego użytkownika w ~/.local/opt/focale oraz rejestruje program uruchamiający i typy plików.",
+              "GTK 3 jest wymagane przez aplikację desktopową. Instalator potrzebuje również shared-mime-info. Kopiowanie tylko pliku wykonywalnego pomija jego biblioteki i zasoby. Zarządzany kanał Flatpak jest oddzielony od bezpośredniego kanału ZIP."
+            ]
+          },
+          "macos": {
+            "title": "Instalacja w macOS",
+            "paragraphs": [
+              "Wybierz wersję Apple Silicon lub Intel odpowiednią dla swojego Maca. Otwórz obraz DMG i skopiuj Focale.app do folderu Aplikacje. Zachowaj kompletny pakiet aplikacji.",
+              "Informacja o podpisie systemowym jest podawana przy opublikowanym pakiecie. Sama docelowa wersja systemu określona w kodzie nie potwierdza przeprowadzenia testów na wszystkich wersjach macOS ani na każdym urządzeniu."
+            ]
+          },
+          "windows": {
+            "title": "Instalacja w Windows",
+            "paragraphs": [
+              "Użyj instalatora x64 dołączonego do danego wydania. Przed zastąpieniem zainstalowanej wersji zapisz projekty. Pakiet z Microsoft Store jest dostarczany i aktualizowany przez osobny kanał.",
+              "Bezpośredni aktualizator nie jest używany w przypadku zarządzanych instalacji Store lub Flatpak: aktualizacje należą do odpowiedniego kanału dystrybucji."
+            ]
+          },
+          "resources": {
+            "title": "Pamięć i aktualizacje",
+            "paragraphs": [
+              "W tej dokumentacji nie określono uniwersalnego minimum pamięci RAM na podstawie pomiarów. Zużycie pamięci zależy od wymiarów dokumentu, głębi bitowej, liczby warstw i historii. W sekcji Preferencje → Wydajność możesz ustawić limity dla danych. Kodeki i GPU mogą dodatkowo korzystać z pamięci poza tymi limitami.",
+              "Przed instalacją aktualizacji zapisz i zamknij dokumenty. Przy zmianie wersji aplikacji zachowaj wcześniejszą działającą kopię projektu."
+            ]
+          }
+        }
+      },
+      "formats": {
+        "title": "Formaty importu i eksportu",
+        "description": "Wybierz pomiędzy edytowalnymi projektami, spłaszczonymi obrazami i formatami wymiany.",
+        "sections": {
+          "choose": {
+            "title": "Wybierz odpowiedni plik",
+            "paragraphs": [
+              "Zachowaj projekt roboczy jako .focale w przypadku zdjęć lub .fvector w przypadku grafiki wektorowej. Do udostępnienia wyeksportuj obraz rastrowy. Do wymiany dokumentów z warstwami między edytorami użyj PSD/PSB lub XCF.",
+              "Sama zmiana rozszerzenia nie konwertuje pliku. Użyj odpowiedniego polecenia zapisu lub eksportu i sprawdź wynik po otwarciu w drugiej aplikacji."
+            ]
+          },
+          "raster": {
+            "title": "Formaty obrazów",
+            "paragraphs": [
+              "Wersja komputerowa obsługuje poniższe formaty rastrowe podczas importu i eksportu. Dostępne opcje i obsługa metadanych zależą od wybranego kodeka."
+            ],
+            "table": {
+              "headers": [
+                "Format",
+                "Obsługa w Focale",
+                "Ważny szczegół"
+              ],
+              "rows": [
+                [
+                  "PNG",
+                  "Import / eksport",
+                  "Bezstratny zapis obrazu z obsługą przezroczystości."
+                ],
+                [
+                  "JPEG (.jpg, .jpeg)",
+                  "Import / eksport",
+                  "Regulowana jakość kompresji stratnej. Format nie obsługuje kanału alfa. Dla przezroczystych miejsc wybierz tło."
+                ],
+                [
+                  "GIF",
+                  "Import / eksport",
+                  "Przy imporcie animacji klatki stają się warstwami. Przy eksporcie animacji używane są czasy klatek zapisane w dokumencie."
+                ],
+                [
+                  "WebP",
+                  "Import / eksport",
+                  "Obecnie eksport jest bezstratny. Suwak jakości nie ma na niego wpływu."
+                ],
+                [
+                  "AVIF",
+                  "Import / eksport",
+                  "Regulacja jakości i przezroczystość w zakresie obsługiwanym przez koder."
+                ],
+                [
+                  "HEIF / HEIC",
+                  "Import / eksport",
+                  "Kodowanie koloru jest stratne nawet przy jakości 100."
+                ],
+                [
+                  "JPEG XL (.jxl)",
+                  "Import / eksport",
+                  "Obecna wersja aplikacji nie udostępnia suwaka jakości kompresji stratnej."
+                ],
+                [
+                  "OpenEXR (.exr)",
+                  "Import / eksport",
+                  "Ograniczona obsługa plików jednoczęściowych zapisywanych wierszami. Pliki kafelkowe, wieloczęściowe i typu deep oraz niektóre metody kompresji są odrzucane."
+                ],
+                [
+                  "TIFF (.tif, .tiff)",
+                  "Import / eksport",
+                  "Import może zachować obsługiwane natywne próbki kolorów procesowych i profile."
+                ],
+                [
+                  "BMP, QOI, TGA",
+                  "Import / eksport",
+                  "Inne formaty obrazów rastrowych. Po otwarciu w aplikacji docelowej sprawdź przezroczystość."
+                ]
+              ]
+            }
+          },
+          "layered": {
+            "title": "PSD, PSB i XCF",
+            "paragraphs": [
+              "Focale importuje i eksportuje dokumenty programu Photoshop z zachowaniem warstw. Tekst, kształty, maski, dopasowania i efekty można dalej edytować, jeśli mają swój odpowiednik w Focale.",
+              "W przypadku nieobsługiwanych elementów Focale może wyświetlić zapisany podgląd rastrowy lub scalony podgląd dokumentu. Zakres obsługi różni się od programu Photoshop. Zachowaj oryginalny plik i porównaj wygląd obrazu.",
+              "Pliki XCF programu GIMP, w tym .xcf.gz, .xcf.bz2 i .xcf.xz, otwierają się jako dokumenty z warstwami. Można je ponownie wyeksportować do XCF. Nie wymaga to instalacji programu GIMP."
+            ]
+          },
+          "vector": {
+            "title": "Formaty wektorowe",
+            "paragraphs": [
+              "Te pliki otwierają się jako edytowalne dokumenty wektorowe. Focale zamienia rysunek na własne obiekty. Jeśli zawartość wykracza poza obsługiwany zakres formatu, program podaje przyczynę i odrzuca ją zamiast przybliżać wynik."
+            ],
+            "table": {
+              "headers": [
+                "Format",
+                "Obsługa w Focale",
+                "Ważny szczegół"
+              ],
+              "rows": [
+                [
+                  ".fvector",
+                  "Otwórz / zapisz",
+                  "Natywny projekt wektorowy: obiekty, tekst, efekty i współdzielone zasoby pozostają edytowalne."
+                ],
+                [
+                  "SVG / SVGZ",
+                  "Otwórz / zapisz",
+                  "Statyczne rysunki ze ścieżkami, gradientami, przycinaniem, maskami, tekstem, obrazami i popularnymi filtrami. Skrypty i animacje są pomijane podczas importu."
+                ],
+                [
+                  "PDF",
+                  "Otwórz / zapisz",
+                  "Każda strona staje się obszarem roboczym, a osadzone fonty zostają zachowane. Niezmienione strony można zachować w oryginalnej postaci. Zmieniona grafika jest generowana ponownie."
+                ],
+                [
+                  "AI (kompatybilny z PDF)",
+                  "Otwórz / zapisz",
+                  "Import korzysta z reprezentacji PDF i obsługiwanych danych programu Illustrator. Starsze pliki AI oparte na PostScripcie są odrzucane."
+                ]
+              ]
+            }
+          },
+          "raw": {
+            "title": "Pliki RAW z aparatu",
+            "paragraphs": [
+              "Pliki RAW z popularnych aparatów otwierają się w przestrzeni do wywoływania zdjęć. Dostosuj ekspozycję, kolory i optykę, wprowadź korekty lokalne, a następnie otwórz wywołany obraz w edytorze.",
+              "Format RAW służy wyłącznie do importu. Eksport nie odtworzy danych z matrycy. Obsługa danego aparatu zależy od RawKit i wykorzystywanego dekodera. Zachowaj oryginalny plik RAW."
+            ]
+          },
+          "colour": {
+            "title": "Kolor i precyzja",
+            "paragraphs": [
+              "Projekt może zachować oryginalny tryb koloru, głębię bitową i obsługiwane profile ICC. W przypadku spłaszczonego eksportu możliwości zależą od kodera i sposobu przetwarzania. Zanim użyjesz pliku jako archiwum o wysokiej precyzji, sprawdź wybrane opcje.",
+              "Przy eksporcie do PNG i JPEG możesz wybrać opcje metadanych i profilu sRGB. Poszczególne kodery obrazów rastrowych różnią się obsługą metadanych. Aby zachować możliwość edycji danych kolorystycznych, użyj .focale."
+            ]
+          }
+        }
+      },
+      "projectFormat": {
+        "title": "Format projektu .focale",
+        "description": "Układ ZIP, manifest w wersji 1, dokładne rastry i przenośne dane dokumentu.",
+        "sections": {
+          "structure": {
+            "title": "Struktura archiwum",
+            "paragraphs": [
+              "Plik .focale jest standardowym archiwum ZIP, bez szyfrowania lub zaciemniania. manifest.json jest wymagany; preview.png jest opcjonalną miniaturą o najdłuższej krawędzi maksymalnie 512 pikseli.",
+              "Dane rastrowe, maski, kanały użytkownika, osadzone profile ICC, umieszczone źródła, dokumenty zagnieżdżone oraz zaimportowane desenie są przechowywane w odrębnych katalogach archiwum. Nazwy plików kodują nieprzezroczyste identyfikatory, których program nie interpretuje jako ścieżek."
+            ]
+          },
+          "manifest": {
+            "title": "Wersjonowany manifest",
+            "paragraphs": [
+              "Znacznik formatu głównego jest focale, a bieżący pisarz używa wersji 1. Czytelnik odrzuca nowszą nieobsługiwaną wersję zamiast zgadywać jej znaczenie.",
+              "Manifest zawiera geometrię dokumentu, tryb koloru, głębię bitową, profile i drzewo warstw. Opcjonalnie zawiera ścieżki, prowadnice, kanały, plasterki, kompozycje warstw, animację i zmienne. Poniżej pokazano fragment manifestu. Do wczytania projektu potrzebna jest jego pełna postać."
+            ]
+          },
+          "raster": {
+            "title": "PNG i dokładne wpisy .fcraster",
+            "paragraphs": [
+              "Zasoby procesowe sRGB RGB8 mogą używać plików PNG. Profilowane tryby RGB8 i inne tryby natywne lub głębi używają pliku .fcraster, aby zachować próbkowanie urządzenia i precyzję. Piksele są wstępnie mnożone; piksele całkowicie przezroczyste nie mają próbek procesowych.",
+              "Wersja 1 formatu .fcraster rozpoczyna się 32-bajtowym nagłówkiem. Liczby całkowite są zapisywane w kolejności little-endian. Dane zawierają przeplatane próbki kanałów z alfą na końcu. Obecna wersja kompresuje je algorytmem zlib."
+            ],
+            "table": {
+              "headers": [
+                "Przesunięcie",
+                "Bajty",
+                "Pole"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "8",
+                  "Sygnatura ASCII FCRASTER"
+                ],
+                [
+                  "8",
+                  "2",
+                  "Wersja kontenerowa: 1"
+                ],
+                [
+                  "10",
+                  "1",
+                  "Indeks trybu kolorów: RGB, CMYK, skala szarości, Lab, indeksowany, bitmapowy, dwukolorowy, wielokanałowy"
+                ],
+                [
+                  "11",
+                  "1",
+                  "Bity na kanał: 1, 8, 16 lub 32"
+                ],
+                [
+                  "12",
+                  "1",
+                  "Liczba przeplatanych kanałów: 2, 4 lub 5"
+                ],
+                [
+                  "13",
+                  "1",
+                  "Flagi: premultiplikacja, little-endian i zlib. Obecna wersja zapisuje 0x07."
+                ],
+                [
+                  "14",
+                  "2",
+                  "Rozmiar nagłówka: 32"
+                ],
+                [
+                  "16",
+                  "4",
+                  "Szerokość"
+                ],
+                [
+                  "20",
+                  "4",
+                  "Wysokość"
+                ],
+                [
+                  "24",
+                  "8",
+                  "Długość kanonicznych danych po dekodowaniu, w bajtach"
+                ]
+              ]
+            }
+          },
+          "tiles": {
+            "title": "Niezależne kafelki rastrowe",
+            "paragraphs": [
+              "Zasób podzielony na kafelki może zamiast jednego wpisu PNG lub .fcraster korzystać z deskryptora JSON .fctiles. Określa on wymiary obrazu, format natywny, prostokąty kafelków i odwołania do obiektów.",
+              "Kafelki pokrywają obraz wierszami, bez luk i nakładania. Żaden wymiar kafelka nie przekracza 4096 pikseli. Identyczne dane kafelków są zapisywane jednokrotnie w objects/raster/N.fcraster. Projekty użytkownika przechowują wszystkie wskazywane obiekty wewnątrz archiwum ZIP."
+            ]
+          },
+          "modes": {
+            "title": "Kontrakt trybu koloru",
+            "table": {
+              "headers": [
+                "Tryb",
+                "Obsługiwane głębokości kanałów"
+              ],
+              "rows": [
+                [
+                  "RGB, skala szarości",
+                  "8, 16, 32 bity"
+                ],
+                [
+                  "CMYK, Lab, wielokanałowy",
+                  "8 lub 16 bitów"
+                ],
+                [
+                  "Kolor indeksowany, duoton",
+                  "8 bitów"
+                ],
+                [
+                  "Bitmapowy",
+                  "1 bit"
+                ]
+              ]
+            }
+          },
+          "safety": {
+            "title": "Walidacja i przenośność",
+            "paragraphs": [
+              "Obecne odczyty i zapisy ograniczają ZIP do 1 GiB, 10 000 wpisów, manifestu 16 MiB i 512 MiB na wpis. Dekodowane rastry mają również osobne limity geometrii i pamięci. Duplikaty nazw własnych, brakujące wymagane dane i niekompatybilne próbki są odrzucane.",
+              "Osadzone źródła podróżują z projektem; połączone zewnętrzne źródła mogą nadal wymagać ich oryginalnych ścieżek. Czcionki nie są osadzone. Pracuj nad kopią podczas inspekcji archiwum i użyj pełnego odniesienia przed zaimplementowaniem czytnika."
+            ]
+          },
+          "history": {
+            "title": "Czego projekt nie zawiera",
+            "paragraphs": [
+              "Pełna historia cofania poleceń, układ interfejsu, skróty klawiaturowe i lokalne katalogi ustawień należą do stanu aplikacji. Przenośny projekt nie zawiera zapisanej sesji edycji.",
+              "Punkty kontrolne odzyskiwania po awarii mogą korzystać z sąsiedniego magazynu obiektów współdzielonych. Są zarządzanymi danymi aplikacji i nie należy ich mylić z samodzielnym archiwum użytkownika .focale."
+            ]
+          },
+          "vector": {
+            "title": "Projekty wektorowe",
+            "paragraphs": [
+              "Grafika wektorowa jest zapisywana w osobnym projekcie .fvector, dokumencie JSON w kodowaniu UTF-8 ze strukturą nadrzędną w wersji 1. Specyfikację, edytowalny przykład i zasady dotyczące zasobów znajdziesz na podanej niżej stronie formatu .fvector.",
+              "Projekt .focale może osadzić edytowalny dokument wektorowy jako obiekt inteligentny. Otwieranie go powoduje edycję źródła wektora w jego własnej zakładce. Zapisywanie aktualizuje każde umieszczenie w dokumencie zdjęcia."
+            ]
+          }
+        }
+      },
+      "presetFormats": {
+        "title": "Natywne formaty zestawów ustawień i operacji",
+        "description": "Natywne biblioteki i samodzielne ustawienia wstępne pędzli, wzorów, kształtów, stylów, kolorów i automatyzacji.",
+        "sections": {
+          "catalogue": {
+            "title": "Identyfikatory formatów",
+            "paragraphs": [
+              "Formaty przeznaczone do wymiany między użytkownikami opierają się na JSON w kodowaniu UTF-8 z jawnym identyfikatorem formatu i numerem wersji. Ustawienia możesz zapisywać lub eksportować w odpowiednim edytorze lub katalogu. Lokalne pliki pamięci podręcznej służą wyłącznie do użytku wewnętrznego."
+            ],
+            "table": {
+              "headers": [
+                "Rozszerzenie",
+                "Wersja",
+                "Format pierwotny",
+                "Zawartość"
+              ],
+              "rows": [
+                [
+                  ".fbrush",
+                  "1",
+                  "focale-brush-presets",
+                  "Predefiniowane ustawienia pędzla, próbkowane końcówki pokrycia i wzory tekstur"
+                ],
+                [
+                  ".fpattern",
+                  "1",
+                  "focale-pattern-presets",
+                  "Metadane deseni i zapisane bez powtórzeń kafelki RGBA"
+                ],
+                [
+                  ".fshape",
+                  "1",
+                  "focale-custom-shape-presets",
+                  "Kontury wektorowe i metadane niestandardowych kształtów"
+                ],
+                [
+                  ".fstyle",
+                  "1",
+                  "focale-style-presets",
+                  "Edytowalne efekty warstwy i opcje mieszania"
+                ],
+                [
+                  ".fswatch",
+                  "1",
+                  "focale-color-swatches",
+                  "Wartości kolorów ARGB z niepremultiplikowaną alfą"
+                ],
+                [
+                  ".fgradient",
+                  "1",
+                  "focale-gradient-presets",
+                  "Punkty koloru i krycia, ich punkty środkowe oraz interpolacja"
+                ],
+                [
+                  ".fcurve",
+                  "1",
+                  "focale-curve-presets",
+                  "Krzywe kompozytowe, czerwone, zielone i niebieskie"
+                ],
+                [
+                  ".faction",
+                  "1",
+                  "focale-action-set",
+                  "Jeden zestaw operacji wraz z używanymi zasobami malarskimi"
+                ],
+                [
+                  ".fcontour",
+                  "1",
+                  "focale-contour-presets",
+                  "Kontury efektu"
+                ],
+                [
+                  ".flevels",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Poziomy"
+                ],
+                [
+                  ".fhuesaturation",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Odcień / nasycenie"
+                ],
+                [
+                  ".fselectivecolor",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Kolor selektywny"
+                ],
+                [
+                  ".fchannelmixer",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Mikser kanałów"
+                ],
+                [
+                  ".fblackandwhite",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Czarno-białe"
+                ],
+                [
+                  ".fduotone",
+                  "1",
+                  "focale-duotone-preset",
+                  "Bichromia"
+                ],
+                [
+                  ".fcameraraw",
+                  "1",
+                  "focale-camera-raw-preset",
+                  "Camera Raw"
+                ],
+                [
+                  ".fcolorlookup",
+                  "1",
+                  "focale-adjustment-preset",
+                  "Tablica odwzorowania kolorów"
+                ]
+              ]
+            }
+          },
+          "envelope": {
+            "title": "Przenośna biblioteka JSON",
+            "paragraphs": [
+              "Biblioteki zawierają pole presets, pliki dopasowań zawierają kind i settings, a pliki operacji — set. Pliki duotonów i Camera Raw mają własne identyfikatory formatów oraz pełną zawartość settings.",
+              "Przykład przedstawia bibliotekę gradientów w wersji 1. Dokładne schematy, ograniczenia i zasady zgodności poszczególnych formatów znajdziesz w dokumentacji do pobrania."
+            ]
+          },
+          "assets": {
+            "title": "Zasoby rastrowe i wektorowe",
+            "paragraphs": [
+              "Końcówki pędzla zapisują po jednym bajcie krycia na piksel w Base64. Kafelki deseni zapisują po cztery bajty RGBA z niepremultiplikowaną alfą na piksel, w kolejności wierszowej. Kształty zachowują znormalizowane punkty kotwiczenia i względne uchwyty Béziera.",
+              "Natywne biblioteki pędzli, wzorców i stylów osadzają swoje zasoby referencyjne. Camera Raw presetów zawiera również optyczne i wyjściowe profile ICC. Presety dwukolorowe zawierają rozdzielone kolory atramentu i krzywe."
+            ]
+          },
+          "compatibility": {
+            "title": "Wymiana bibliotek programu Photoshop",
+            "items": [
+              "Obsługa wymiany nie obejmuje każdej wersji historycznej lub każdej funkcji Photoshop.",
+              "Natywne ustawienia wstępne zachowują ustawienia Focale i ich osadzone zasoby. Adobe interchange obejmuje obsługiwany podzbiór i może kwantyzować wartości lub przybliżać renderowanie."
+            ],
+            "table": {
+              "headers": [
+                "Rodzina",
+                "Format Adobe",
+                "Kierunek bieżący"
+              ],
+              "rows": [
+                [
+                  "Pędzle",
+                  "ABR",
+                  "Import i eksport"
+                ],
+                [
+                  "Desenie",
+                  "PAT",
+                  "Import i eksport"
+                ],
+                [
+                  "Kształty",
+                  "CSH",
+                  "Import i eksport"
+                ],
+                [
+                  "Style",
+                  "ASL",
+                  "Import i eksport obsługiwanych efektów"
+                ],
+                [
+                  "Próbki kolorów",
+                  "ACO / ASE / ACT / ACB",
+                  "ACO: import/eksport; ASE/ACT/ACB: import"
+                ],
+                [
+                  "Gradienty",
+                  "GRD",
+                  "Import i eksport"
+                ],
+                [
+                  "Krzywe",
+                  "ACV",
+                  "Import i eksport"
+                ],
+                [
+                  "Operacje",
+                  "ATN",
+                  "Import i eksport; tylko obsługiwane operacje mogą być wykonywane"
+                ],
+                [
+                  "Kontury efektu",
+                  "SHC",
+                  "Import i eksport"
+                ],
+                [
+                  "Poziomy",
+                  "ALV",
+                  "Import i eksport"
+                ],
+                [
+                  "Odcień / nasycenie",
+                  "AHU",
+                  "Import i eksport"
+                ],
+                [
+                  "Kolor selektywny",
+                  "ASV",
+                  "Import i eksport"
+                ],
+                [
+                  "Mikser kanałów",
+                  "CHA",
+                  "Import i eksport"
+                ],
+                [
+                  "Czarno-białe",
+                  "BLW",
+                  "Import i eksport"
+                ],
+                [
+                  "Bichromia",
+                  "ADO",
+                  "Tylko import"
+                ],
+                [
+                  "Camera Raw",
+                  "XMP",
+                  "Tylko import"
+                ],
+                [
+                  "Tablica odwzorowania kolorów",
+                  "CUBE",
+                  "Tylko import"
+                ]
+              ]
+            }
+          },
+          "actions": {
+            "title": "Bezpieczeństwo działania i wersje",
+            "paragraphs": [
+              "Obiekt nadrzędny zawiera jeden zestaw operacji z krokami oraz pola sampledTips i patterns. Każdy krok ma pola id, enabled, operation i parametry o określonych typach. Używane końcówki pędzla głównego i podwójnego oraz desenie są osadzone. Dzięki temu operacje malowania nie zależą od katalogu zasobów na innym komputerze.",
+              "Limity wynoszą 256 MiB, 2048 operacji i 32 768 kroków. Po dekodowaniu końcówki mogą łącznie zajmować 64 MiB, a desenie 128 MiB. Podczas importu nadawane są nowe identyfikatory. Nieznane operacje i parametry są zachowywane jako nieobsługiwane. Starsza wersja aplikacji ich nie wykonuje."
+            ]
+          }
+        }
+      },
+      "troubleshooting": {
+        "title": "Rozwiązywanie problemów i odzyskiwanie",
+        "description": "Odzyskiwanie pracy, diagnozowanie nieoczekiwanych zmian i przygotowywanie użytecznych raportów o błędach.",
+        "sections": {
+          "recovery": {
+            "title": "Po awarii lub przerwanej sesji",
+            "paragraphs": [
+              "Przy następnym uruchomieniu wybierz dokumenty odzyskiwania, które chcesz i wybierz Odzyskaj. Niezaznaczone dokumenty są przechowywane do późniejszego uruchomienia. Odrzucone dane odzyskiwania nie są kopią zapasową.",
+              "Odzyskane dokumenty otwierają się jako niezapisane. Wybierz „Zapisz jako”, aby wskazać miejsce zapisu, i sprawdź zawartość przed zastąpieniem istniejącego projektu. Automatyczne migawki warto uzupełniać regularnym zapisywaniem kopii projektu."
+            ]
+          },
+          "painting": {
+            "title": "Narzędzie nie zmienia obrazu",
+            "items": [
+              "Sprawdź aktywny dokument i wybraną warstwę.",
+              "Zaznacz miniaturę piksela lub miniaturę zamierzonej maski.",
+              "Sprawdź widoczność, blokowanie, nieprzezroczystość i aktywny wybór.",
+              "Niektóre narzędzia wymagają warstwy rastrowej, wskazania próbki źródłowej lub wybrania odpowiedniego tekstu bądź ścieżki. Wyszukaj polecenie lub sprawdź jego dostępność w menu, aby ustalić wymagania."
+            ]
+          },
+          "files": {
+            "title": "Plik nie może zostać otwarty lub zapisany",
+            "paragraphs": [
+              "Do otwarcia nowszego formatu .focale użyj obsługującej go wersji aplikacji. Jeśli plik jest uszkodzony, zachowaj oryginał i sprawdzaj kopię. Sama obecność manifest.json w archiwum ZIP nie czyni z niego poprawnego projektu.",
+              "Przed zapisaniem sprawdź, czy miejsce docelowe jest zapisywalne i ma wystarczającą ilość wolnego miejsca. Duże wymiary, głębokie próbki i wiele warstw mogą przekraczać skonfigurowane limity ładunku lub formatu. Przydział pamięci przeglądarki jest odrębny od wolnego miejsca na dysku."
+            ]
+          },
+          "vectorFiles": {
+            "title": "Plik wektorowy jest odrzucany lub wygląda inaczej",
+            "paragraphs": [
+              "Focale odrzuca zawartość SVG, PDF lub AI, której nie może wiernie odtworzyć, taką jak skrypty, animacje, nieobsługiwane prymitywne filtry lub starsze pliki AI PostScript. Komunikat zawiera nazwę nieobsługiwanej funkcji. W przypadku starego pliku AI zapisz kopię zgodną z formatem PDF z oryginalnego programu.",
+              "Tekst zależy od czcionek zainstalowanych na komputerze lub czcionek osadzonych w pliku PDF. Przed zapisaniem w formacie SVG lub PDF przejrzyj funkcje, które nie mogą pozostać edytowalne. Wybierz opcję zachowania, rozszerzenia lub rastrowania tych funkcji."
+            ]
+          },
+          "appearance": {
+            "title": "Czcionki lub kolory wyglądają inaczej",
+            "paragraphs": [
+              "Zainstaluj rodziny fontów użyte w dokumencie i sprawdź opcje przypisywania profilu, konwersji oraz próby kolorów. Nieobsługiwane elementy PSD/PSB mogą być wyświetlane na podstawie zapisanego podglądu rastrowego.",
+              "Połączony obiekt inteligentny potrzebuje swojego pliku źródłowego. Przy przenoszeniu projektu na inny komputer połącz go ze źródłem ponownie lub osadź w dokumencie. Porównuj wyeksportowane pliki w programie, który uwzględnia ich profil kolorów."
+            ]
+          },
+          "diagnostics": {
+            "title": "Zgłaszanie błędów i praca lokalna",
+            "paragraphs": [
+              "Edycja i przetwarzanie dokumentów odbywają się lokalnie. Jeśli dana wersja obsługuje raportowanie błędów, może wysyłać informacje techniczne po włączeniu opcji Preferencje → Diagnostyka → Automatycznie wysyłaj raporty o błędach.",
+              "Focale nie dołącza do raportów zrzutów ekranu ani zawartości dokumentów. Zrzut po awarii kodu natywnego może jednak zawierać fragmenty pamięci procesu. Aby wstrzymać wysyłanie raportów, wyłącz je w sekcji Diagnostyka. Po ponownym włączeniu uruchom aplikację jeszcze raz w systemach Linux i Windows, aby wznowić rejestrowanie awarii natywnych."
+            ]
+          },
+          "report": {
+            "title": "Przygotuj powtarzalny raport",
+            "paragraphs": [
+              "Zapisz wersję i kompilację aplikacji, system operacyjny i procesor, dokładne kroki, format i przybliżone wymiary dokumentu, tekst błędu i czy problem dotyczy małego nowego dokumentu.",
+              "Dołącz jak najmniejszy przykład bez poufnych danych lub sprawdzony zrzut ekranu. Nie przesyłaj domyślnie prywatnych projektów ani folderów odzyskiwania. Wymień użyte fonty innych autorów, połączone zasoby i zaimportowane biblioteki ustawień."
+            ]
+          }
+        }
+      },
+      "brushFormat": {
+        "title": "Pędzle (plik .fbrush)",
+        "description": "Przenośne ustawienia pędzla, próbkowane końcówki i zasoby tekstury.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W panelu Pędzle możesz tworzyć i nazywać ustawienia użytkownika oraz importować i eksportować ich biblioteki. Polecenie Edycja → Zdefiniuj ustawienie pędzla zapisuje widoczne zaznaczenie lub dokument jako próbkowaną końcówkę. Wbudowane pędzle są pomijane przy eksporcie."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Pole presets zawiera nazwane ustawienia, m.in. rozmiar, odstępy, dynamikę, teksturę i opcje pędzla podwójnego. Pole assets osadza próbkowane końcówki w Base64, po jednym bajcie krycia na piksel. Pole patterns osadza kafelki tekstur RGBA z niepremultiplikowaną alfą, po cztery bajty na piksel. Biblioteka zawiera zasoby, do których się odwołuje."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fbrush"
+                ],
+                [
+                  "format",
+                  "focale-brush-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Rozmiar pliku jest ograniczony do 256 MiB, dekodowane próbkowane końcówki do 64 MiB i dekodowane wzorce do 128 MiB. Wymiary, kotwice, identyfikatory, liczba bajtów i odwołania są sprawdzane. Brakujący zasób odrzuca import."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Import i eksport ABR obsługuje próbkowane i proceduralne pędzle. Nie każde ustawienie Photoshop dokładnie mapuje; zachowaj .fbrush jako natywną kopię zapasową."
+            ]
+          }
+        }
+      },
+      "patternFormat": {
+        "title": "Wzory (plik .fpattern)",
+        "description": "Kafelki RGBA wielokrotnego użytku z przenośnymi metadanymi. Identyczne piksele nie są zapisywane wielokrotnie.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Importowanie lub eksportowanie z selektora wzorców. Edycja → Zdefiniuj wzór przechwytuje dokument lub twardy prostokątny wybór bez rozjaśniania. Edytowanie zapisanego wzorca otwiera niezależną kopię; zdefiniuj edytowany wynik jako nowe ustawienie wstępne."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "W presets zapisywane są id, name, patternId i opcjonalne groupPath. Pole assets zawiera identyfikatory wyznaczone na podstawie zawartości, pola width i height oraz rgba w Base64, w kolejności wierszowej, z niepremultiplikowaną alfą. Kilka zestawów może współdzielić jeden zasób. Plik przechowuje spłaszczone kafelki, bez źródłowych warstw dokumentu."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fpattern"
+                ],
+                [
+                  "format",
+                  "focale-pattern-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Plik może mieć do 256 MiB, a zdekodowane dane RGBA do 128 MiB. Maksymalnie obsługiwanych jest 4096 zestawów ustawień i zasobów, 4096 pikseli na osi kafelka i 16 milionów pikseli na kafelek. Sprawdzane są identyfikatory i dokładne długości danych w bajtach."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Import PAT konwertuje obsługiwane tryby kolorów na ośmiobitowy format RGBA. Eksport PAT zachowuje obsługiwane piksele kafelków, nazwy, kolejność i grupy. Wbudowane wzory są pomijane w eksportach natywnych."
+            ]
+          }
+        }
+      },
+      "shapeFormat": {
+        "title": "Kształty (plik .fshape)",
+        "description": "Nazwane kontury wektorowe z proporcjami i edytowalną geometrią Béziera.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W katalogu kształtów własnych możesz importować i eksportować kształty użytkownika. Narysuj kształt jako warstwę kształtu, aby móc dalej edytować jego geometrię. Usunięcie wpisu z katalogu nie zmieni kształtów, które już umieszczono w dokumentach."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Pole presets zawiera id, name, sourceAspectRatio, groupPath, sortOrder i outline. Podścieżki zawierają znormalizowane punkty kotwiczenia ze względnymi uchwytami inX/inY i outX/outY, informację o domknięciu, operacje łączenia oraz reguły wypełnienia. Biblioteka nie zawiera pikseli rastrowych."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fshape"
+                ],
+                [
+                  "format",
+                  "focale-custom-shape-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Biblioteka jest ograniczona do 128 MiB i 8,192 presetów; jeden preset do 16 MiB i 100,000 kotwic. Nazwy, współrzędne i hierarchia są ograniczone. Zderzenie tożsamości otrzymuje nowy id; nieprawidłowo uformowane wpisy odrzucają bibliotekę."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Import i eksport CSH zachowują obsługiwane kontury, uchwyty, proporcje, porządkowanie, grupy i operacje wypełniania. .fcshape jest wewnętrzną pamięcią podręczną dla każdego wpisu; użyj .fshape do wymiany."
+            ]
+          }
+        }
+      },
+      "styleFormat": {
+        "title": "Style warstw (.fstyle)",
+        "description": "Edytowalne efekty warstwy i zaawansowane ustawienia mieszania.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Panel Style służy do przechwytywania lub stosowania stylu warstwy oraz importowania lub eksportowania bibliotek. Zastosowanie stylu jest cofalne; edytowanie katalogu nie powoduje modyfikacji otwartych dokumentów. Wbudowane style nie są eksportowane."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "W polu presets znajdują się nazwane obiekty stylów, opcjonalne grupy, wartość fillOpacity, efekty i zakresy „Mieszaj gdy”. Zarówno włączone, jak i wyłączone efekty pozostają edytowalne. Biblioteka przechowuje definicje stylów zamiast wyrenderowanych miniatur.",
+              "Każdy wpis opcjonalnej tablicy patterns zawiera id, width, height, piksele rgba z niepremultiplikowaną alfą w Base64 i opcjonalną nazwę wyświetlaną. Pole patterns[].name jest niezależne od wymaganego pola presets[].name każdego stylu. Jeśli nazwa desenia jest pusta lub jej brak, przy imporcie zostanie użyta nazwa biblioteki z kolejnym numerem. Nazwy są pozbawiane skrajnych odstępów, a desenie grupowane pod nazwą biblioteki. Nadal można wczytywać pliki w wersji 1 bez nazw deseni."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fstyle"
+                ],
+                [
+                  "format",
+                  "focale-style-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 256 MiB dla pliku, 256 MiB dla zdekodowanych pikseli deseni i 4096 ustawień. Nazwa i identyfikator mogą mieć do 4096 jednostek kodowych UTF-16, a grupy do 32 poziomów. Nieprawidłowy lub powtórzony wpis powoduje odrzucenie biblioteki."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Import i eksport ASL przenosi obsługiwane efekty oraz ich osadzone desenie. Format .fstyle osadza również desenie używane w nakładkach, obrysach i teksturach fazowania. Gradienty szumowe Adobe i niektóre efekty mogą wyglądać inaczej niż w oryginale."
+            ]
+          }
+        }
+      },
+      "swatchFormat": {
+        "title": "Próbki kolorów (.fswatch)",
+        "description": "Nazwane kolory zapisane jako przenośne wartości ARGB z niepremultiplikowaną alfą.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Panel Próbki służy do przechwytywania, usuwania, importowania i eksportowania kolorów użytkownika. Wybranie próbki zmienia bieżący kolor. Edytowanie katalogu nie powoduje zmiany koloru istniejących dokumentów."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Każdy wpis w presets zawiera id, name, color i opcjonalne groupPath. Wartość color to liczba całkowita bez znaku z upakowanymi składowymi ARGB i niepremultiplikowaną alfą, a nie ciąg CSS. Na przykład 4278190080 oznacza kryjącą czerń."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fswatch"
+                ],
+                [
+                  "format",
+                  "focale-color-swatches"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 16 MiB i 4096 wpisów. Nazwy i identyfikatory mogą mieć do 4096 jednostek kodowych UTF-16, a ścieżki grup do 32 segmentów. Przy konflikcie identyfikatorów import nadaje nowy identyfikator. Wbudowane wpisy są pomijane."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "ACO obsługuje import i eksport nazwanych kolorów. ASE importuje próbki i grupy; ACT importuje tabele kolorów bez przezroczystego wpisu. ASE i ACT są tylko do importu. Użyj pliku .fswatch, aby zachować natywną alfa, nazwy, identyfikatory i grupy.",
+              "ACB importuje nazwane wpisy z książki kolorów, pomija symbole zastępcze i zachowuje kody katalogowe w natywnych identyfikatorach. Kolory te mogą rozpoznawać atramenty ADO systemu dopasowania. ASE, ACT i ACB są tylko importowane; .fswatch zachowuje natywne kolory, nazwy i grupy."
+            ]
+          }
+        }
+      },
+      "gradientFormat": {
+        "title": "Gradienty (plik .fgradient)",
+        "description": "Stopy koloru i alfa, punkty środkowe i ustawienia interpolacji.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Wspólny edytor gradientów importuje i eksportuje katalog użytkownika. Wybierz ustawienia wstępne, aby zmienić bieżący gradient. Zmiana wpisu katalogu nie zastępuje gradientów już przechowywanych w dokumentach."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Każdy wpis w presets zawiera id, name, opcjonalne groupPath oraz gradient. Pole gradient zawiera interpolation i uporządkowane punkty z polami position, color (upakowane ARGB) oraz opcjonalnym midpoint. Format Focale zachowuje oryginalne wartości gradientu."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fgradient"
+                ],
+                [
+                  "format",
+                  "focale-gradient-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 16 MiB i 4096 wpisów. Gradient ma od 2 do 256 ściśle uporządkowanych punktów obejmujących zakres od 0 do 1. Nieznany sposób interpolacji, powtórzony identyfikator lub błędny punkt powoduje odrzucenie całego pliku."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "GRD obsługuje import i eksport obsługiwanych gradientów jednolitych. Eksport kwantyzuje pozycje i punkty środkowe oraz pomija natywny wybór interpolacji i grupy. Stopy szumów i kontekstowo zależne nie są importowane. Użyj .fgradient, aby uzyskać pełną bibliotekę natywną."
+            ]
+          }
+        }
+      },
+      "curveFormat": {
+        "title": "Krzywe (plik .fcurve)",
+        "description": "Wielokrotnego użytku kompozyt, czerwony, zielony i niebieski ton krzywych.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W oknie Krzywe możesz importować lub eksportować katalog ustawień. Zastosowanie ustawienia zmienia bieżące dopasowanie. Edycja samego katalogu nie wpływa na wcześniejsze dopasowania."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Każdy wpis w presets zawiera id, name, opcjonalne groupPath oraz curves z polami rgb, red, green i blue. Każda krzywa jest płaską tablicą: najpierw podaje się wszystkie wejściowe współrzędne x, potem odpowiadające im wyjściowe wartości y. [0, 1, 0, 1] to dwupunktowa krzywa tożsamościowa."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fcurve"
+                ],
+                [
+                  "format",
+                  "focale-curve-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 16 MiB i 4096 wpisów. Każda krzywa ma od 2 do 256 punktów w znormalizowanym kwadracie jednostkowym. Wartości wejściowe muszą być ściśle rosnące i obejmować końce zakresu 0 i 1. Nieprawidłowe dane powodują odrzucenie biblioteki."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "ACV obsługuje import i eksport. Import dodaje obsługiwane krzywe czterokanałowe; eksport zapisuje bieżący zestaw krzywych, a nie cały katalog, z dokładnością numeryczną Adobe. Użyj pliku .fcurve, aby uzyskać pełną bibliotekę natywną."
+            ]
+          }
+        }
+      },
+      "actionFormat": {
+        "title": "Akcje (plik .faction)",
+        "description": "Przenośny zestaw akcji z uporządkowanymi krokami i zasobami do malowania.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Użyj panelu Akcje, aby importować, eksportować, nagrywać i odtwarzać zestaw akcji. Przejrzyj każdy krok przed zastosowaniem. Plik → Automatyzacja → Wsad stosuje wybraną akcję do wielu plików."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "UTF-8 JSON z wyraźnym znacznikiem formatu i wersją. Bieżący czytnik i pisarz używają wersji 1. Przykład pokazuje kopertę biblioteki; pełne odniesienie opisuje kompletne schematy wartości.",
+              "Obiekt nadrzędny zawiera jeden zestaw operacji z krokami oraz pola sampledTips i patterns. Każdy krok ma pola id, enabled, operation i parametry o określonych typach. Używane końcówki pędzla głównego i podwójnego oraz desenie są osadzone. Dzięki temu operacje malowania nie zależą od katalogu zasobów na innym komputerze."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".faction"
+                ],
+                [
+                  "format",
+                  "focale-action-set"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Kodowanie",
+                  "JSON UTF-8"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 256 MiB, 2048 operacji i 32 768 kroków. Po dekodowaniu końcówki mogą łącznie zajmować 64 MiB, a desenie 128 MiB. Podczas importu nadawane są nowe identyfikatory. Nieznane operacje i parametry są zachowywane jako nieobsługiwane. Starsza wersja aplikacji ich nie wykonuje."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Przy imporcie i eksporcie ATN odtwarzane są tylko operacje mające odpowiednik w Focale. Nieobsługiwane zdarzenia pozostają wyłączone. Do przenoszenia pojedynczego zestawu w formacie Focale używaj .faction. Wewnętrzny katalog aplikacji może zawierać wiele zestawów."
+            ]
+          }
+        }
+      },
+      "levelsFormat": {
+        "title": "Poziomy (plik .flevels)",
+        "description": "Samodzielne natywne ustawienie zawierające wszystkie ustawienia tej korekty.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W edytorze tej regulacji polecenie Załaduj ustawienia wstępne akceptuje plik Focale lub jego odpowiednik Photoshop. Zapisz ustawienia wstępne Focale zachowuje natywną precyzję. Eksportuj ustawienia wstępne Photoshop zapisuje plik Adobe."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura JSON w UTF-8 zawiera pole format o wartości focale-adjustment-preset, całkowitą wartość version równą 1, odpowiednie kind i kompletny obiekt settings. Jeden plik przechowuje jeden zestaw ustawień, bez zewnętrznych zasobów i identyfikatora warstwy. Wymagane są wszystkie pola ustawień, również te o wartościach domyślnych."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".flevels"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "levels"
+                ],
+                [
+                  "Photoshop",
+                  ".alv"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar: 64 KiB. Nieprawidłowy typ lub wersja, brakujące lub nieznane ustawienia, wartości nieliczbowe lub nieskończone, wartości poza zakresem i przełączniki ułamkowe odrzucają cały plik. Nic nie jest zaciśnięte ani cicho zastąpione."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Oba formaty obsługują import i eksport. Format programu Photoshop obejmuje obsługiwane ustawienia i może kwantyzować wartości. Dokładną kopię wartości Focale zachowasz w formacie natywnym."
+            ]
+          }
+        }
+      },
+      "hueSaturationFormat": {
+        "title": "Plik odcienia/nasycenia (.fhuesaturation)",
+        "description": "Samodzielne natywne ustawienie zawierające wszystkie ustawienia tej korekty.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W edytorze tej regulacji polecenie Załaduj ustawienia wstępne akceptuje plik Focale lub jego odpowiednik Photoshop. Zapisz ustawienia wstępne Focale zachowuje natywną precyzję. Eksportuj ustawienia wstępne Photoshop zapisuje plik Adobe."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura JSON w UTF-8 zawiera pole format o wartości focale-adjustment-preset, całkowitą wartość version równą 1, odpowiednie kind i kompletny obiekt settings. Jeden plik przechowuje jeden zestaw ustawień, bez zewnętrznych zasobów i identyfikatora warstwy. Wymagane są wszystkie pola ustawień, również te o wartościach domyślnych."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fhuesaturation"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "hueSaturation"
+                ],
+                [
+                  "Photoshop",
+                  ".ahu"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar: 64 KiB. Nieprawidłowy typ lub wersja, brakujące lub nieznane ustawienia, wartości nieliczbowe lub nieskończone, wartości poza zakresem i przełączniki ułamkowe odrzucają cały plik. Nic nie jest zaciśnięte ani cicho zastąpione."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Oba formaty obsługują import i eksport. Format programu Photoshop obejmuje obsługiwane ustawienia i może kwantyzować wartości. Dokładną kopię wartości Focale zachowasz w formacie natywnym."
+            ]
+          }
+        }
+      },
+      "selectiveColorFormat": {
+        "title": "Kolor selektywny (.fselectivecolor)",
+        "description": "Samodzielne natywne ustawienie zawierające wszystkie ustawienia tej korekty.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W edytorze tej regulacji polecenie Załaduj ustawienia wstępne akceptuje plik Focale lub jego odpowiednik Photoshop. Zapisz ustawienia wstępne Focale zachowuje natywną precyzję. Eksportuj ustawienia wstępne Photoshop zapisuje plik Adobe."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura JSON w UTF-8 zawiera pole format o wartości focale-adjustment-preset, całkowitą wartość version równą 1, odpowiednie kind i kompletny obiekt settings. Jeden plik przechowuje jeden zestaw ustawień, bez zewnętrznych zasobów i identyfikatora warstwy. Wymagane są wszystkie pola ustawień, również te o wartościach domyślnych."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fselectivecolor"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "selectiveColor"
+                ],
+                [
+                  "Photoshop",
+                  ".asv"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar: 64 KiB. Nieprawidłowy typ lub wersja, brakujące lub nieznane ustawienia, wartości nieliczbowe lub nieskończone, wartości poza zakresem i przełączniki ułamkowe odrzucają cały plik. Nic nie jest zaciśnięte ani cicho zastąpione."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Oba formaty obsługują import i eksport. Format programu Photoshop obejmuje obsługiwane ustawienia i może kwantyzować wartości. Dokładną kopię wartości Focale zachowasz w formacie natywnym."
+            ]
+          }
+        }
+      },
+      "channelMixerFormat": {
+        "title": "Mikser kanałów (.fchannelmixer)",
+        "description": "Samodzielne natywne ustawienie zawierające wszystkie ustawienia tej korekty.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W edytorze tej regulacji polecenie Załaduj ustawienia wstępne akceptuje plik Focale lub jego odpowiednik Photoshop. Zapisz ustawienia wstępne Focale zachowuje natywną precyzję. Eksportuj ustawienia wstępne Photoshop zapisuje plik Adobe."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura JSON w UTF-8 zawiera pole format o wartości focale-adjustment-preset, całkowitą wartość version równą 1, odpowiednie kind i kompletny obiekt settings. Jeden plik przechowuje jeden zestaw ustawień, bez zewnętrznych zasobów i identyfikatora warstwy. Wymagane są wszystkie pola ustawień, również te o wartościach domyślnych."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fchannelmixer"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "channelMixer"
+                ],
+                [
+                  "Photoshop",
+                  ".cha"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar: 64 KiB. Nieprawidłowy typ lub wersja, brakujące lub nieznane ustawienia, wartości nieliczbowe lub nieskończone, wartości poza zakresem i przełączniki ułamkowe odrzucają cały plik. Nic nie jest zaciśnięte ani cicho zastąpione."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Oba formaty obsługują import i eksport. Format programu Photoshop obejmuje obsługiwane ustawienia i może kwantyzować wartości. Dokładną kopię wartości Focale zachowasz w formacie natywnym."
+            ]
+          }
+        }
+      },
+      "contourFormat": {
+        "title": "Kontury efektów (.fcontour)",
+        "description": "Nazwane krzywe spadku dla efektów warstwy, z gładkimi punktami i narożnikami.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Selektor konturów zapisuje bieżącą krzywą jako nazwane ustawienie wstępne i importuje lub eksportuje biblioteki użytkownika jako .fcontour lub .shc. Wbudowane wpisy są wyłączone z eksportu. Edycje katalogu nie zmieniają już zastosowanych efektów."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Każdy wpis w presets zawiera id, name, opcjonalne groupPath oraz curve. Punkt gładki ma postać [x, y], a narożnik [x, y, 1]. Współrzędne Focale mieszczą się w zakresie 0–1. Zakres efektu i wygładzanie pozostają w stylu warstwy."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fcontour"
+                ],
+                [
+                  "format",
+                  "focale-contour-presets"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Photoshop",
+                  ".shc"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Limity wynoszą 16 MiB i 4096 wpisów. Nazwy i identyfikatory mogą mieć do 4096 jednostek kodowych UTF-16, a grupy do 32 segmentów. Zapisywane krzywe mają od 2 do 256 punktów o skończonych współrzędnych. Podczas odczytu współrzędne są ograniczane do zakresu i sortowane. Niemal równe pozycje x są scalane, a brakujące punkty końcowe uzupełniane. Nieprawidłowe wpisy i powtórzone identyfikatory powodują odrzucenie biblioteki.",
+              "Krzywa musi nadal pasować do 256 punktów po normalizacji i wstawieniu brakujących punktów końcowych, w przeciwnym razie import zostanie odrzucony."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "SHC importuje i eksportuje nazwy, punkty i narożniki. Eksport zaokrągla współrzędne do siatki 0-255 i łączy punkty w tym samym punkcie x. Użyj pliku .fcontour, aby zachować macierzystą precyzję, identyfikatory i grupy."
+            ]
+          }
+        }
+      },
+      "blackAndWhiteFormat": {
+        "title": "Czarno-białe (.fblackandwhite)",
+        "description": "Kompletne natywne czarno-białe wagi i odcienie.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W edytorze tej regulacji polecenie Załaduj ustawienia wstępne akceptuje plik Focale lub jego odpowiednik Photoshop. Zapisz ustawienia wstępne Focale zachowuje natywną precyzję. Eksportuj ustawienia wstępne Photoshop zapisuje plik Adobe."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura JSON w UTF-8 zawiera pole format o wartości focale-adjustment-preset, całkowitą wartość version równą 1, odpowiednie kind i kompletny obiekt settings. Jeden plik przechowuje jeden zestaw ustawień, bez zewnętrznych zasobów i identyfikatora warstwy. Wymagane są wszystkie pola ustawień, również te o wartościach domyślnych.",
+              "Sześć wag kolorów (czerwienie, żółcie, zielenie, cyjany, błękity i magenty) przyjmuje wartości od −2 do 3. Pole tint ma wartość 0 lub 1, a tintColor jest liczbą całkowitą bez znaku kodującą ARGB. Wymaganych jest wszystkich osiem parametrów."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fblackandwhite"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "blackAndWhite"
+                ],
+                [
+                  "Photoshop",
+                  ".blw"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar: 64 KiB. Nieprawidłowy typ lub wersja, brakujące lub nieznane ustawienia, wartości nieliczbowe lub nieskończone, wartości poza zakresem i przełączniki ułamkowe odrzucają cały plik. Nic nie jest zaciśnięte ani cicho zastąpione."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Oba formaty obsługują import i eksport. Format programu Photoshop obejmuje obsługiwane ustawienia i może kwantyzować wartości. Dokładną kopię wartości Focale zachowasz w formacie natywnym."
+            ]
+          }
+        }
+      },
+      "duotoneFormat": {
+        "title": "Dwukolorowy (.fduotone)",
+        "description": "Przenośne farby drukarskie, podgląd kolorów i krzywe pokrycia.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W dokumencie duotonowym menu Obraz → Tryb udostępnia polecenia wczytywania opcji duotonu i zapisu ustawień duotonu. Wczytanie ustawień zastępuje sposób odwzorowania szarości na farby w jednej operacji, którą można cofnąć."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Pole settings zawiera od jednej do czterech farb w ustalonej kolejności. Każda ma pole name bez skrajnych odstępów, kryjący kolor ARGB w color i zakodowaną w Base64 krzywą curve o długości dokładnie 256 bajtów pokrycia. Opcjonalne photoshopData zachowuje oryginalne dane Adobe. Rozpoznane kolory ze wzorników są zapisywane razem z plikiem."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fduotone"
+                ],
+                [
+                  "format",
+                  "focale-duotone-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Photoshop",
+                  ".ado"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalny rozmiar to 128 KiB. Plik może zawierać od jednej do czterech farb, do 63 jednostek kodowych UTF-16 na nazwę, dokładnie 256 bajtów na krzywą i do 64 KiB danych Adobe. Brakujące, nieznane lub nieprawidłowe dane powodują odrzucenie całego pliku."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Pliki ADO można jedynie importować jako ustawienia. Farby z systemów dopasowywania barw wymagają odpowiedniego zaimportowanego wzornika ACB do ustalenia ich koloru. Po zapisaniu w .fduotone ustalone kolory i krzywe Focale nie wymagają już wzornika."
+            ]
+          }
+        }
+      },
+      "cameraRawFormat": {
+        "title": "Camera Raw (.fcameraraw)",
+        "description": "Pełna receptura rozwoju z wbudowanymi profilami i maskami lokalnymi.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "Na pasku ustawień wstępnych Camera Raw, Load akceptuje plik Focale lub Camera Raw XMP; Eksport zapisuje bieżącą natywną recepturę. Przycisk plus nadal zapisuje nazwane lokalne ustawienie wstępne."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Pole settings zawiera pełne ustawienia wywoływania Focale: tonalność, kolory, krzywą, szczegóły, optykę, geometrię, kalibrację i maski lokalne. Współczynniki korekcji optycznej i własny wyjściowy profil ICC RGB są osadzone. Pomijanie pól opcjonalnych podlega regułom opisanym w dokumentacji formatu."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fcameraraw"
+                ],
+                [
+                  "format",
+                  "focale-camera-raw-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "Photoshop",
+                  ".xmp"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalnie 24 MiB, w tym maksymalnie 16 MiB dekodowanych danych ICC, 16 lokalnych masek, łącznie 4096 punktów pędzla i cztery prowadnice geometrii. Brakujące wymagane pola, nieznane wartości, nieprawidłowe profile lub ustawienia poza zakresem odrzucają plik bez cichej zmiany."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Podczas importu pliku XMP z programu Camera Raw obsługiwane pola zastępują odpowiednie bieżące ustawienia. Import w formacie Focale przywraca pełny zestaw ustawień bez ponownego dobierania profilu obiektywu. Filtr Camera Raw dostosowuje ustawienia właściwe dla matrycy do obrazu rastrowego. Wynik po eksporcie w formacie Focale może się różnić od obrazu uzyskanego w oprogramowaniu Adobe."
+            ]
+          }
+        }
+      },
+      "colorLookupFormat": {
+        "title": "Wyszukiwanie kolorów (.fcolorlookup)",
+        "description": "Przenośna tabela wyszukiwania kolorów zachowująca natywną dokładność próbki.",
+        "sections": {
+          "use": {
+            "title": "Zastosowanie w aplikacji",
+            "paragraphs": [
+              "W oknie „Tablica kolorów” polecenie „Wczytaj” przyjmuje pliki .fcolorlookup i .cube. Po wczytaniu tablicy możesz wyeksportować ją w całości poleceniem „Zapisz ustawienie Focale”."
+            ]
+          },
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Struktura dopasowania zawiera kind o wartości colorLookup i pusty obiekt settings. Obowiązkowy obiekt lookupTable zawiera name, size, wartości RGB oraz opcjonalne tablice domainMinimum i domainMaximum dla zakresów innych niż domyślne. Próbki zachowują pierwotne wartości float32."
+            ],
+            "table": {
+              "headers": [
+                "Pole",
+                "Wartość"
+              ],
+              "rows": [
+                [
+                  "Rozszerzenie",
+                  ".fcolorlookup"
+                ],
+                [
+                  "format",
+                  "focale-adjustment-preset"
+                ],
+                [
+                  "version",
+                  "1"
+                ],
+                [
+                  "kind",
+                  "colorLookup"
+                ],
+                [
+                  "Photoshop",
+                  ".cube"
+                ]
+              ]
+            }
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Maksymalnie 32 MiB. Rozmiar sześcianu wynosi 2–64, z dokładnie size³ × 3 skończonymi próbkami, nazwą maksymalnie 4096 jednostek UTF-16 i prawidłowymi domenami kanałów. Brakująca lub nieprawidłowa tabela odrzuca cały preset."
+            ]
+          },
+          "exchange": {
+            "title": "Wymiana plików z programem Photoshop",
+            "paragraphs": [
+              "Pliki CUBE można jedynie importować. Obsługiwane tablice jednowymiarowe są rozwijane do trójwymiarowej kostki. Eksport w formacie Focale zachowuje gotową tablicę. Oryginalny plik CUBE nie jest już potrzebny."
+            ]
+          }
+        }
+      },
+      "faq": {
+        "title": "Często zadawane pytania",
+        "description": "Cena, prywatność, platformy, pliki Photoshop, tablety graficzne i inne typowe pytania dotyczące Focale.",
+        "sections": {
+          "what": {
+            "title": "Czym jest Focale?",
+            "paragraphs": [
+              "Focale to edytor zdjęć i grafiki wektorowej dla systemów Linux, Windows i macOS. W jednej aplikacji możesz retuszować zdjęcia na warstwach, wprowadzać niedestrukcyjne korekty, wywoływać pliki RAW i tworzyć edytowalne ilustracje wektorowe."
+            ]
+          },
+          "cost": {
+            "title": "Czy Focale jest bezpłatne?",
+            "paragraphs": [
+              "Focale jest obecnie w fazie alfa i można je pobrać z tej strony. Decyzja o przyszłym modelu finansowania jeszcze nie zapadła. Dobrowolne wpłaty pomagają rozwijać aplikację."
+            ]
+          },
+          "privacy": {
+            "title": "Czy moje zdjęcia są gdzieś przesyłane?",
+            "paragraphs": [
+              "Nie. Focale otwiera, edytuje i zapisuje dokumenty na Twoim komputerze, także bez połączenia z internetem. Wersje z obsługą raportowania błędów wysyłają informacje techniczne o błędach tylko przy włączonej odpowiedniej opcji w ustawieniach diagnostyki."
+            ]
+          },
+          "photoshop": {
+            "title": "Czy w Focale można otwierać pliki programu Photoshop?",
+            "paragraphs": [
+              "Tak. Pliki PSD i PSB otwierają się jako dokumenty z warstwami. Tekst, kształty, maski, warstwy dopasowania, obiekty inteligentne i efekty warstw możesz dalej edytować w zakresie obsługiwanym przez Focale, a następnie wyeksportować dokument do PSD. Nie wymaga to instalacji programu Photoshop."
+            ]
+          },
+          "alternative": {
+            "title": "Czy Focale może zastąpić program Photoshop lub GIMP?",
+            "paragraphs": [
+              "Focale powstało dla osób szukających zaawansowanego edytora o znajomym interfejsie, który działa natywnie zarówno na Linuksie, jak i w Windows oraz macOS. Nazwy narzędzi i skróty nawiązują do powszechnie stosowanych konwencji, więc możesz wykorzystać doświadczenie z innych edytorów. Focale wciąż się rozwija. Listę najnowszych zmian znajdziesz w informacjach o wydaniach."
+            ]
+          },
+          "linux": {
+            "title": "Czy Focale działa na Linuksie?",
+            "paragraphs": [
+              "Tak. Focale powstało na Linuksie i od początku w pełni go obsługuje. W sekcji pobierania znajdziesz pakiet dla systemów x86-64, a wymagania opisano w rozdziale „Obsługiwane platformy”."
+            ]
+          },
+          "tablet": {
+            "title": "Czy Focale obsługuje tablety graficzne?",
+            "paragraphs": [
+              "Tak. Nacisk pióra może sterować rozmiarem, kryciem i przepływem pędzla. W przypadku obrysów wektorowych nacisk można zapisać jako edytowalny profil szerokości. Obsługa tej funkcji zależy od sterownika tabletu i systemu operacyjnego."
+            ]
+          },
+          "raw": {
+            "title": "Czy mogę edytować zdjęcia RAW?",
+            "paragraphs": [
+              "Tak. Otwarcie pliku RAW z aparatu uruchamia przestrzeń wywoływania zdjęć z balansem bieli, ekspozycją, krzywymi, redukcją szumu, korekcją obiektywu i dopasowaniami lokalnymi. Lista obsługiwanych aparatów zależy od dołączonego dekodera RAW."
+            ]
+          },
+          "vector": {
+            "title": "Czy mogę tworzyć ilustracje wektorowe i logo?",
+            "paragraphs": [
+              "Tak. W dokumentach wektorowych znajdziesz pióro, narzędzia kształtów, operacje logiczne, siatki gradientu, symbole, połączone ramki tekstowe i wektoryzację obrazów. Możesz otwierać i zapisywać pliki SVG, PDF oraz pliki AI zgodne z PDF."
+            ]
+          },
+          "languages": {
+            "title": "Jakie języki są dostępne?",
+            "paragraphs": [
+              "Z tej strony i programu Focale 0.0.26 można korzystać po polsku, angielsku, francusku, hiszpańsku, włosku, portugalsku, niemiecku, rosyjsku, japońsku i chińsku (pismo uproszczone i tradycyjne)."
+            ]
+          },
+          "help": {
+            "title": "Gdzie mogę uzyskać pomoc lub zgłosić błąd?",
+            "paragraphs": [
+              "W społeczności Focale możesz zadawać pytania, proponować funkcje i zgłaszać błędy. Przy zgłoszeniu podaj wersję Focale i system operacyjny oraz opisz kroki prowadzące do problemu."
+            ]
+          }
+        }
+      },
+      "removeBackground": {
+        "title": "Usuwanie tła ze zdjęcia",
+        "description": "Wytnij osobę lub obiekt i uzyskaj przezroczyste tło, zachowując oryginalne piksele zdjęcia.",
+        "sections": {
+          "select": {
+            "title": "Zaznacz główny obiekt",
+            "steps": [
+              "Otwórz zdjęcie i zaznacz jego warstwę w panelu Warstwy.",
+              "Wybierz Szybkie zaznaczanie (W) i przeciągnij pędzlem po obiekcie. Zaznaczenie rozszerzy się do jego krawędzi. Aby odjąć błędnie włączone miejsca, maluj z wciśniętym klawiszem Alt (Option na macOS).",
+              "Jeśli tło jest jednolite, szybciej zadziała Magiczna różdżka. Kliknij nią tło i wybierz Zaznacz → Odwróć zaznaczenie."
+            ],
+            "tip": "Powiększ, aby sprawdzić trudne obszary, takie jak włosy, palce i przerwy między ramionami a ciałem."
+          },
+          "refine": {
+            "title": "Dopracuj włosy i miękkie krawędzie",
+            "steps": [
+              "W menu Zaznacz wybierz „Zaznacz i zamaskuj…”.",
+              "Zwiększ inteligentny promień, aby Focale ponownie przeanalizowało pas wokół krawędzi.",
+              "Przeciągnij pędzlem poprawiania krawędzi po włosach lub sierści, a następnie zatwierdź."
+            ]
+          },
+          "mask": {
+            "title": "Ukryj tło za pomocą maski",
+            "steps": [
+              "Wybierz Warstwa → Maska rastrowa → Odsłoń zaznaczenie.",
+              "Tło znika, ale jest tylko ukryte. Pomaluj maskę na biało, aby przywrócić części, czarną, aby ukryć więcej."
+            ],
+            "tip": "Maska pozwala w każdej chwili wrócić do krawędzi i ją poprawić, co jest trudniejsze po usunięciu pikseli. Zobacz „Zaznaczenia i maski”."
+          },
+          "export": {
+            "title": "Zapisz obraz z przezroczystością",
+            "paragraphs": [
+              "Zapisz projekt .focale, aby móc dalej edytować maskę. Do wykorzystania wyciętego obiektu w innym miejscu wybierz Plik → Eksportuj → Eksportuj jako… i wskaż PNG, WebP lub AVIF. Te formaty zachowują przezroczystość. JPEG wypełni przezroczyste miejsca kolorem tła."
+            ]
+          },
+          "alternatives": {
+            "title": "Inne sposoby usuwania tła",
+            "items": [
+              "Gumka tła usuwa piksele o kolorze podobnym do tego pod środkiem pędzla. Sprawdza się na jednolitym tle.",
+              "Magiczna gumka jednym kliknięciem usuwa obszar złożony z podobnych kolorów.",
+              "Filtr Kolor na alfę zamienia wskazany kolor, na przykład biel papieru, w przezroczystość i zachowuje miękkie krawędzie.",
+              "Te narzędzia trwale usuwają piksele. Jeśli chcesz zachować oryginał, najpierw powiel warstwę."
+            ]
+          }
+        }
+      },
+      "removeObjects": {
+        "title": "Usuwanie zbędnych obiektów i skaz",
+        "description": "Oczyść kurz, plamy, przewody, turystów i inne czynniki rozpraszające za pomocą narzędzi naprawczych i wypełnienia świadomego treści.",
+        "sections": {
+          "prepare": {
+            "title": "Retuszuj na osobnej warstwie",
+            "steps": [
+              "Nad zdjęciem utwórz pustą warstwę poleceniem Warstwa → Nowa → Nowa warstwa rastrowa.",
+              "W opcjach narzędzia do retuszu włącz „Próbkuj wszystkie warstwy”.",
+              "Retuszuj na nowej warstwie. Oryginalne zdjęcie pozostanie bez zmian. Później możesz zmniejszyć krycie warstwy lub wymazać pojedyncze poprawki."
+            ]
+          },
+          "spots": {
+            "title": "Małe plamy i kurz",
+            "steps": [
+              "Wybierz Punktowy pędzel korygujący (J).",
+              "Ustaw średnicę pędzla nieco większą od usuwanej plamki.",
+              "Kliknij skazę lub przeciągnij po niej pędzlem. Focale uzupełni ją teksturą z otoczenia, dopasowując jej jasność i kolor."
+            ]
+          },
+          "heal": {
+            "title": "Większe obszary z wybranym źródłem",
+            "steps": [
+              "Wybierz Pędzel korygujący lub Stempel (S).",
+              "Kliknij czysty fragment zdjęcia z klawiszem Alt (Option na macOS), aby wskazać źródło.",
+              "Zamaluj skazę. Pędzel korygujący wtapia skopiowaną teksturę w otoczenie. Stempel dokładnie kopiuje piksele, dzięki czemu lepiej sprawdza się przy ostrych krawędziach."
+            ],
+            "tip": "Gdy włączona jest opcja „Wyrównane”, punkt źródłowy podąża za pędzlem również między pociągnięciami. Wyłącz ją, aby każde nowe pociągnięcie rozpoczynało próbkowanie w tym samym punkcie."
+          },
+          "fill": {
+            "title": "Usuwanie całego obiektu",
+            "steps": [
+              "Obwiedź obiekt lassem, pozostawiając niewielki margines.",
+              "Wybierz Edycja → Wypełnianie z uwzględnieniem zawartości.",
+              "Pomaluj obszar próbkowania, aby powiedzieć Focale, skąd może wziąć teksturę, sprawdź podgląd i wyjmij wynik do nowej warstwy."
+            ],
+            "tip": "Dobrą alternatywą jest narzędzie Patch: wybierz defekt, a następnie przeciągnij zaznaczenie na czysty obszar."
+          },
+          "move": {
+            "title": "Przenieś obiekt w inne miejsce",
+            "paragraphs": [
+              "Narzędzie Przenoszenie z uwzględnieniem zawartości przenosi wybrany obiekt do innego miejsca i wypełnia pozostawioną przez niego lukę."
+            ]
+          }
+        }
+      },
+      "cropAndStraighten": {
+        "title": "Kadrowanie i prostowanie zdjęcia",
+        "description": "Popraw kompozycję, wyrównaj pochylony horyzont i skoryguj perspektywę budynków i dokumentów.",
+        "sections": {
+          "crop": {
+            "title": "Kadrowanie zdjęcia",
+            "steps": [
+              "Wybierz narzędzie Kadrowanie (C).",
+              "Przeciągnij, aby wyznaczyć ramkę kadrowania. Aby zachować proporcje, w sekcji Wymiary wybierz „Stałe proporcje” i podaj np. 3:2 lub 1:1. Opcja „Nakładka” wyświetla linie pomocnicze, np. siatkę trójpodziału.",
+              "Naciśnij Enter, aby zatwierdzić kadr, lub Esc, aby anulować."
+            ],
+            "tip": "Wyłącz opcję „Usuń piksele poza kadrem”, aby zachować ukryte obszary i móc później zmienić kadr."
+          },
+          "straighten": {
+            "title": "Wyprostuj horyzont",
+            "steps": [
+              "Wybierz Kadrowanie i kliknij „Wyprostuj” w opcjach narzędzia.",
+              "Narysuj linię wzdłuż czegoś, co powinno być poziome, na przykład horyzontu.",
+              "Focale obraca obraz, aby uczynić ten poziom linii. Dostosuj ramkę, a następnie naciśnij klawisz Enter."
+            ],
+            "tip": "Ustaw opcję Wypełnienie na Wypełnienie z uwzględnieniem zawartości, aby uzupełnić narożniki odsłonięte przez obrót zamiast pozostawiać je przezroczyste."
+          },
+          "perspective": {
+            "title": "Korekcja perspektywy",
+            "steps": [
+              "Wybierz narzędzie Kadrowanie perspektywiczne.",
+              "Przeciągnij, aby narysować ramkę, a następnie przesuń jej narożniki na coś, co powinno być prostokątne, takie jak obraz, dokument lub fasada.",
+              "Naciśnij Enter, aby wyprostować zaznaczony obszar do prostokąta."
+            ]
+          },
+          "other": {
+            "title": "Inne polecenia kadrowania",
+            "items": [
+              "Obraz → Przytnij do zaznaczenia przycina obraz do granic aktualnego zaznaczenia.",
+              "Obraz → Przytnij… usuwa przezroczyste lub jednolite obramowania.",
+              "Obraz → Rozmiar płótna… dodaje przestrzeń wokół obrazu bez skalowania go."
+            ]
+          }
+        }
+      },
+      "resizeImage": {
+        "title": "Zmiana rozmiaru obrazu",
+        "description": "Zmieniaj wymiary w pikselach lub rozmiar wydruku, zachowuj proporcje i przygotowuj kilka rozmiarów naraz.",
+        "sections": {
+          "resize": {
+            "title": "Zmiana rozmiaru obrazu",
+            "steps": [
+              "W menu Obraz wybierz „Rozmiar obrazu…”.",
+              "Pozostaw powiązanie szerokości z wysokością, aby zachować proporcje.",
+              "Wprowadź nową szerokość lub wysokość w pikselach lub jako procent, sprawdź nową pamięć pikseli i potwierdź."
+            ]
+          },
+          "print": {
+            "title": "Zmiana tylko rozmiaru wydruku",
+            "paragraphs": [
+              "Wyłącz ponowne próbkowanie, aby zachować wszystkie piksele i zmienić samą rozdzielczość podawaną w pikselach na cal. Zdjęcie o szerokości 3000 pikseli przy 300 ppi będzie miało na wydruku około 25 cm szerokości, a przy 150 ppi około 50 cm."
+            ]
+          },
+          "quality": {
+            "title": "Zachowaj najlepszą jakość",
+            "items": [
+              "Zmniejszanie obrazu jest bezpieczne. Powiększenie nie odtworzy szczegółów, których nie zarejestrowano. Przy dużym powiększeniu obraz będzie wyglądał na nieostry.",
+              "Zmień rozmiar tylko raz, na samym końcu. Każde kolejne skalowanie nieco zmiękcza obraz.",
+              "Zachowaj projekt w pełnym rozmiarze i eksportuj kopie o zmienionym rozmiarze zamiast zmieniać rozmiar oryginału."
+            ]
+          },
+          "canvas": {
+            "title": "Rozmiar obrazu czy rozmiar płótna?",
+            "paragraphs": [
+              "Polecenie „Rozmiar obrazu” skaluje cały obraz. Polecenie „Rozmiar płótna” zmienia obszar dokumentu bez skalowania: dodaje miejsce lub przycina krawędzie."
+            ]
+          },
+          "several": {
+            "title": "Eksport kilku rozmiarów naraz",
+            "paragraphs": [
+              "W menu Plik → Eksportuj → Eksportuj jako… dodaj wpisy w polu Rozmiary wyjściowe, na przykład 1x i 2x z przyrostkiem nazwy pliku. Aby zmienić rozmiar całego folderu ze zdjęciami, zobacz Przetwarzanie wsadowe. Pobierz"
+            ]
+          }
+        }
+      },
+      "fixExposureAndColor": {
+        "title": "Korekta ekspozycji i kolorów",
+        "description": "Rozjaśniaj ciemne zdjęcia, przywracaj kontrast, koryguj przebarwienia i popraw kolory dzięki edytowalnych warstwom regulacyjnym.",
+        "sections": {
+          "auto": {
+            "title": "Zacznij od automatycznej korekty",
+            "paragraphs": [
+              "Obraz → Automatyczny odcień, Automatyczny kontrast i Automatyczny kolor rozciągają odcienie obrazu do pełnego zakresu. Automatyczny kolor usuwa również większość przerzutów kolorów. Cofnij, jeśli wynik idzie zbyt daleko."
+            ]
+          },
+          "levels": {
+            "title": "Ustaw punkty czerni i bieli za pomocą poziomów",
+            "steps": [
+              "Wybierz Warstwa → Nowa warstwa dopasowania → Poziomy….",
+              "Spójrz na histogram: jeśli nie dociera do lewej lub prawej krawędzi, obrazowi brakuje głębokiej czerni lub czystej bieli.",
+              "Przesuń wejściowy suwak czerni do początku histogramu, a suwak bieli do jego końca.",
+              "Przesuń środkowy suwak, aby rozjaśnić lub przyciemnić półtony."
+            ]
+          },
+          "curves": {
+            "title": "Kształtuj kontrast za pomocą krzywych",
+            "steps": [
+              "Wybierz Warstwa → Nowa warstwa dopasowania → Krzywe….",
+              "Dodaj punkt w cieniu i nieco go obniż, a następnie dodaj punkt w świetle i popchnij go w górę: ta delikatna krzywa S dodaje kontrastu.",
+              "Aby usunąć dominantę barwną, dostosuj krzywą osobno dla kanału czerwonego, zielonego lub niebieskiego."
+            ],
+            "tip": "Focale utrzymuje krzywe gładkie i nigdy nie pozwala im odwrócić tonów, dzięki czemu można bezpiecznie dodać wiele punktów."
+          },
+          "shadows": {
+            "title": "Rozjaśnij cienie i odzyskaj szczegóły w światłach",
+            "paragraphs": [
+              "Dopasowanie „Cienie/światła” pozwala oddzielnie rozjaśniać ciemne partie i przyciemniać jasne. „Ekspozycja” działa w stopniach ekspozycji i dobrze sprawdza się w obrazach o dużej głębi bitowej."
+            ]
+          },
+          "colour": {
+            "title": "Dostosuj kolor i nasycenie",
+            "items": [
+              "Dopasowanie Intensywność kolorów mocniej nasyca kolory przygaszone niż te już intensywne. Pozwala to zachować naturalne odcienie skóry.",
+              "Dopasowanie Barwa/nasycenie zmienia wszystkie kolory lub pojedynczy wybrany zakres.",
+              "Aby ustawić balans bieli, użyj suwaków temperatury i tinty w filtrze Camera Raw."
+            ]
+          },
+          "editable": {
+            "title": "Zachowaj możliwość późniejszej edycji",
+            "paragraphs": [
+              "Warstwy dopasowania nie zmieniają pikseli zdjęcia. Kliknij taką warstwę dwukrotnie, aby zmienić jej ustawienia. Malując na masce, ograniczysz efekt do fragmentu obrazu, a zmniejszając krycie warstwy, osłabisz go."
+            ]
+          }
+        }
+      },
+      "blackAndWhite": {
+        "title": "Konwersja zdjęcia na czarno-białe",
+        "description": "Twórz wyraziste czarno-białe zdjęcia i decyduj, jakiemu odcieniowi szarości odpowiada każdy kolor.",
+        "sections": {
+          "adjustment": {
+            "title": "Użyj warstwy dopasowania Czarno-białe",
+            "steps": [
+              "Wybierz Warstwa → Nowa warstwa dopasowania → Czarno-białe….",
+              "Przesuń suwaki kolorów, aby określić, jak jasny będzie każdy kolor. Przyciemnianie błękitu sprawia, że niebo jest dramatyczne. Rozjaśnianie czerwieni i żółci rozjaśnia skórę.",
+              "Aby zwiększyć kontrast, dodaj nad nią warstwę dopasowania Krzywe."
+            ],
+            "tip": "Oryginalne kolorowe zdjęcie jest nadal w dokumencie. Ukryj warstwę dopasowania, aby porównać efekt, lub maluj na jej masce, aby przywrócić kolor w wybranych miejscach."
+          },
+          "tint": {
+            "title": "Nadaj odbitce odcień",
+            "paragraphs": [
+              "Włącz opcję odcienia regulacji czerni i bieli, aby utworzyć obraz w kolorze sepii lub o chłodnych odcieniach. Regulacja mapy gradientu zapewnia pełną kontrolę nad kolorami używanymi do cieni i świateł. Zmiana koloru"
+            ]
+          },
+          "mode": {
+            "title": "Konwersja całego dokumentu",
+            "paragraphs": [
+              "Obraz → Tryb → Skala szarości konwertuje dokument do pojedynczego kanału szarości. Odrzuca kolor na stałe i nie daje żadnej kontroli nad tym, jak kolory stają się szare, więc preferuj warstwę regulacji i konwertuj tylko wtedy, gdy wymagany jest plik skali szarości."
+            ]
+          }
+        }
+      },
+      "editRawPhotos": {
+        "title": "Edytuj zdjęcia RAW",
+        "description": "Opracowywanie plików RAW aparatu: balans bieli, ekspozycja, redukcja szumów, korekty obiektywu i lokalne regulacje.",
+        "sections": {
+          "why": {
+            "title": "Dlaczego fotografować w formacie RAW?",
+            "paragraphs": [
+              "Plik RAW zachowuje wszystkie dane zarejestrowane przez matrycę, z większym zakresem tonalnym niż JPEG. Możesz zmienić balans bieli i odzyskać światła i cienie przy znacznie mniejszej liczbie artefaktów."
+            ]
+          },
+          "develop": {
+            "title": "Wywołaj plik RAW",
+            "steps": [
+              "Wybierz plik RAW poleceniem Plik → Otwórz…. Otworzy się przestrzeń robocza Camera Raw.",
+              "Ustaw balans bieli za pomocą suwaków temperatury i tinty lub wybierz gotowe ustawienie.",
+              "Dostosuj ekspozycję, a następnie odzyskaj jasne i ciemne obszary za pomocą elementów sterujących światłami i cieniami.",
+              "Zastosuj redukcję szumów i ostrość oraz włącz korekty obiektywu dla aparatu i obiektywu.",
+              "Kliknij „Otwórz”. Wywołany obraz otworzy się jako dokument 16-bitowy z możliwością dalszej edycji ustawień RAW."
+            ],
+            "tip": "Użyj porównania przed/po i ostrzeżeń o przycinaniu, aby zobaczyć, które obszary są czysto białe lub czysto czarne."
+          },
+          "local": {
+            "title": "Popraw wybrany fragment obrazu",
+            "paragraphs": [
+              "Lokalne korekty stosują korekty za pomocą pędzla, gradientu liniowego lub promieniowego: przyciemniają niebo, rozjaśniają twarz lub dodają winietę."
+            ]
+          },
+          "layers": {
+            "title": "Korzystaj z narzędzi Camera Raw na dowolnej warstwie",
+            "paragraphs": [
+              "Filtr → Camera Raw filtr przenosi te same elementy sterujące do zwykłej warstwy. Przekonwertuj najpierw warstwę na inteligentne filtry, aby zachować edytowalne ustawienia."
+            ]
+          },
+          "original": {
+            "title": "Plik RAW pozostaje nietknięty",
+            "paragraphs": [
+              "Focale nigdy nie modyfikuje pliku RAW. Zapisz wynik jako projekt .focale lub go wyeksportuj, a oryginalny plik RAW zachowaj w archiwum. Możesz zapisywać ustawienia wywoływania, korzystać z nich ponownie i importować ustawienia XMP z programu Adobe Camera Raw."
+            ]
+          }
+        }
+      },
+      "panoramaAndHdr": {
+        "title": "Tworzenie panoramy lub obrazu HDR",
+        "description": "Łączenie kilku zdjęć w panoramę, scalanie ekspozycji w HDR lub łączenie stosów ostrości.",
+        "sections": {
+          "shoot": {
+            "title": "Jak fotografować z myślą o łączeniu zdjęć",
+            "items": [
+              "Panorama: nakładaj kolejne zdjęcia o około jedną trzecią, utrzymuj stałą ekspozycję i ostrość oraz obracaj się wokół aparatu zamiast chodzić.",
+              "HDR: wykonaj kilka ekspozycji tej samej sceny, na przykład −2, 0 i +2 EV, najlepiej na statywie.",
+              "Stack Focus: wykonaj kilka zdjęć skupionych na różnych odległościach bez przesuwania aparatu."
+            ]
+          },
+          "panorama": {
+            "title": "Połącz zdjęcia w panoramę",
+            "steps": [
+              "Wybierz Plik → Automatyzacja → Łączenie zdjęć w panoramę….",
+              "Dodaj od 2 do 32 zdjęć.",
+              "Wybierz układ. Opcja automatyczna sama dobiera sposób łączenia. Odwzorowania cylindryczne i sferyczne sprawdzają się przy szerokim kącie widzenia, a perspektywiczne przy kilku ujęciach. Tryby Kolaż i Tylko przemieszczenie ograniczają się do przesuwania obrazów.",
+              "Uruchom łączenie. Każde zdjęcie trafi na oddzielną warstwę z edytowalną maską, dzięki czemu później możesz dopracować każde łączenie."
+            ],
+            "tip": "Przytnij wynik, aby usunąć nieregularne przezroczyste krawędzie lub wypełnij je wypełnieniem zgodnym z zawartością."
+          },
+          "hdr": {
+            "title": "Scalanie ekspozycji do HDR",
+            "steps": [
+              "Wybierz Plik → Automatyzacja → Scalanie do HDR….",
+              "Dodaj zdjęcia z serii ekspozycji. Wszystkie muszą mieć te same wymiary.",
+              "Zachowaj wyrównanie włączone dla zdjęć z ręki i włącz Usuń duchy, jeśli coś przesunęło się między ujęciami.",
+              "Wybierz 32-bitowy HDR, aby zachować pełen zakres światła, lub 16-bitową fuzję ekspozycji, aby uzyskać gotowy do użycia obraz."
+            ]
+          },
+          "focus": {
+            "title": "Połącz zdjęcia o różnych płaszczyznach ostrości",
+            "steps": [
+              "Otwórz zdjęcia jako warstwy w jednym dokumencie i zaznacz je.",
+              "W menu Edycja wybierz „Automatycznie wyrównaj warstwy…”.",
+              "Wybierz Edycja → Automatycznie mieszaj warstwy… z obrazami stosu. Każda warstwa zachowuje najostrzejsze obszary przez swoją maskę."
+            ]
+          }
+        }
+      },
+      "vectorizeImage": {
+        "title": "Zamiana obrazu na grafikę wektorową",
+        "description": "Prześledź logo, szkic lub ilustrację w edytowalnych ścieżkach wektorowych i wyeksportuj je jako SVG lub PDF.",
+        "sections": {
+          "when": {
+            "title": "Kiedy wektoryzacja sprawdza się najlepiej",
+            "paragraphs": [
+              "Wektoryzacja zamienia obszary jednolitego koloru na ścieżki, które zachowują ostrość w każdym rozmiarze. Najlepiej sprawdza się w logo, ikonach, rysunkach kreskowych i ilustracjach o płaskich wypełnieniach. Zdjęcia tworzą wiele drobnych kształtów, dlatego lepiej pozostawić je w postaci rastrowej."
+            ]
+          },
+          "trace": {
+            "title": "Wektoryzacja obrazu",
+            "steps": [
+              "Utwórz lub otwórz dokument wektorowy.",
+              "Umieść obraz w dokumencie poleceniem Plik → Umieść osadzony… lub wklej go ze schowka.",
+              "Zaznacz obraz i wybierz polecenie „Wektoryzuj obraz…” z menu Zaznacz.",
+              "Wybierz opcję Czarno-biały z progiem dla grafiki liniowej lub Kolor z maksymalną liczbą kolorów.",
+              "Zwiększ promień szumów i minimalny obszar, aby zignorować plamy, i dostosuj tolerancję krzywej: niższa zachowuje więcej szczegółów, wyższa daje gładsze, prostsze ścieżki.",
+              "Porównaj oryginał z wynikiem wektoryzacji i wybierz „Rozwiń do ścieżek”."
+            ],
+            "tip": "Wektoryzować można obrazy do około jednego megapiksela. Większe obrazy najpierw zmniejsz. Aby uzyskać czystsze ścieżki, możesz wcześniej zwiększyć kontrast i usunąć tło."
+          },
+          "after": {
+            "title": "Po wektoryzacji",
+            "items": [
+              "Rezultatem jest grupa zwykłych ścieżek: przekoloruj je, połącz kształty za pomocą konstruktora kształtów lub uprość je.",
+              "Polecenie „Cofnij” przywróci oryginalny obraz w jednym kroku.",
+              "Zapisz projekt .fvector lub wyeksportuj SVG lub PDF do sieci, druku lub innego oprogramowania."
+            ]
+          }
+        }
+      },
+      "exportForWeb": {
+        "title": "Eksport obrazów do internetu",
+        "description": "Wybierz pomiędzy JPEG, PNG, WebP i AVIF, zrównoważyć jakość i rozmiar pliku, i wyeksportować kilka rozmiarów na raz.",
+        "sections": {
+          "format": {
+            "title": "Wybierz odpowiedni format",
+            "table": {
+              "headers": [
+                "Format",
+                "Najlepsze dla dzieci",
+                "Przezroczystość"
+              ],
+              "rows": [
+                [
+                  "JPEG",
+                  "Zdjęcia; format powszechnie obsługiwany",
+                  "Nie"
+                ],
+                [
+                  "PNG",
+                  "Zrzuty ekranu, logo i grafiki o ostrych krawędziach",
+                  "Tak"
+                ],
+                [
+                  "WebP",
+                  "Grafiki i zdjęcia; Focale obecnie zapisuje format bezstratnie",
+                  "Tak"
+                ],
+                [
+                  "AVIF",
+                  "Zdjęcia o możliwie małym rozmiarze pliku",
+                  "Tak"
+                ],
+                [
+                  "SVG",
+                  "Logo i ikony z dokumentów wektorowych",
+                  "Tak"
+                ]
+              ]
+            }
+          },
+          "export": {
+            "title": "Eksportowanie obrazu",
+            "steps": [
+              "W menu Plik → Eksportuj wybierz „Eksportuj jako…”.",
+              "Wybierz format i ustaw jakość. Porównaj oryginał z podglądem eksportu i sprawdź szacowany rozmiar pliku.",
+              "Ustaw wymiary i dodaj wpisy w obszarze Rozmiary wyjściowe dla ekranów o dużej gęstości, na przykład 1x i 2x z przyrostkiem nazwy pliku.",
+              "Eksport. Twój projekt .focale nie jest modyfikowany."
+            ],
+            "tip": "Włącz profil Embed sRGB, aby kolory wyglądały tak samo w każdej przeglądarce."
+          },
+          "quick": {
+            "title": "Eksport ponownie szybko",
+            "paragraphs": [
+              "Polecenie Plik → Eksportuj → Szybki eksport używa ostatniego formatu i ustawień bez otwierania okna. Polecenie „Eksportuj ponownie” powtarza ostatni eksport."
+            ]
+          },
+          "parts": {
+            "title": "Eksportowanie warstw, obszarów roboczych lub kawałków",
+            "paragraphs": [
+              "Polecenie Plik → Eksportuj → Eksportuj zaznaczone zasoby… zapisuje wybrane warstwy, grupy lub obszary robocze jako osobne pliki. Aby wyeksportować plasterki projektu strony internetowej, wybierz Plik → Eksportuj → Zapisz dla internetu…."
+            ]
+          }
+        }
+      },
+      "openPsdFiles": {
+        "title": "Otwieranie i edycja plików PSD bez programu Photoshop",
+        "description": "Otwórz pliki PSD i PSB Photoshop z ich warstwami, edytuj je i wyeksportuj z powrotem na Linux, Windows lub macOS.",
+        "sections": {
+          "open": {
+            "title": "Otwórz plik Photoshop",
+            "steps": [
+              "Wybierz Plik → Otwórz… i wybierz plik .psd lub .psb, albo przeciągnij go na Focale.",
+              "Sprawdź panel Warstwy. Zachowane będą grupy, maski, tryby mieszania oraz krycie.",
+              "Zapisz kopię roboczą jako projekt .focale."
+            ]
+          },
+          "editable": {
+            "title": "Co pozostaje edytowalne",
+            "items": [
+              "Warstwy pikseli, grupy, maski warstw, maski wektorowe i maski przycinania.",
+              "Warstwy tekstowe, jeśli użyte fonty są zainstalowane na komputerze.",
+              "Warstwy kształtów i wypełnienia oraz warstwy dopasowania, np. Krzywe, Poziomy i Barwa/nasycenie.",
+              "Obiekty inteligentne i wiele efektów warstw, takich jak cienie, poświaty i obrysy."
+            ]
+          },
+          "limits": {
+            "title": "Kiedy coś wygląda inaczej",
+            "paragraphs": [
+              "Elementy, których Focale nie potrafi dokładnie odtworzyć, są wyświetlane na podstawie pikseli zapisanych w pliku. Zachowują swój wygląd, ale nie można ich edytować. Przy wyświetlaniu Focale zastępuje brakujące fonty. Zainstaluj je, aby odtworzyć dokładny układ tekstu. Gdy wymieniasz dokumenty z innymi osobami, zachowaj oryginalny plik."
+            ]
+          },
+          "export": {
+            "title": "Przekaż dokument z powrotem w formacie PSD",
+            "paragraphs": [
+              "Aby udostępnić dokument z warstwami osobie korzystającej z programu Photoshop, wybierz Plik → Eksportuj → Eksportuj jako… i wskaż PSD lub PSB. Możesz też otwierać i eksportować pliki XCF programu GIMP."
+            ]
+          }
+        }
+      },
+      "batchProcessing": {
+        "title": "Wsadowa edycja wielu zdjęć",
+        "description": "Konwertuj, zmieniaj rozmiar i przetwarzaj całe foldery obrazów za pomocą procesora obrazu, akcji i przetwarzania wsadowego.",
+        "sections": {
+          "convert": {
+            "title": "Konwersja i skalowanie zdjęć z folderu",
+            "steps": [
+              "Wybierz Plik → Automatyzacja → Procesor obrazu….",
+              "Wybierz folder źródłowy i folder docelowy.",
+              "Wybierz typ pliku i jakość.",
+              "Włącz opcję Zmień rozmiar, aby dopasować, wprowadź maksymalną szerokość i wysokość oraz pozostaw opcję Nie powiększaj włączoną dla małych obrazów.",
+              "Wybierz sposób postępowania z istniejącymi plikami, a następnie uruchom przetwarzanie."
+            ]
+          },
+          "record": {
+            "title": "Nagrywanie operacji",
+            "steps": [
+              "Otwórz przykładowy obraz i panel Operacje.",
+              "Utwórz operację i rozpocznij nagrywanie.",
+              "Zastosuj edycje, na przykład korektę, zmianę rozmiaru i filtr ostrości, a następnie zatrzymaj nagrywanie.",
+              "Wypróbuj operację, odtwarzając ją na innym obrazie."
+            ],
+            "tip": "Kroki, których nie można powtórzyć, są oznaczone w panelu; usuń je przed użyciem akcji w partii."
+          },
+          "batch": {
+            "title": "Zastosuj operację do wielu plików",
+            "steps": [
+              "Wybierz Plik → Automatyzacja → Przetwarzanie wsadowe….",
+              "Wybierz operację, folder źródłowy i miejsce docelowe.",
+              "Uruchom przetwarzanie i sprawdź kilka plików wynikowych przed dalszą pracą."
+            ]
+          },
+          "share": {
+            "title": "Udostępnianie i importowanie operacji",
+            "paragraphs": [
+              "Wyeksportuj zestaw operacji, aby korzystać z niego na innym komputerze. Focale umożliwia import zestawów ATN z programu Photoshop i eksport zestawów w jego formacie."
+            ]
+          }
+        }
+      },
+      "layersAndBlendModes": {
+        "title": "Jak działają warstwy i tryby mieszania",
+        "description": "Dowiedz się, jak warstwy są układane w stosy, co robią tryby nieprzezroczystości i mieszania oraz kiedy używać grup i masek przycinania.",
+        "sections": {
+          "stack": {
+            "title": "Stos przezroczystych arkuszy",
+            "paragraphs": [
+              "Wyobraź sobie warstwy jako przezroczyste arkusze ułożone na zdjęciu. Każdy może zawierać osobny element: retusz, tekst, kształt lub korektę. Panel Warstwy pokazuje ich kolejność od góry do dołu. Na obrazie widzisz wynik nałożenia wszystkich arkuszy.",
+              "Oddzielne warstwy pozwalają zmienić jeden element bez dotykania innych i wypróbować pomysły, które można usunąć później."
+            ]
+          },
+          "kinds": {
+            "title": "Rodzaje warstw",
+            "table": {
+              "headers": [
+                "Warstwa",
+                "Zawartość",
+                "Typowe zastosowanie"
+              ],
+              "rows": [
+                [
+                  "Rastrowy",
+                  "piksele",
+                  "Zdjęcia, malowanie, retuszowanie"
+                ],
+                [
+                  "Tekst",
+                  "Edytowalny tekst",
+                  "Tytuły, podpisy"
+                ],
+                [
+                  "Kształt",
+                  "Geometria wektorowa",
+                  "Przyciski, logo, ramki"
+                ],
+                [
+                  "Wypełnienie",
+                  "Kolor, gradient lub deseń",
+                  "Tła, odcienie"
+                ],
+                [
+                  "Dopasowanie",
+                  "Ustawienia korekcji",
+                  "Ekspozycja, kolor, konwersja do czerni i bieli"
+                ],
+                [
+                  "Obiekt inteligentny",
+                  "Zawartość osadzona lub połączona",
+                  "Skalowanie i filtrowanie bez strat"
+                ]
+              ]
+            }
+          },
+          "opacity": {
+            "title": "Krycie i wypełnienie",
+            "paragraphs": [
+              "Krycie osłabia widoczność całej warstwy wraz z jej efektami. Wypełnienie osłabia tylko piksele samej warstwy. Efekty, takie jak obrysy i cienie, zachowują pełną siłę."
+            ]
+          },
+          "blend": {
+            "title": "Tryby mieszania",
+            "paragraphs": [
+              "Tryb mieszania określa, jak kolory warstwy łączą się z kolorami poniższych warstw zamiast je po prostu zasłaniać."
+            ],
+            "items": [
+              "Mnożenie przyciemnia obraz, a biel w tym trybie znika. Użyj go do cieni lub do nałożenia zeskanowanego rysunku na tło.",
+              "Tryb Ekran rozjaśnia obraz i sprawia, że czerń znika. Przydaje się przy nakładaniu ognia, iskier i efektów zaświetlenia.",
+              "Tryby Pokrywanie i Miękkie światło zwiększają kontrast, a 50-procentowa szarość w nich znika. Maluj jaśniejszymi lub ciemniejszymi odcieniami na szarej warstwie w trybie Miękkie światło, aby rozjaśniać i przyciemniać bez zmiany zdjęcia.",
+              "Tryb Kolor nadaje obrazowi barwę i nasycenie górnej warstwy, zachowując jasność warstw poniżej. Przydaje się przy zmianie koloru obiektów.",
+              "Tryb Jasność działa odwrotnie. Pozwala wyostrzyć obraz lub zmienić kontrast bez zmiany jego kolorów."
+            ]
+          },
+          "groups": {
+            "title": "Grupy i maski przycinania",
+            "paragraphs": [
+              "Grupy porządkują warstwy. Możesz razem je przesuwać, ukrywać i maskować. Maska przycinania ogranicza warstwę do widocznej zawartości warstwy bezpośrednio pod nią. Poleceniem Warstwa → Utwórz maskę przycinania możesz na przykład nałożyć teksturę na tekst lub zastosować dopasowanie do jednego obiektu."
+            ]
+          }
+        }
+      },
+      "selectionsAndMasks": {
+        "title": "Jak działają zaznaczenia i maski",
+        "description": "Dowiedz się, jak zaznaczenie ogranicza edycję, jak maska ukrywa piksele bez ich usuwania i które narzędzie zaznaczania wybrać.",
+        "sections": {
+          "selection": {
+            "title": "Zaznaczenie ogranicza obszar edycji",
+            "paragraphs": [
+              "Zaznaczenie rozpoznasz po ruchomej przerywanej linii. Gdy jest aktywne, malowanie, filtrowanie i dopasowania działają tylko wewnątrz zaznaczonego obszaru. Po zakończeniu pracy usuń zaznaczenie skrótem Ctrl+D (Cmd+D na macOS)."
+            ]
+          },
+          "tools": {
+            "title": "Wybór narzędzia zaznaczania",
+            "table": {
+              "headers": [
+                "Narzędzie",
+                "Najlepsze dla dzieci"
+              ],
+              "rows": [
+                [
+                  "Zaznaczenie prostokątne i eliptyczne",
+                  "Proste obszary geometryczne"
+                ],
+                [
+                  "Lasso i lasso wielokątne",
+                  "Obszary zaznaczane odręcznie lub o prostych krawędziach"
+                ],
+                [
+                  "Lasso magnetyczne",
+                  "Kontury z wyraźnym kontrastem"
+                ],
+                [
+                  "Szybkie zaznaczanie",
+                  "Obiekty i osoby wskazywane zgrubnym pociągnięciem pędzla"
+                ],
+                [
+                  "Magiczna różdżka",
+                  "Obszary o podobnym kolorze, takie jak niebo"
+                ],
+                [
+                  "Zakres kolorów",
+                  "Piksele danego koloru w całym obrazie"
+                ]
+              ]
+            }
+          },
+          "combine": {
+            "title": "Dodawanie, odejmowanie i udoskonalanie",
+            "items": [
+              "Przytrzymaj Shift, aby dodać obszar do zaznaczenia, lub Alt (Option na macOS), aby go odjąć.",
+              "Polecenie Zaznacz → Modyfikuj → Wtapianie… zmiękcza krawędź, dzięki czemu korekty płynnie łączą się z otoczeniem.",
+              "Zaznacz → Zaznacz i zamaskuj… poprawia trudne krawędzie, takie jak włosy.",
+              "Polecenie Zaznacz → Zapisz zaznaczenie… zachowuje zaznaczenie do późniejszego wczytania."
+            ]
+          },
+          "masks": {
+            "title": "Maski ukrywają piksele bez ich usuwania",
+            "paragraphs": [
+              "Maska warstwy to czarno-biały obraz przypisany do warstwy. Biel odsłania warstwę, czerń ją ukrywa, a szarość częściowo ją odsłania. Ukryte fragmenty możesz zawsze przywrócić, ponieważ ich piksele pozostają w dokumencie.",
+              "Utwórz maskę z zaznaczenia poleceniem Warstwa → Maska rastrowa → Odsłoń zaznaczenie. Następnie kliknij miniaturę maski w panelu Warstwy i dopracuj ją, malując czernią lub bielą."
+            ],
+            "tip": "Jeśli malowanie nie działa zgodnie z oczekiwaniami, sprawdź, czy w panelu Warstwy jest zaznaczona miniatura obrazu lub miniatura maski."
+          },
+          "vector": {
+            "title": "Maski wektorowe",
+            "paragraphs": [
+              "Maska wektorowa wykorzystuje ścieżkę zamiast pikseli. Jej krawędź pozostaje idealnie ostra w dowolnym rozmiarze i można ją edytować za pomocą narzędzi ścieżki, co nadaje się do geometrycznych wycinków i zdjęć produktów."
+            ]
+          }
+        }
+      },
+      "nonDestructiveEditing": {
+        "title": "Jak działa edycja niedestrukcyjna",
+        "description": "Edytuj bez utraty jakości: warstwy regulacyjne, maski, inteligentne obiekty i inteligentne filtry sprawiają, że każda zmiana jest odwracalna.",
+        "sections": {
+          "idea": {
+            "title": "Zachowaj oryginał i zapisuj zmiany oddzielnie",
+            "paragraphs": [
+              "Edycja destrukcyjna nadpisuje piksele: po zapisaniu oryginalny obraz znika. Edycja niedestrukcyjna przechowuje zmianę osobno i stosuje ją podczas wyświetlania obrazu. Możesz dostosować lub usunąć ją w dowolnym momencie, nawet po ponownym otwarciu projektu."
+            ]
+          },
+          "tools": {
+            "title": "Narzędzia do edycji niedestrukcyjnej",
+            "table": {
+              "headers": [
+                "Zamiast",
+                "Użyj",
+                "Dlaczego"
+              ],
+              "rows": [
+                [
+                  "Obraz → Dopasowania",
+                  "Warstwa dopasowania",
+                  "Możesz zmieniać ustawienia i ograniczać ich działanie maską"
+                ],
+                [
+                  "Narzędzie Gumka",
+                  "Maska warstwy",
+                  "Ukryte części można przywrócić"
+                ],
+                [
+                  "Retuszowanie warstwy zdjęcia",
+                  "Oddzielna warstwa retuszu",
+                  "Poprawki możesz osłabić lub usunąć"
+                ],
+                [
+                  "Stosowanie filtru",
+                  "Filtr inteligentny na obiekcie inteligentnym",
+                  "Ustawienia filtrów pozostają edytowalne"
+                ],
+                [
+                  "Wielokrotne skalowanie pikseli",
+                  "Obiekt inteligentny",
+                  "Przy każdym skalowaniu używany jest obraz źródłowy"
+                ]
+              ]
+            }
+          },
+          "smart": {
+            "title": "Obiekty inteligentne i filtry inteligentne",
+            "steps": [
+              "Zaznacz warstwę i wybierz Filtr → Konwertuj na potrzeby filtrów inteligentnych.",
+              "Zastosuj filtr, na przykład Rozmycie Gaussa lub Maska wyostrzania.",
+              "Filtr pojawia się pod warstwą. Zmień jego ustawienia, ukryj go lub pomaluj na masce, aby go ograniczyć. Filtr jest wyświetlany pod warstwą."
+            ]
+          },
+          "save": {
+            "title": "Zapisz jako .focale",
+            "paragraphs": [
+              "Tylko projekt .focale zachowuje warstwy, maski, warstwy regulacji i obiekty inteligentne. Eksportowane pliki JPEG lub PNG są spłaszczonymi kopiami. Zachowaj projekt, aby kontynuować edycję."
+            ]
+          }
+        }
+      },
+      "colorModesAndBitDepth": {
+        "title": "Tryby koloru, głębia bitowa i profile kolorów",
+        "description": "RGB lub CMYK, 8 lub 16 bitów, sRGB lub Adobe RGB: wybierz odpowiednie ustawienia dla ekranu i druku.",
+        "sections": {
+          "modes": {
+            "title": "Tryby kolorów",
+            "table": {
+              "headers": [
+                "Tryb",
+                "Zastosowanie"
+              ],
+              "rows": [
+                [
+                  "RGB",
+                  "Ekrany, zdjęcia i publikacja w internecie. Najlepszy wybór do większości prac."
+                ],
+                [
+                  "CMYK",
+                  "Dokumenty przeznaczone do drukarni"
+                ],
+                [
+                  "Skala szarości",
+                  "Druk lub eksport w skali szarości z jednym kanałem"
+                ],
+                [
+                  "Lab",
+                  "Zaawansowana korekcja kolorów"
+                ]
+              ]
+            },
+            "tip": "Edytuj w RGB i konwertuj na CMYK tylko wtedy, gdy drukarka o to poprosi, używając zalecanego profilu."
+          },
+          "depth": {
+            "title": "Głębia bitowa",
+            "paragraphs": [
+              "Głębokość bitowa to jak dokładnie przechowywany jest każdy kolor. 8 bitów daje 256 poziomów na kanał, wystarczająco dużo aby wyświetlić obraz. 16 bitów daje 65 536 poziomów: silne korekty pozostają gładkie zamiast pokazywania pasm w niebie i gradientach. 32 bity przechowują światło jaśniejsze niż białe dla pracy HDR.",
+              "Wywołuj pliki RAW i wprowadzaj duże korekty w 16 bitach na kanał. Do internetu eksportuj wersję 8-bitową."
+            ]
+          },
+          "profiles": {
+            "title": "Profile kolorów",
+            "paragraphs": [
+              "Profil kolorów informuje inne programy o znaczeniu liczb w pliku. sRGB jest standardem dla ekranów i sieci WWW. Adobe RGB i ProPhoto RGB zawierają bardziej nasycone kolory i nadają się do drukowania i edycji RAW.",
+              "Edycja → Profil kolorów pozwala na przypisanie lub konwersję profilu. Przypisanie zmienia sposób interpretacji liczb; konwersja zachowuje wygląd i zmienia liczby. Eksport z profilem sRGB dla sieci Web."
+            ]
+          }
+        }
+      },
+      "vectorFormat": {
+        "title": "Projekty wektorowe (.fvector)",
+        "description": "Specyfikacja JSON w wersji 1: edytowalna grafika, biblioteki dokumentów i współdzielone zasoby binarne.",
+        "sections": {
+          "schema": {
+            "title": "Struktura pliku",
+            "paragraphs": [
+              "Plik .fvector jest plikiem JSON UTF-8. Jego wymagane pola główne to format, wersja, id, nazwa i scena. Poniższy przykład przedstawia kompletny projekt z jedną edytowalną elipsą. Pisarze używają wersji 1; czytelnicy również akceptują koperty rozwojowe 2–9 i zapisują je jako wersję 1. Nieznane wersje są odrzucane."
+            ]
+          },
+          "scene": {
+            "title": "Edytowalne sceny i obiekty",
+            "paragraphs": [
+              "Scena przechowuje swoje wymiary, rozdzielczość, profile kolorów i obiekty w kolejności malowania. Obiekty zachowują kształty, ścieżki Béziera, tekst, transformacje, wypełnienia, obrysy i elementy potomne. Symbole, nazwane kolory, style graficzne, style tekstowe, obszary robocze i metadane produkcyjne pozostają edytowalne. Współrzędne podrzędne są lokalne dla ich nadrzędnych."
+            ]
+          },
+          "resources": {
+            "title": "Wspólne zasoby binarne",
+            "paragraphs": [
+              "Opcjonalna tabela binaryResources indeksuje dane Base64 według skrótu SHA-256. Każdy wpis deklaruje byteLength i bytes, a odwołujące się do niego pola wskazują skrót. Dotyczy to umieszczonych źródeł, zachowanych plików PDF/AI, fontów, profili i deseni. Starsze dane Base64 zapisane bezpośrednio w polach nadal można odczytać. Brakujące, nieużywane lub niespójne zasoby są odrzucane."
+            ]
+          },
+          "limits": {
+            "title": "Walidacja i limity",
+            "paragraphs": [
+              "Obecne limity to 128 MiB danych JSON w UTF-8, 100 poziomów zagnieżdżenia, dwa miliony wartości JSON i 100 000 wpisów na kolekcję. Do 4096 różnych zasobów binarnych może po dekodowaniu zajmować łącznie 80 MiB. Obowiązują również limity poszczególnych pól. Układ interfejsu, zaznaczenie i historia cofania nie są zapisywane."
+            ]
+          },
+          "exchange": {
+            "title": "Zapis w formacie Focale i wymiana między aplikacjami",
+            "paragraphs": [
+              "Zachowaj .fvector, aby zachować dokument edytowalny. Wymiana SVG, PDF i AI ma ograniczenia specyficzne dla funkcji opisane w pobieranym referencji wektorowej; filtry SVG mają własne odniesienie. Zbiór zasobów zawiera przechwycone źródła, kolekcjonerskie czcionki i raport zależności wraz z kopią projektu. Publikowanie tych specyfikacji nie zmienia koperty wersji-1."
+            ]
+          }
+        }
+      },
+      "resourceCollection": {
+        "title": "Kolekcje zasobów wektorowych (.zip)",
+        "description": "Układ archiwum, przechwycone zależności i raport kolekcji w wersji 1.",
+        "sections": {
+          "structure": {
+            "title": "Zawartość archiwum",
+            "paragraphs": [
+              "ZIP zawiera project.fvector, report.json i opcjonalne resources/ oraz fonts/ wpisy nazwane SHA-256. Wyodrębnij go i otwórz project.fvector. Kopia projektu osadza dostępne połączone migawki bez odświeżania plików zewnętrznych lub zmiany oryginalnego dokumentu. Luźne czcionki zachowują swoje nazwy rodziny i wymagają instalacji w systemie odbiorczym."
+            ]
+          },
+          "schema": {
+            "title": "Raport zależności",
+            "paragraphs": [
+              "Raport używa formatu focale-resource-collection i wersji 1. Wymienia on lokalizacje źródeł, ścieżki oryginalne, przechwycone pliki, dostępność czcionek oraz niezbierane ścieżki zestawów danych. Przykład opisuje projekt bez zależności zewnętrznych. Niekompletny raport identyfikuje brakujące migawki, źródła tylko do podglądu, czcionki wymagające odzyskania lub niekontrolowane zagnieżdżone zależności."
+            ]
+          },
+          "limits": {
+            "title": "Ograniczenia i kompletność",
+            "paragraphs": [
+              "Zapis niekompletnego pakietu wymaga potwierdzenia. Archiwum może zawierać do 128 MiB nieskompresowanych danych i zajmować do 128 MiB po zapisaniu w formacie ZIP. Limity to 10 000 wpisów, 4096 umieszczonych źródeł i 4096 nieaktywnych ścieżek z zestawów danych. Kontrola fontów obejmuje do 256 odmian i 64 MiB odrębnych programów fontów. Zagnieżdżone projekty nadal podlegają własnym limitom, a ich dalsze zależności nie są zbierane rekurencyjnie."
+            ]
+          }
+        }
+      }
+    },
+    "tip": "Wskazówka:",
+    "relatedGuides": "Powiązane poradniki"
+  },
+  "support": {
+    "title": "Wsparcie Focale",
+    "home": {
+      "title": "Pomóż rozwijać Focale",
+      "description": "Wypróbuj Focale, podziel się pomysłem, opowiedz o aplikacji innym lub przekaż darowiznę. Możesz dołączyć na wiele sposobów.",
+      "action": "Jak pomóc"
+    },
+    "eyebrow": "Wesprzyj rozwój Focale",
+    "heading": "Narzędzie do twórczej pracy, które powstaje z Twoją pomocą.",
+    "description": "Focale jest w fazie alfa. Decyzja o przyszłym modelu finansowania jeszcze nie zapadła. Testując aplikację, dzieląc się doświadczeniami lub wspierając jej rozwój, masz wpływ na to, co powstanie w przyszłości.",
+    "donateTitle": "Wesprzyj prace nad Focale",
+    "donateDescription": "Dzięki Twojemu wsparciu możemy poświęcić więcej czasu na rozwijanie Focale. Darowizny są dobrowolne i niezależne od rejestracji w gronie założycieli.",
+    "donateAction": "Przekaż darowiznę",
+    "tryTitle": "Wypróbuj Focale. Powiedz, co jest ważne.",
+    "tryDescription": "Użyj Focale do własnego projektu, poznaj narzędzia i opowiedz nam, co sprawdza się w pracy, a co wymaga poprawy.",
+    "tryAction": "Pobierz Focale",
+    "bugTitle": "Zgłaszanie błędów",
+    "bugDescription": "Opisz, jak odtworzyć problem, i podaj system operacyjny oraz wersję Focale. Możesz też dołączyć niewielki przykładowy plik, o ile nie zawiera prywatnych danych.",
+    "bugAction": "Zgłoś błąd",
+    "ideaTitle": "Podziel się pomysłem",
+    "ideaDescription": "Któraś czynność jest niewygodna, brakuje Ci funkcji, a może chodzi o drobiazg? Napisz, co chcesz osiągnąć i jak Focale może Ci w tym pomóc.",
+    "ideaAction": "Zaproponuj ulepszenie",
+    "shareTitle": "Opowiedz innym o Focale",
+    "shareDescription": "Poleć Focale komuś, kto lubi pracę z obrazem. Twoje projekty i opinie pomagają innym poznać aplikację.",
+    "shareAction": "Skopiuj adres strony",
+    "copied": "Skopiowano adres",
+    "copyError": "Nie udało się skopiować adresu. Możesz udostępnić stronę https://focale-editor.app bezpośrednio.",
+    "foundersTitle": "Jesteś z nami od początku?",
+    "foundersDescription": "Podaj swój adres e-mail w oknie powitalnym aplikacji, aby dołączyć do grona założycieli. Jeśli model finansowania się zmieni, założyciele otrzymają bezpłatny klucz licencyjny. Nie wymaga to wpłaty.",
+    "thanks": "Dziękujemy za współtworzenie Focale."
+  },
+  "changelog": {
+    "title": "Informacje o wydaniach",
+    "description": "Nowe funkcje, ulepszenia i poprawki w kolejnych wersjach Focale.",
+    "eyebrow": "Aktualizacje Focale",
+    "emptyTitle": "Brak informacji o wydaniach",
+    "emptyDescription": "Informacje o wydaniach jeszcze się tu nie pojawiły. Opublikowane wersje znajdziesz w sekcji pobierania.",
+    "originalLanguage": "Informacje o wydaniach są wyświetlane w języku oryginału.",
+    "noChanges": "Dla tej wersji nie podano dodatkowych zmian."
+  },
+  "privacy": {
+    "title": "Polityka prywatności",
+    "description": "Jak aplikacja Focale i ta strona korzystają z Twoich danych i które dane pozostają prywatne.",
+    "eyebrow": "Prywatność",
+    "updated": "Ostatnia aktualizacja: 13 października 2026 r.",
+    "contact": "Skontaktuj się z wydawcą",
+    "sections": {
+      "summary": {
+        "title": "W skrócie",
+        "paragraphs": [
+          "W Focale edytujesz obrazy na swoim komputerze. Aplikacja nie wymaga konta, nie wyświetla reklam, nie analizuje sposobu korzystania z niej i nigdy nie wysyła Twoich dokumentów.",
+          "Dane opuszczają urządzenie tylko w trzech przypadkach: podczas automatycznego wysyłania raportów o błędach (możesz to wyłączyć), sprawdzania dostępności aktualizacji oraz rejestracji w gronie założycieli, jeśli zechcesz podać swój adres e-mail."
+        ]
+      },
+      "controller": {
+        "title": "Administrator danych",
+        "paragraphs": [
+          "Wydawcą Focale i tej strony jest Hugo Delaunay. To on decyduje, jak wykorzystywane są opisane tu dane. Pytania i wnioski dotyczące swoich danych możesz przesłać na adres {email}."
+        ]
+      },
+      "documents": {
+        "title": "Twoje obrazy i projekty",
+        "paragraphs": [
+          "Otwierane obrazy, projekty .focale, zestawy ustawień, ustawienia aplikacji, listę ostatnich plików oraz migawki odzyskiwania Focale przechowuje na Twoim urządzeniu. Aplikacja ich nigdzie nie wysyła, a wydawca nie ma do nich dostępu."
+        ]
+      },
+      "errors": {
+        "title": "Raporty o błędach",
+        "paragraphs": [
+          "W razie nieoczekiwanego błędu lub awarii Focale wysyła raport techniczny, który ułatwia naprawienie problemu. Ta funkcja jest domyślnie włączona. Możesz ją w każdej chwili wyłączyć w sekcji Ustawienia → Diagnostyka → Automatycznie wysyłaj raporty o błędach.",
+          "Raport zawiera:"
+        ],
+        "items": [
+          "rodzaj błędu, jego treść i miejsce w kodzie Focale, w którym wystąpił;",
+          "wersję Focale, nazwę i wersję systemu operacyjnego oraz ogólne parametry urządzenia, takie jak model, architektura procesora, ilość pamięci i wymiary ekranu;",
+          "godziny otwarcia, wstrzymania i wznowienia pracy aplikacji przed wystąpieniem błędu."
+        ],
+        "notes": [
+          "Focale usuwa identyfikatory użytkownika, nazwę komputera oraz ścieżki plików i adresy e-mail występujące w komunikatach o błędach. Raporty nigdy nie zawierają zrzutów ekranu ani treści dokumentów. Jest jeden szczególny przypadek: jeśli aplikacja ulegnie awarii, do raportu dołączany jest zrzut fragmentu jej pamięci, który może zawierać fragmenty otwartych wówczas danych.",
+          "Raporty trafiają do Sentry, usługi monitorowania błędów prowadzonej przez Functional Software, Inc. w imieniu wydawcy. Jak przy każdym połączeniu internetowym Sentry widzi adres IP, z którego wysłano raport. Raporty są przechowywane przez maksymalnie 90 dni, a następnie usuwane. Służą wyłącznie do diagnozowania i usuwania błędów. Podstawą przetwarzania jest prawnie uzasadniony interes wydawcy polegający na zapewnieniu niezawodności Focale."
+        ]
+      },
+      "updates": {
+        "title": "Aktualizacje",
+        "paragraphs": [
+          "Wersje pobrane z tej strony przy uruchomieniu sprawdzają dostępność aktualizacji, odczytując podpisany wykaz wydań w serwisie get.focale-editor.app. Żądanie nie zawiera identyfikatora. Ujawnia jedynie dane zwykle przekazywane podczas pobierania: Twój adres IP i wersję oprogramowania wysyłającego żądanie. Możesz wyłączyć sprawdzanie w sekcji Ustawienia → Aktualizacje → Sprawdzaj aktualizacje przy uruchomieniu. Instalacja wymaga Twojego potwierdzenia.",
+          "Wersje zainstalowane z Microsoft Store, Mac App Store i Snap Store oraz w formacie Flatpak dostarcza i aktualizuje dana platforma zgodnie ze swoją polityką prywatności."
+        ]
+      },
+      "founders": {
+        "title": "Rejestracja w gronie założycieli",
+        "paragraphs": [
+          "Focale może zaprosić Cię do grona założycieli. Udział jest dobrowolny. Jeśli przyjmiesz zaproszenie, podany adres e-mail, język aplikacji oraz informacja o tym, że rejestracja odbyła się z poziomu aplikacji, zostaną przesłane do Loops, usługi obsługującej pocztę wydawcy.",
+          "Twój adres służy do rejestracji, wysyłania wiadomości o Focale oraz przesłania klucza licencyjnego, jeśli model finansowania się zmieni. Podstawą przetwarzania jest Twoja zgoda. Każda wiadomość zawiera odnośnik do rezygnacji z subskrypcji. Możesz również poprosić o usunięcie adresu, pisząc na {email}. Do tego czasu adres będzie przechowywany.",
+          "Usługę Loops prowadzi Loops, Inc., spółka z siedzibą w Stanach Zjednoczonych."
+        ]
+      },
+      "website": {
+        "title": "Ta strona internetowa",
+        "paragraphs": [
+          "Ta witryna składa się ze statycznych stron utrzymywanych na GitHub Pages. Nie korzysta z narzędzi analitycznych, reklam ani zewnętrznych mechanizmów śledzących, a fonty są pobierane bezpośrednio z witryny. Jak każdy dostawca hostingu GitHub zapisuje adresy IP odwiedzających w dziennikach technicznych ze względów bezpieczeństwa. Wydawca nie ma do nich dostępu.",
+          "Po wybraniu języka za pomocą przełącznika strona zapisuje na rok pojedynczy plik cookie focale_locale, aby przy następnej wizycie wyświetlić ten sam język. W innych przypadkach plik nie jest zapisywany. Nie służy on do śledzenia użytkowników.",
+          "Lista plików do pobrania jest wczytywana z get.focale-editor.app, również utrzymywanego na GitHub Pages. Odnośniki do GitHuba, sklepów i platform do przekazywania darowizn prowadzą do usług, które mają własne polityki prywatności."
+        ]
+      },
+      "rights": {
+        "title": "Twoje prawa",
+        "paragraphs": [
+          "Zgodnie z ogólnym rozporządzeniem o ochronie danych (RODO) masz prawo dostępu do danych osobowych, ich sprostowania, usunięcia i przenoszenia, a także prawo żądania ograniczenia przetwarzania, wniesienia sprzeciwu i wycofania udzielonej zgody. Napisz na adres {email}. Odpowiedź otrzymasz w ciągu miesiąca.",
+          "Raporty o błędach nie zawierają imienia, nazwiska, konta ani adresu e-mail, więc zwykle nie da się ustalić, które pochodzą z Twojego urządzenia. Wyłączenie wysyłania raportów wstrzyma przesyłanie kolejnych.",
+          "Jeśli uważasz, że Twoje dane są przetwarzane nieprawidłowo, możesz złożyć skargę do organu ochrony danych osobowych w swoim kraju."
+        ]
+      },
+      "changes": {
+        "title": "Zmiany w polityce prywatności",
+        "paragraphs": [
+          "Aktualizujemy tę stronę, gdy zmienia się sposób, w jaki Focale lub witryna korzystają z danych. Data u góry strony wskazuje ostatnią zmianę."
+        ]
+      }
+    }
+  }
+}

@@ -6,7 +6,8 @@ import { editorScreenshots, screenshotLanguage } from '../app/utils/screenshotGa
 test('regional locale tags select their translated interface captures', () => {
   for (const [locale, language] of [
     ['en-US', 'en'], ['FR-ca', 'fr'], ['es-MX', 'es'],
-    ['it-IT', 'it'], ['pt-BR', 'pt'], ['de-AT', 'de'],
+    ['it-IT', 'it'], ['pt-BR', 'pt'], ['de-AT', 'de'], ['ru-RU', 'ru'], ['pl', 'pl'], ['ja-JP', 'ja'],
+    ['zh-CN', 'zh-Hans'], ['zh-', 'zh-Hans'], ['zh-SG', 'zh-Hans'], ['zh-HK', 'zh-Hant'], ['zh-TW', 'zh-Hant'], ['zh-Hans-TW', 'zh-Hans'],
   ] as const) {
     assert.equal(screenshotLanguage(locale), language)
     for (const theme of ['dark', 'light'] as const) {
@@ -25,13 +26,13 @@ test('regional locale tags select their translated interface captures', () => {
 })
 
 test('unsupported or empty locales retain the English fallback', () => {
-  for (const locale of ['', 'ja-JP', 'nl', 'french']) {
+  for (const locale of ['', 'sv-SE', 'nl', 'french']) {
     assert.equal(screenshotLanguage(locale), 'en')
   }
 })
 
 test('every gallery image, thumbnail and responsive variant exists for all locales and themes', async () => {
-  for (const locale of ['en', 'fr', 'es', 'it', 'pt', 'de']) {
+  for (const locale of ['en', 'fr', 'es', 'it', 'pt', 'de', 'pl', 'ru', 'ja', 'zh-Hans', 'zh-Hant']) {
     for (const theme of ['dark', 'light'] as const) {
       for (const screenshot of editorScreenshots(locale, theme)) {
         const paths = new Set([

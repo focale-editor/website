@@ -2,11 +2,12 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { stripTypeScriptTypes } from 'node:module'
 import test from 'node:test'
+import { chineseScript } from '../app/utils/chineseScript.ts'
 import { runInNewContext } from 'node:vm'
 
 const source = stripTypeScriptTypes(readFileSync(new URL('../app/plugins/browser-locale.client.ts', import.meta.url), 'utf8'))
 const preferenceSource = stripTypeScriptTypes(readFileSync(new URL('../app/composables/useLocalePreference.ts', import.meta.url), 'utf8'))
-const codes = ['en', 'fr', 'es', 'it', 'pt', 'de']
+const codes = ['en', 'fr', 'es', 'it', 'pt', 'de', 'pl', 'ru', 'ja', 'zh-Hans', 'zh-Hant']
 
 interface PreferenceOptions {
   path?: string
@@ -28,6 +29,8 @@ function fixture({ path = '/', browser = 'fr', cookie = null, query = '', hash =
     runWithContext: (callback: () => unknown) => callback(),
   }
   const context = {
+    navigator: { languages: browser ? [browser] : [] },
+    chineseScript,
     plugin: undefined as { setup: (nuxt: unknown) => void } | undefined,
     useLocalePreference: undefined as (() => { value: string | null }) | undefined,
     defineNuxtPlugin: (plugin: unknown) => plugin,
@@ -46,7 +49,7 @@ function fixture({ path = '/', browser = 'fr', cookie = null, query = '', hash =
     navigateTo: (path: string, options: { replace: boolean }) => navigation.push({ path, replace: options.replace }),
   }
   runInNewContext(preferenceSource.replace('export function', 'function'), context)
-  runInNewContext(source.replace('export default', 'plugin ='), context)
+  runInNewContext(source.replace(/^import .*$/m, '').replace('export default', 'plugin ='), context)
   context.plugin!.setup(nuxt)
   const ready = async () => {
     nuxt.isHydrating = false

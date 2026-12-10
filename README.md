@@ -27,8 +27,9 @@ works on GitHub Pages without JavaScript or a Nuxt hydration step.
 
 Nuxt 4 · OpenVue · `@nuxtjs/i18n` · SCSS · TypeScript, built with pnpm.
 
-Six locales ship today — English, French, Spanish, Italian, Portuguese and German —
-with English served unprefixed and the rest under `/fr`, `/es`, `/it`, `/pt`, `/de`.
+English uses unprefixed routes. French, Spanish, Italian, Portuguese, German, Polish,
+Russian, Japanese, Simplified Chinese and Traditional Chinese use `/fr`, `/es`,
+`/it`, `/pt`, `/de`, `/pl`, `/ru`, `/ja`, `/zh-Hans` and `/zh-Hant`.
 
 The static page hydrates in its URL's language. On arrival at `/`,
 `app/plugins/browser-locale.client.ts` redirects through `onNuxtReady`, after
@@ -68,7 +69,7 @@ checkout. A lockfile-only check can miss missing transitive dependency snapshots
 server (`pnpm dlx serve .output/public`).
 
 The hydration test executes the generated client bundle in jsdom with HTML
-scripting enabled. It covers the six locales, browser-language redirection,
+scripting enabled. It covers the eleven locales, browser-language redirection,
 saved preferences, explicit routes, query parameters and anchors, and the
 download loading, empty/error and available states, including the fallback
 without JavaScript. This is a DOM regression check, not a
@@ -111,7 +112,7 @@ i18n/locales/     one JSON file per language
 public/           favicon.ico, apple-touch-icon, og-image, CNAME
 ```
 
-Adding a page means adding `app/pages/<name>.vue`, its keys to the six locale
+Adding a page means adding `app/pages/<name>.vue`, its keys to the locale
 files, and — if it belongs in the navigation — an entry in
 `app/composables/useSiteNavigation.ts`, which both the header and the footer read.
 
@@ -135,8 +136,9 @@ published source tag after desktop publication; its normal push then rebuilds
 this site. No new credentials or runtime GitHub request are needed here.
 
 An empty catalogue displays a translated fallback linking to the downloads.
-Dates and page navigation are localized in all six languages; reviewed notes retain their
-source language. Each version has a stable `#v1.2.3` anchor. The footer links to
+All eleven locales include translated dates and navigation. The Japanese, Polish, Russian
+and Chinese editions use the translations in `i18n/release-notes/`. A newly published
+entry displays its source text until its translation is available. Each version has a stable `#v1.2.3` anchor. The footer links to
 the localized history.
 
 Schema version 1 contains `releases` in newest-first order, each with `version`,
