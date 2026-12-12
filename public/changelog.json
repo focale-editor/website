@@ -2,6 +2,68 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.0.26",
+      "date": "2026-12-11",
+      "changes": [
+        {
+          "kind": "PERF",
+          "description": "Copied plain raster regions directly when cutting selections."
+        },
+        {
+          "kind": "PERF",
+          "description": "Limited repaints to the brush stroke bounds on layered rasters."
+        },
+        {
+          "kind": "PERF",
+          "description": "Moved compact Linux brush cursors with the system pointer."
+        },
+        {
+          "kind": "PERF",
+          "description": "Reduced Magic Wand sampling and flood fill allocations."
+        },
+        {
+          "kind": "PERF",
+          "description": "Repainted ruler markers independently of the scale."
+        },
+        {
+          "kind": "PERF",
+          "description": "Reused shape outlines across render tiles."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added Japanese, Polish, Russian, and Simplified and Traditional Chinese."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Restricted neural fill and facial reshaping by App Store territory."
+        },
+        {
+          "kind": "FIX",
+          "description": "Preserved X11 drag samples and routed dialog keys through the owning editor."
+        },
+        {
+          "kind": "FIX",
+          "description": "Spaced the Russian percent sign and folded ADR amendments into their decisions."
+        },
+        {
+          "kind": "FIX",
+          "description": "Used the shared selection colors for page thumbnails."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Shared the history, vector expansion, canvas tool, machine learning, filter and PDF helpers found by the domain audit."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Tidied the feature folders and shared the form dialog, native window host, flattened layer and remaining repetitions found by the domain audit."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Unified dialog cancel buttons, asset catalogues, command scopes, text tool styles, vector command identifiers and engine requests found by the domain audit."
+        }
+      ]
+    },
+    {
       "version": "0.0.25",
       "date": "2026-12-03",
       "changes": [

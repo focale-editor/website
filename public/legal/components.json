@@ -243,9 +243,9 @@
     },
     {
       "name": "Sentry Native and Crashpad",
-      "version": "Sentry Native 0.17.7",
+      "version": "Sentry Native 0.17.8",
       "license": "MIT / Apache-2.0 and component notices",
-      "sourceUrl": "https://github.com/getsentry/sentry-native/tree/0.17.7",
+      "sourceUrl": "https://github.com/getsentry/sentry-native/tree/0.17.8",
       "notice": "sentry-native-and-crashpad.txt",
       "sha256": "819a40e0d35efcd61748736871bfe85d8fe10517bfdfb8ed71325f97f826e1bd"
     },
@@ -259,9 +259,9 @@
     },
     {
       "name": "Sentry Cocoa",
-      "version": "9.36.0",
+      "version": "9.37.0",
       "license": "MIT / BSD-3-Clause / APSL-2.0",
-      "sourceUrl": "https://github.com/getsentry/sentry-cocoa/tree/9.36.0",
+      "sourceUrl": "https://github.com/getsentry/sentry-cocoa/tree/9.37.0",
       "notice": "sentry-cocoa.txt",
       "sha256": "73dc92e27cad67ea745220f2122883da458f350e3124278fd47573011afdb208"
     },
