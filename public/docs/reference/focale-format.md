@@ -311,14 +311,17 @@ reject malformed types, dates, numbers, ratings and base64 rather than silently
 changing their meaning.
 
 The semantic fields are the editable source of truth. On supported raster and
-PSD/PSB export, Focale synchronizes them into an application-owned block inside
-XMP while preserving unrelated, well-formed XMP nodes. Original EXIF and
-IPTC-IIM bytes remain opaque and unchanged; their common fields initialize the
-semantic values on import, but editing them does not destructively rewrite
-unknown camera maker notes or agency records. PNG, JPEG and WebP can retain
-EXIF/XMP through Imcodec inspection, JPEG can additionally retain IPTC, and
-TIFF currently retains its IPTC and XMP tags. A malformed or unsupported
-optional packet is ignored without preventing the raster itself from opening.
+PSD/PSB export, Focale updates the corresponding XMP properties by namespace
+URI. It reads legacy override blocks, preserves unrelated properties, secondary
+creators and translated titles, and records Focale as the creator tool. XML
+formatting may change. A write that exceeds the packet limit fails instead of
+dropping unknown properties. The preserved EXIF and IPTC-IIM bytes initialize
+the semantic values without changing maker notes or agency records. Rendered
+exports may normalize orientation, dimensions and thumbnail links on an EXIF
+copy. PNG, JPEG and WebP can retain EXIF/XMP through Imcodec inspection.
+JPEG can additionally retain IPTC, and TIFF retains its IPTC and XMP tags.
+A malformed or unsupported optional packet is ignored without preventing
+the raster itself from opening.
 
 Readers apply the recovery rules documented by each metadata section. Writers
 require every in-memory layer, path, slice, guide, count-group and
@@ -815,9 +818,17 @@ saturation or luminance, or grain amount is not neutral is written as
 `cameraRaw` version 4, so an older reader keeps the cached preview instead of
 silently dropping the effect; a version-4 recipe may also carry a camera profile. `localAdjustments` contains at
 most sixteen ordered entries. Each entry has a stable `id`; a `kind` of
-`brush`, `linearGradient`, `radialGradient`, or `range`; `inverted`, `feather`, and
+`brush`, `linearGradient`, `radialGradient`, `range`, `subject`, or `sky`; `inverted`, `feather`, and
 geometry fields; and the local `exposure`, `contrast`, `highlights`, `shadows`,
-and `saturation` controls. A recipe retains at most 4096 brush samples in
+and `saturation` controls. Local `texture`, `clarity`, and `dehaze`, each from
+-100 to 100, are written only when they differ from zero and then require
+`cameraRaw` version 5, as `subject` and `sky` entries do. Those two store
+`coverage`: a `width` and `height` from 1 to 1024, stretched over the developed
+frame, and the `byteLength` of zlib-compressed eight-bit rows, at most 256 KiB.
+The bytes of every entry are joined in order in the recipe resource
+`localMasks`. Camera Raw filters and presets embed them as Base64 `data`
+instead of `byteLength`. An entry whose coverage is missing or malformed is
+ignored. A recipe retains at most 4096 brush samples in
 aggregate.
 
 Without a DCP profile, recipes with range selections use `cameraRaw` version 2;

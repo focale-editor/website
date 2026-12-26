@@ -2,6 +2,128 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "version": "0.0.27",
+      "date": "2026-12-25",
+      "changes": [
+        {
+          "kind": "FEAT",
+          "description": "Added Paste at Center of View in both editors."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added Save All across photo and vector tabs."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added a preference to start exports beside the source document."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added direct saving for SVG, SVGZ, PDF and animated GIF, APNG and WebP files."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added password-protected PDF files and Windows and Apple icons."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Added texture, clarity, dehaze and detected subject and sky masks to local adjustments."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Detected external changes and offered undoable reloading."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Enabled exporting beside the source document by default."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Matched commands by their current keyboard shortcut."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Remembered successful export settings and destinations across sessions."
+        },
+        {
+          "kind": "FEAT",
+          "description": "Restored saved tabs and their framing on startup."
+        },
+        {
+          "kind": "FIX",
+          "description": "Checked files before the initial focus event and tested mixed workflows."
+        },
+        {
+          "kind": "FIX",
+          "description": "Detected subject and sky masks from a preview at the full mask resolution."
+        },
+        {
+          "kind": "FIX",
+          "description": "Forward shortcut releases intercepted by native file choosers."
+        },
+        {
+          "kind": "FIX",
+          "description": "Read Linux variable font instances and single-stop gradient opacity."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Enabled riverpod_lint and read notifier state through methods and scoped launch overrides."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Integrated PhotoMetadata and the updated image codecs from pub.dev."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Integrated nine shared Focale packages from pub.dev."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Moved shared providers and commands out of the application layer and split the vector command catalogue."
+        },
+        {
+          "kind": "REFACTOR",
+          "description": "Moved shared types to the modules that own them and limited mutual dependencies with a test."
+        },
+        {
+          "kind": "PERF",
+          "description": "Avoid redundant widget builds when committing vector strokes."
+        },
+        {
+          "kind": "PERF",
+          "description": "Loaded interface languages on demand and versioned the compiled application with its deferred modules."
+        },
+        {
+          "kind": "PERF",
+          "description": "Moved Linux update downloads and staging off the UI isolate."
+        },
+        {
+          "kind": "PERF",
+          "description": "Ran neural networks on the graphics card with WebGPU on Linux and Windows, with a processor fallback."
+        },
+        {
+          "kind": "PERF",
+          "description": "Reduced raster memory use and sped up vector editing."
+        },
+        {
+          "kind": "PERF",
+          "description": "Reuse compact vector contours across output tiles."
+        },
+        {
+          "kind": "PERF",
+          "description": "Sped up raster editing and vector navigation."
+        },
+        {
+          "kind": "PERF",
+          "description": "Stored the binary resources of vector checkpoints once per session."
+        },
+        {
+          "kind": "STYLE",
+          "description": "Resolved every analyzer info and excluded local artifacts from analysis."
+        }
+      ]
+    },
+    {
       "version": "0.0.26",
       "date": "2026-12-11",
       "changes": [
