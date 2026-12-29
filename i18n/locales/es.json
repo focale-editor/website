@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Abrir Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Abrir Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "Un editor avanzado",
@@ -472,7 +476,8 @@
               "Prueba de impresión y verificación muestra las planchas CMYK y de tintas planas, y señala fuentes ausentes, incrustaciones restringidas e imágenes de baja resolución. Con un perfil de salida CMYK se puede exportar un PDF de impresión, incluido PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "¿Quiere imprimir su PDF como folleto? Focale Booklet ordena las páginas para imprimirlas a doble cara y plegarlas, directamente en su navegador."
       },
       "shortcuts": {
         "title": "Atajos de teclado",

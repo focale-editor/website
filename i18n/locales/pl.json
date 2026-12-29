@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Otwórz Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Otwórz Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "Zaawansowane narzędzia edycji",
@@ -472,7 +476,8 @@
               "Podgląd i kontrola przed drukiem pokazują wyciągi CMYK i kolorów dodatkowych oraz wskazują brakujące fonty, ograniczenia ich osadzania i obrazy o niskiej rozdzielczości. Po wybraniu wyjściowego profilu CMYK możesz wyeksportować PDF do druku, także w standardzie PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Chcesz wydrukować PDF jako broszurę? Focale Booklet ułoży strony do druku dwustronnego i składania, bezpośrednio w przeglądarce."
       },
       "shortcuts": {
         "title": "Skróty klawiszowe",

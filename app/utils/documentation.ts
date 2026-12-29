@@ -1,3 +1,4 @@
+import type { OnlineTool } from './productLinks'
 import type { EditorScreenshot } from './screenshotGallery'
 import { nativeFormatExamples } from './documentationExamples'
 
@@ -68,8 +69,8 @@ interface DocumentationExtras {
   code?: Record<string, string>
   images?: Record<string, EditorScreenshot['id']>
   references?: string[]
-  /** Section followed by a link to the online converter, and its conversion page. */
-  converter?: { section: string, conversion?: string }
+  /** Section followed by a link to an online tool, or to one of its pages. */
+  onlineTool?: { name: OnlineTool, section: string, page?: string }
   related?: DocumentationArticleId[]
   schema?: DocumentationSchema
 }
@@ -77,7 +78,7 @@ interface DocumentationExtras {
 export const documentationExtras: Partial<Record<DocumentationArticleId, DocumentationExtras>> = {
   gettingStarted: { images: { workspace: 'editor' }, related: ['userGuide', 'layersAndBlendModes', 'nonDestructiveEditing', 'faq'] },
   userGuide: { images: { adjustments: 'curves' }, related: ['layersAndBlendModes', 'selectionsAndMasks', 'fixExposureAndColor', 'removeObjects'] },
-  vectorGuide: { related: ['vectorFormat', 'resourceCollection', 'vectorizeImage', 'exportForWeb'] },
+  vectorGuide: { onlineTool: { name: 'booklet', section: 'export' }, related: ['vectorFormat', 'resourceCollection', 'vectorizeImage', 'exportForWeb'] },
   troubleshooting: { related: ['faq', 'platforms', 'formats'] },
   faq: { schema: 'faq', related: ['gettingStarted', 'platforms', 'openPsdFiles', 'troubleshooting'] },
   removeBackground: { schema: 'howTo', related: ['selectionsAndMasks', 'exportForWeb', 'removeObjects'] },
@@ -88,16 +89,16 @@ export const documentationExtras: Partial<Record<DocumentationArticleId, Documen
   blackAndWhite: { schema: 'howTo', related: ['fixExposureAndColor', 'colorModesAndBitDepth', 'nonDestructiveEditing'] },
   editRawPhotos: { schema: 'howTo', related: ['fixExposureAndColor', 'panoramaAndHdr', 'colorModesAndBitDepth'] },
   panoramaAndHdr: { schema: 'howTo', related: ['editRawPhotos', 'selectionsAndMasks', 'exportForWeb'] },
-  vectorizeImage: { schema: 'howTo', converter: { section: 'when', conversion: 'png-to-svg' }, related: ['vectorGuide', 'exportForWeb', 'formats'] },
-  exportForWeb: { schema: 'howTo', converter: { section: 'format', conversion: 'png-to-webp' }, related: ['resizeImage', 'batchProcessing', 'formats'] },
-  openPsdFiles: { schema: 'howTo', converter: { section: 'export', conversion: 'psd-to-png' }, related: ['formats', 'layersAndBlendModes', 'nonDestructiveEditing'] },
+  vectorizeImage: { schema: 'howTo', onlineTool: { name: 'converter', section: 'when', page: 'png-to-svg' }, related: ['vectorGuide', 'exportForWeb', 'formats'] },
+  exportForWeb: { schema: 'howTo', onlineTool: { name: 'converter', section: 'format', page: 'png-to-webp' }, related: ['resizeImage', 'batchProcessing', 'formats'] },
+  openPsdFiles: { schema: 'howTo', onlineTool: { name: 'converter', section: 'export', page: 'psd-to-png' }, related: ['formats', 'layersAndBlendModes', 'nonDestructiveEditing'] },
   batchProcessing: { schema: 'howTo', related: ['exportForWeb', 'resizeImage', 'presetFormats'] },
   layersAndBlendModes: { related: ['selectionsAndMasks', 'nonDestructiveEditing', 'userGuide'] },
   selectionsAndMasks: { related: ['removeBackground', 'layersAndBlendModes', 'nonDestructiveEditing'] },
   nonDestructiveEditing: { related: ['layersAndBlendModes', 'fixExposureAndColor', 'selectionsAndMasks'] },
   colorModesAndBitDepth: { related: ['editRawPhotos', 'blackAndWhite', 'formats'] },
   platforms: { code: { linux: './install.sh' } },
-  formats: { converter: { section: 'choose' } },
+  formats: { onlineTool: { name: 'converter', section: 'choose' } },
   projectFormat: {
     code: {
       structure: 'project.focale\n├── manifest.json\n├── preview.png\n├── profiles/document.icc\n├── profiles/raster/….icc\n├── raster/….png | .fcraster | .fctiles\n├── masks/….png | .fctiles\n├── channels/….png | .fctiles\n├── objects/raster/N.fcraster\n├── placed/….bin\n├── placed_documents/….focale\n└── patterns/….fptile',

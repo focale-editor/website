@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { type DocumentationArticleId, documentationExtras } from '~/utils/documentation'
-import { focaleConvertUrl } from '~/utils/productLinks'
+import { onlineToolUrl } from '~/utils/productLinks'
 import { editorScreenshots } from '~/utils/screenshotGallery'
 
 const props = defineProps<{ article: DocumentationArticleId }>()
@@ -201,20 +201,20 @@ function captureFor(section: string) {
         <figcaption>{{ t('docs.screenshotNote') }}</figcaption>
       </figure>
       <aside
-        v-if="extras?.converter?.section === id"
+        v-if="extras?.onlineTool?.section === id"
         class="article-tip"
       >
         <Icon
-          name="lucide:arrow-right-left"
+          :name="extras.onlineTool.name === 'booklet' ? 'lucide:book-open' : 'lucide:arrow-right-left'"
           aria-hidden="true"
         />
         <p>
-          {{ t(`${prefix}.converter`) }}
+          {{ t(`${prefix}.${extras.onlineTool.name}`) }}
           <a
-            :href="focaleConvertUrl(locale, extras.converter.conversion)"
+            :href="onlineToolUrl(extras.onlineTool.name, locale, extras.onlineTool.page)"
             target="_blank"
             rel="noopener"
-          >{{ t('converter.action') }}</a>
+          >{{ t(`${extras.onlineTool.name}.action`) }}</a>
         </p>
       </aside>
     </section>

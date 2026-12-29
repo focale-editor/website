@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Aprire Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Aprire Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "Un editor avanzato",
@@ -472,7 +476,8 @@
               "Prova di stampa e verifica preliminare mostra le lastre CMYK e spot e segnala font mancanti, incorporamenti limitati e immagini a bassa risoluzione. Con un profilo di uscita CMYK è possibile esportare un PDF di stampa, anche PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Vuole stampare il PDF come libretto? Focale Booklet dispone le pagine per la stampa fronte-retro e la piegatura, direttamente nel browser."
       },
       "shortcuts": {
         "title": "Scorciatoie da tastiera",

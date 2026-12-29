@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "打开 Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "打开 Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "专业图像编辑工具",
@@ -472,7 +476,8 @@
               "“打印校样与印前检查”可显示 CMYK 和专色印版，并报告缺失字体、嵌入限制和低分辨率图像。使用 CMYK 输出配置文件，可导出用于印刷的 PDF，包括 PDF/X-4。"
             ]
           }
-        }
+        },
+        "booklet": "想把 PDF 打印成小册子？Focale Booklet 可直接在浏览器中重新排列页面，便于双面打印和折叠。"
       },
       "shortcuts": {
         "title": "键盘快捷键",

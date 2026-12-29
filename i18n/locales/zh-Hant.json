@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "開啟 Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "開啟 Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "專業影像編輯工具",
@@ -472,7 +476,8 @@
               "「列印校樣與印前檢查」可顯示 CMYK 和專色印版，並報告缺失字型、嵌入限制和低解析度影像。使用 CMYK 輸出設定檔，可匯出用於印刷的 PDF，包括 PDF/X-4。"
             ]
           }
-        }
+        },
+        "booklet": "想把 PDF 列印成小冊子？Focale Booklet 可直接在瀏覽器中重新排列頁面，方便雙面列印和摺疊。"
       },
       "shortcuts": {
         "title": "鍵盤快速鍵",

@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Ouvrir Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Ouvrir Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "Un éditeur avancé",
@@ -472,7 +476,8 @@
               "Épreuve d’impression et préflight affiche les plaques CMJN et d’accompagnement et signale les polices manquantes, les incorporations restreintes et les images de faible résolution. Avec un profil de sortie CMJN, exportez un PDF d’impression, y compris en PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Vous voulez imprimer votre PDF sous forme de livret ? Focale Booklet dispose les pages pour l’impression recto verso et le pliage, directement dans votre navigateur."
       },
       "shortcuts": {
         "title": "Raccourcis clavier",

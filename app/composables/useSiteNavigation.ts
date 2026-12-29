@@ -1,4 +1,4 @@
-import { FOCALE_WEB_URL, focaleConvertUrl } from '~/utils/productLinks'
+import { FOCALE_WEB_URL, onlineToolUrl } from '~/utils/productLinks'
 
 /** A single entry of the header or footer navigation. */
 export interface NavigationLink {
@@ -44,7 +44,8 @@ export function useSiteNavigation() {
       links: [
         { label: 'footer.desktop', to: home('#downloads') },
         { label: 'webEdition.name', to: FOCALE_WEB_URL, external: true },
-        { label: 'converter.name', to: focaleConvertUrl(locale.value), external: true },
+        { label: 'converter.name', to: onlineToolUrl('converter', locale.value), external: true },
+        { label: 'booklet.name', to: onlineToolUrl('booklet', locale.value), external: true },
       ],
     },
     {
@@ -60,13 +61,14 @@ export function useSiteNavigation() {
       ],
     },
     {
-      // The editor itself is closed for now; what is open is the site, the
-      // converter, the organisation and the Dart packages the editor is built on.
+      // The editor itself is closed for now; what is open is the site, the online
+      // tools, the organisation and the Dart packages the editor is built on.
       titleKey: 'footer.sections.openSource',
       links: [
         { label: 'github.com/focale-editor', to: 'https://github.com/focale-editor', external: true, raw: true },
         { label: 'github.com/focale-editor/website', to: config.repositoryUrl, external: true, raw: true },
         { label: 'github.com/focale-editor/convert', to: 'https://github.com/focale-editor/convert', external: true, raw: true },
+        { label: 'github.com/focale-editor/booklet', to: 'https://github.com/focale-editor/booklet', external: true, raw: true },
         { label: 'pub.dev/publishers/focale-editor.app', to: config.packagesUrl, external: true, raw: true },
       ],
     },

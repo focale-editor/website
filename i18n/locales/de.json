@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Focale Convert öffnen"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Focale Booklet öffnen"
+  },
   "principles": {
     "advanced": {
       "title": "Ein fortgeschrittener Editor",
@@ -472,7 +476,8 @@
               "Druckproof und Preflight zeigt CMYK- und Volltonfarbauszüge und meldet fehlende Schriften, eingeschränkte Einbettung und Bilder mit geringer Auflösung. Mit einem CMYK-Ausgabeprofil lässt sich ein Druck-PDF exportieren, auch als PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Möchten Sie Ihre PDF als Broschüre drucken? Focale Booklet ordnet die Seiten direkt in Ihrem Browser für den beidseitigen Druck und das Falten an."
       },
       "shortcuts": {
         "title": "Tastenkürzel",

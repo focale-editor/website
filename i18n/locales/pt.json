@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Abrir Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Abrir Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "Um editor avançado",
@@ -472,7 +476,8 @@
               "Prova de impressão e pré-verificação mostra as chapas CMYK e spot e aponta fontes ausentes, incorporações restritas e imagens de baixa resolução. Com um perfil de saída CMYK, é possível exportar um PDF de impressão, inclusive PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Quer imprimir seu PDF como livreto? O Focale Booklet organiza as páginas para impressão frente e verso e dobra, direto no seu navegador."
       },
       "shortcuts": {
         "title": "Atalhos de teclado",

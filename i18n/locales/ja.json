@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Focale Convert を開く"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Focale Booklet を開く"
+  },
   "principles": {
     "advanced": {
       "title": "本格的な編集ツール",
@@ -472,7 +476,8 @@
               "「印刷プルーフとプリフライト」では CMYK 版と特色版を表示し、不足しているフォント、埋め込みの制限、低解像度の画像を確認できます。CMYK 出力プロファイルを使用すると、PDF/X-4 を含む印刷用 PDF を書き出せます。"
             ]
           }
-        }
+        },
+        "booklet": "PDF を小冊子として印刷したい場合は、Focale Booklet をお使いください。両面印刷して折れるように、ブラウザー上でページを並べ替えられます。"
       },
       "shortcuts": {
         "title": "キーボードショートカット",

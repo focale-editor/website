@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Open Focale Convert"
   },
+  "booklet": {
+    "name": "Focale Booklet",
+    "action": "Open Focale Booklet"
+  },
   "principles": {
     "advanced": {
       "title": "An advanced editor",
@@ -472,7 +476,8 @@
               "Print proof and preflight shows CMYK and spot plates and reports missing fonts, restricted embedding and low-resolution images. With a CMYK output profile, export a print PDF, including PDF/X-4."
             ]
           }
-        }
+        },
+        "booklet": "Want to print your PDF as a booklet? Focale Booklet arranges its pages for double-sided printing and folding, right in your browser."
       },
       "shortcuts": {
         "title": "Keyboard shortcuts",
