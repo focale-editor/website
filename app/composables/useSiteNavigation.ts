@@ -1,4 +1,4 @@
-import { FOCALE_WEB_URL } from '~/utils/productLinks'
+import { FOCALE_WEB_URL, focaleConvertUrl } from '~/utils/productLinks'
 
 /** A single entry of the header or footer navigation. */
 export interface NavigationLink {
@@ -27,6 +27,7 @@ export interface NavigationSection {
  */
 export function useSiteNavigation() {
   const { public: config } = useRuntimeConfig()
+  const { locale } = useI18n()
   const localePath = useLocalePath()
   const home = (hash: string) => localePath('index') + hash
 
@@ -39,11 +40,18 @@ export function useSiteNavigation() {
 
   const footerSections = computed<NavigationSection[]>(() => [
     {
-      titleKey: 'footer.sections.product',
+      titleKey: 'footer.sections.products',
+      links: [
+        { label: 'footer.desktop', to: home('#downloads') },
+        { label: 'webEdition.name', to: FOCALE_WEB_URL, external: true },
+        { label: 'converter.name', to: focaleConvertUrl(locale.value), external: true },
+      ],
+    },
+    {
+      titleKey: 'footer.sections.explore',
       links: [
         { label: 'nav.features', to: home('#features') },
         { label: 'nav.preview', to: home('#preview') },
-        { label: 'webEdition.name', to: FOCALE_WEB_URL, external: true },
         { label: 'docs.title', to: localePath('/docs') },
         { label: 'nav.faq', to: localePath('/docs/faq') },
         { label: 'changelog.title', to: localePath('/changelog') },
@@ -53,11 +61,12 @@ export function useSiteNavigation() {
     },
     {
       // The editor itself is closed for now; what is open is the site, the
-      // organisation and the Dart packages the editor is built on.
+      // converter, the organisation and the Dart packages the editor is built on.
       titleKey: 'footer.sections.openSource',
       links: [
         { label: 'github.com/focale-editor', to: 'https://github.com/focale-editor', external: true, raw: true },
         { label: 'github.com/focale-editor/website', to: config.repositoryUrl, external: true, raw: true },
+        { label: 'github.com/focale-editor/convert', to: 'https://github.com/focale-editor/convert', external: true, raw: true },
         { label: 'pub.dev/publishers/focale-editor.app', to: config.packagesUrl, external: true, raw: true },
       ],
     },

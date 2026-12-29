@@ -36,6 +36,10 @@
     "saveHint": "保存或导出作品即可下载副本。可用功能因浏览器而异。",
     "discover": "了解网页版"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "打开 Focale Convert"
+  },
   "principles": {
     "advanced": {
       "title": "专业图像编辑工具",
@@ -206,9 +210,11 @@
     "copyright": "版权所有 © {year} Hugo Delaunay。保留所有权利。",
     "madeIn": "源自欧洲",
     "sections": {
-      "product": "产品",
+      "products": "产品",
+      "explore": "网站导航",
       "openSource": "开源"
-    }
+    },
+    "desktop": "Focale 桌面版"
   },
   "social": {
     "title": "关注项目动态",
@@ -795,7 +801,8 @@
               "PNG 和 JPEG 为日常导出提供元数据和 sRGB 配置文件选项，并非所有栅格编码器均支持元数据。如需保留可编辑的颜色信息，请优先使用 .focale。"
             ]
           }
-        }
+        },
+        "converter": "如果只想更改图片格式，请使用 Focale Convert。它可在浏览器中读取 HEIC、AVIF、JPEG XL、PSD 等格式，无需上传文件。"
       },
       "projectFormat": {
         "title": ".focale 项目格式",
@@ -2628,7 +2635,8 @@
               "保存为 .fvector 项目，或导出 SVG、PDF 供网页、印刷或其他软件使用。"
             ]
           }
-        }
+        },
+        "converter": "对于简单的黑色标志，Focale Convert 可直接在浏览器中生成 SVG。"
       },
       "exportForWeb": {
         "title": "导出网页图像",
@@ -2693,7 +2701,8 @@
               "使用“文件 → 导出 → 导出所选资源…”可将选定图层、组或画板分别导出为文件。使用“文件 → 导出 → 存储为 Web 所用格式…”则可导出网页设计中的切片。"
             ]
           }
-        }
+        },
+        "converter": "只需转换一张图片？Focale Convert 可直接在浏览器中导出 WebP，并可调节质量。"
       },
       "openPsdFiles": {
         "title": "无需 Photoshop 即可打开和编辑 PSD 文件",
@@ -2728,7 +2737,8 @@
               "选择“文件 → 导出 → 导出为…”，再选择 PSD 或 PSB，即可与 Photoshop 用户分享分层文件。也可打开和导出 GIMP 的 XCF 文件。"
             ]
           }
-        }
+        },
+        "converter": "只需要一张合并后的图片？Focale Convert 可在浏览器中利用文件内保存的合并图像，将 PSD 转换为 PNG。"
       },
       "batchProcessing": {
         "title": "批量编辑照片",

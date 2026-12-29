@@ -68,6 +68,8 @@ interface DocumentationExtras {
   code?: Record<string, string>
   images?: Record<string, EditorScreenshot['id']>
   references?: string[]
+  /** Section followed by a link to the online converter, and its conversion page. */
+  converter?: { section: string, conversion?: string }
   related?: DocumentationArticleId[]
   schema?: DocumentationSchema
 }
@@ -86,15 +88,16 @@ export const documentationExtras: Partial<Record<DocumentationArticleId, Documen
   blackAndWhite: { schema: 'howTo', related: ['fixExposureAndColor', 'colorModesAndBitDepth', 'nonDestructiveEditing'] },
   editRawPhotos: { schema: 'howTo', related: ['fixExposureAndColor', 'panoramaAndHdr', 'colorModesAndBitDepth'] },
   panoramaAndHdr: { schema: 'howTo', related: ['editRawPhotos', 'selectionsAndMasks', 'exportForWeb'] },
-  vectorizeImage: { schema: 'howTo', related: ['vectorGuide', 'exportForWeb', 'formats'] },
-  exportForWeb: { schema: 'howTo', related: ['resizeImage', 'batchProcessing', 'formats'] },
-  openPsdFiles: { schema: 'howTo', related: ['formats', 'layersAndBlendModes', 'nonDestructiveEditing'] },
+  vectorizeImage: { schema: 'howTo', converter: { section: 'when', conversion: 'png-to-svg' }, related: ['vectorGuide', 'exportForWeb', 'formats'] },
+  exportForWeb: { schema: 'howTo', converter: { section: 'format', conversion: 'png-to-webp' }, related: ['resizeImage', 'batchProcessing', 'formats'] },
+  openPsdFiles: { schema: 'howTo', converter: { section: 'export', conversion: 'psd-to-png' }, related: ['formats', 'layersAndBlendModes', 'nonDestructiveEditing'] },
   batchProcessing: { schema: 'howTo', related: ['exportForWeb', 'resizeImage', 'presetFormats'] },
   layersAndBlendModes: { related: ['selectionsAndMasks', 'nonDestructiveEditing', 'userGuide'] },
   selectionsAndMasks: { related: ['removeBackground', 'layersAndBlendModes', 'nonDestructiveEditing'] },
   nonDestructiveEditing: { related: ['layersAndBlendModes', 'fixExposureAndColor', 'selectionsAndMasks'] },
   colorModesAndBitDepth: { related: ['editRawPhotos', 'blackAndWhite', 'formats'] },
   platforms: { code: { linux: './install.sh' } },
+  formats: { converter: { section: 'choose' } },
   projectFormat: {
     code: {
       structure: 'project.focale\n├── manifest.json\n├── preview.png\n├── profiles/document.icc\n├── profiles/raster/….icc\n├── raster/….png | .fcraster | .fctiles\n├── masks/….png | .fctiles\n├── channels/….png | .fctiles\n├── objects/raster/N.fcraster\n├── placed/….bin\n├── placed_documents/….focale\n└── patterns/….fptile',

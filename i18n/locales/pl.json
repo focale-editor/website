@@ -36,6 +36,10 @@
     "saveHint": "Zapisz lub wyeksportuj dokument, aby pobrać jego kopię. Dostępne funkcje zależą od przeglądarki.",
     "discover": "Poznaj wersję przeglądarkową"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "Otwórz Focale Convert"
+  },
   "principles": {
     "advanced": {
       "title": "Zaawansowane narzędzia edycji",
@@ -206,9 +210,11 @@
     "copyright": "Copyright © {year} Hugo Delaunay. Wszelkie prawa zastrzeżone.",
     "madeIn": "Stworzone w Europie",
     "sections": {
-      "product": "Produkt",
+      "products": "Produkty",
+      "explore": "Odkryj",
       "openSource": "Otwarty kod źródłowy"
-    }
+    },
+    "desktop": "Focale na komputer"
   },
   "social": {
     "title": "Obserwuj projekt",
@@ -795,7 +801,8 @@
               "Przy eksporcie do PNG i JPEG możesz wybrać opcje metadanych i profilu sRGB. Poszczególne kodery obrazów rastrowych różnią się obsługą metadanych. Aby zachować możliwość edycji danych kolorystycznych, użyj .focale."
             ]
           }
-        }
+        },
+        "converter": "Jeśli chcesz zmienić tylko format obrazu, użyj Focale Convert. Odczytuje w przeglądarce pliki HEIC, AVIF, JPEG XL, PSD i inne, bez wysyłania ich na serwer."
       },
       "projectFormat": {
         "title": "Format projektu .focale",
@@ -2628,7 +2635,8 @@
               "Zapisz projekt .fvector lub wyeksportuj SVG lub PDF do sieci, druku lub innego oprogramowania."
             ]
           }
-        }
+        },
+        "converter": "Proste czarne logo zamienisz na SVG bezpośrednio w przeglądarce za pomocą Focale Convert."
       },
       "exportForWeb": {
         "title": "Eksport obrazów do internetu",
@@ -2693,7 +2701,8 @@
               "Polecenie Plik → Eksportuj → Eksportuj zaznaczone zasoby… zapisuje wybrane warstwy, grupy lub obszary robocze jako osobne pliki. Aby wyeksportować plasterki projektu strony internetowej, wybierz Plik → Eksportuj → Zapisz dla internetu…."
             ]
           }
-        }
+        },
+        "converter": "Chcesz przekonwertować tylko jeden obraz? Focale Convert zapisze go w formacie WebP z wybraną jakością, bezpośrednio w przeglądarce."
       },
       "openPsdFiles": {
         "title": "Otwieranie i edycja plików PSD bez programu Photoshop",
@@ -2728,7 +2737,8 @@
               "Aby udostępnić dokument z warstwami osobie korzystającej z programu Photoshop, wybierz Plik → Eksportuj → Eksportuj jako… i wskaż PSD lub PSB. Możesz też otwierać i eksportować pliki XCF programu GIMP."
             ]
           }
-        }
+        },
+        "converter": "Wystarczy Ci spłaszczony obraz? Focale Convert zamieni plik PSD na PNG w przeglądarce, korzystając ze scalonego obrazu zapisanego w pliku."
       },
       "batchProcessing": {
         "title": "Wsadowa edycja wielu zdjęć",

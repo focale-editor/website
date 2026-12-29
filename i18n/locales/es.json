@@ -36,6 +36,10 @@
     "saveHint": "Guarde o exporte sus creaciones para descargar una copia. Las funciones disponibles dependen del navegador.",
     "discover": "Descubrir la versión web"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "Abrir Focale Convert"
+  },
   "principles": {
     "advanced": {
       "title": "Un editor avanzado",
@@ -206,9 +210,11 @@
     "copyright": "Copyright © {year} Hugo Delaunay, todos los derechos reservados.",
     "madeIn": "Made in Europe",
     "sections": {
-      "product": "Producto",
+      "products": "Productos",
+      "explore": "Explorar",
       "openSource": "Código abierto"
-    }
+    },
+    "desktop": "Focale para escritorio"
   },
   "social": {
     "title": "Seguir el proyecto",
@@ -795,7 +801,8 @@
               "PNG y JPEG ofrecen opciones de metadatos y perfil sRGB. No todos los códecs las ofrecen. Use .focale para conservar información de color editable."
             ]
           }
-        }
+        },
+        "converter": "Para cambiar solo el formato de una imagen, use Focale Convert. Lee HEIC, AVIF, JPEG XL, PSD y otros formatos en su navegador, sin enviar sus archivos a un servidor."
       },
       "projectFormat": {
         "title": "Formato de proyecto .focale",
@@ -2628,7 +2635,8 @@
               "Guarde un proyecto .fvector o exporte a SVG o PDF para la web, la impresión u otros programas."
             ]
           }
-        }
+        },
+        "converter": "Para un logotipo negro sencillo, Focale Convert crea un SVG directamente en su navegador."
       },
       "exportForWeb": {
         "title": "Exportar imágenes para la web",
@@ -2693,7 +2701,8 @@
               "Archivo → Exportar → Exportar recursos seleccionados… exporta las capas, grupos o mesas de trabajo elegidos como archivos separados. Archivo → Exportar → Guardar para web… exporta los sectores de un diseño web."
             ]
           }
-        }
+        },
+        "converter": "¿Solo necesita convertir una imagen? Focale Convert exporta a WebP con calidad ajustable, directamente en su navegador."
       },
       "openPsdFiles": {
         "title": "Abrir y editar archivos PSD sin Photoshop",
@@ -2728,7 +2737,8 @@
               "Elija Archivo → Exportar → Exportar como… y seleccione PSD o PSB para compartir un archivo con capas con alguien que use Photoshop. Los archivos de GIMP (XCF) también se pueden abrir y exportar."
             ]
           }
-        }
+        },
+        "converter": "¿Le basta con una imagen acoplada? Focale Convert transforma un PSD en PNG en su navegador, a partir de la imagen combinada guardada en el archivo."
       },
       "batchProcessing": {
         "title": "Editar muchas fotos por lotes",

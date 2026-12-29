@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { type DocumentationArticleId, documentationExtras } from '~/utils/documentation'
+import { focaleConvertUrl } from '~/utils/productLinks'
 import { editorScreenshots } from '~/utils/screenshotGallery'
 
 const props = defineProps<{ article: DocumentationArticleId }>()
@@ -199,6 +200,23 @@ function captureFor(section: string) {
         >
         <figcaption>{{ t('docs.screenshotNote') }}</figcaption>
       </figure>
+      <aside
+        v-if="extras?.converter?.section === id"
+        class="article-tip"
+      >
+        <Icon
+          name="lucide:arrow-right-left"
+          aria-hidden="true"
+        />
+        <p>
+          {{ t(`${prefix}.converter`) }}
+          <a
+            :href="focaleConvertUrl(locale, extras.converter.conversion)"
+            target="_blank"
+            rel="noopener"
+          >{{ t('converter.action') }}</a>
+        </p>
+      </aside>
     </section>
 
     <section

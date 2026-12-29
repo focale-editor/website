@@ -97,8 +97,8 @@ const year = new Date().getFullYear()
   display: grid;
   gap: 2.5rem;
 
-  @include from($breakpoint-md) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr);
+  @include from($breakpoint-lg) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr);
   }
 }
 
@@ -122,7 +122,7 @@ const year = new Date().getFullYear()
   gap: 2rem;
 
   @include from($breakpoint-sm) {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.7fr);
   }
 }
 

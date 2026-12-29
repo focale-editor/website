@@ -36,6 +36,10 @@
     "saveHint": "儲存或匯出作品即可下載副本。可用功能因瀏覽器而異。",
     "discover": "瞭解網頁版"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "開啟 Focale Convert"
+  },
   "principles": {
     "advanced": {
       "title": "專業影像編輯工具",
@@ -206,9 +210,11 @@
     "copyright": "著作權所有 © {year} Hugo Delaunay。保留一切權利。",
     "madeIn": "來源自歐洲",
     "sections": {
-      "product": "產品",
+      "products": "產品",
+      "explore": "網站導覽",
       "openSource": "開放原始碼"
-    }
+    },
+    "desktop": "Focale 桌面版"
   },
   "social": {
     "title": "關注專案動態",
@@ -795,7 +801,8 @@
               "PNG 和 JPEG 為日常匯出提供中繼資料和 sRGB 設定檔選項，並非所有點陣編碼器均支援中繼資料。如需保留可編輯的顏色資訊，請優先使用 .focale。"
             ]
           }
-        }
+        },
+        "converter": "如果只想變更圖片格式，請使用 Focale Convert。它可在瀏覽器中讀取 HEIC、AVIF、JPEG XL、PSD 等格式，無需上傳檔案。"
       },
       "projectFormat": {
         "title": ".focale 專案格式",
@@ -2628,7 +2635,8 @@
               "另存新檔 .fvector 專案，或匯出 SVG、PDF 供網頁、印刷或其他軟體使用。"
             ]
           }
-        }
+        },
+        "converter": "對於簡單的黑色標誌，Focale Convert 可直接在瀏覽器中產生 SVG。"
       },
       "exportForWeb": {
         "title": "匯出網頁影像",
@@ -2693,7 +2701,8 @@
               "使用「檔案 → 匯出 → 匯出所選資源…」可將選取圖層、組或工作區域分別匯出為檔案。使用「檔案 → 匯出 → 儲存為 Web 所用格式…」則可匯出網頁設計中的切片。"
             ]
           }
-        }
+        },
+        "converter": "只需轉換一張圖片？Focale Convert 可直接在瀏覽器中匯出 WebP，並可調整品質。"
       },
       "openPsdFiles": {
         "title": "無需 Photoshop 即可開啟和編輯 PSD 檔案",
@@ -2728,7 +2737,8 @@
               "選取「檔案 → 匯出 → 匯出為…」，再選取 PSD 或 PSB，即可與 Photoshop 使用者分享分層檔案。也可開啟和匯出 GIMP 的 XCF 檔案。"
             ]
           }
-        }
+        },
+        "converter": "只需要一張合併後的圖片？Focale Convert 可在瀏覽器中利用檔案內儲存的合併影像，將 PSD 轉換為 PNG。"
       },
       "batchProcessing": {
         "title": "批次編輯相片",

@@ -36,6 +36,10 @@
     "saveHint": "作業内容を保存または書き出すと、ファイルがダウンロードされます。利用できる機能はブラウザーによって異なります。",
     "discover": "Web 版を詳しく見る"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "Focale Convert を開く"
+  },
   "principles": {
     "advanced": {
       "title": "本格的な編集ツール",
@@ -206,9 +210,11 @@
     "copyright": "Copyright © {year} Hugo Delaunay. All rights reserved.",
     "madeIn": "ヨーロッパで開発",
     "sections": {
-      "product": "製品",
+      "products": "製品",
+      "explore": "サイト案内",
       "openSource": "オープンソース"
-    }
+    },
+    "desktop": "Focale デスクトップ版"
   },
   "social": {
     "title": "プロジェクトをフォロー",
@@ -795,7 +801,8 @@
               "PNG と JPEG では、通常の書き出しに使うメタデータと sRGB プロファイルのオプションを指定できます。すべてのラスターエンコーダーがメタデータに対応するわけではありません。色の情報を編集可能なまま残したい場合は .focale で保存してください。"
             ]
           }
-        }
+        },
+        "converter": "画像の形式だけを変えたい場合は、Focale Convert をお使いください。HEIC、AVIF、JPEG XL、PSD などのファイルを、アップロードせずにブラウザー上で変換できます。"
       },
       "projectFormat": {
         "title": ".focale プロジェクト形式",
@@ -2628,7 +2635,8 @@
               ".fvector プロジェクトを保存するか、Web、印刷、他のソフトウェア向けに SVG または PDF を書き出します。"
             ]
           }
-        }
+        },
+        "converter": "シンプルな黒のロゴなら、Focale Convert を使ってブラウザー上で直接 SVG に変換できます。"
       },
       "exportForWeb": {
         "title": "Web 用に画像を書き出す",
@@ -2693,7 +2701,8 @@
               "「ファイル」→「書き出し」→「選択した素材を書き出し…」で、選んだレイヤー、グループ、アートボードを個別のファイルに書き出せます。「ファイル」→「書き出し」→「Web 用に保存…」では Web デザインのスライスを書き出せます。"
             ]
           }
-        }
+        },
+        "converter": "画像を 1 枚だけ変換したい場合は、Focale Convert が便利です。画質を調整しながら、ブラウザー上で WebP に書き出せます。"
       },
       "openPsdFiles": {
         "title": "Photoshop を使わずに PSD を開いて編集する",
@@ -2728,7 +2737,8 @@
               "「ファイル」→「書き出し」→「書き出し形式…」で PSD または PSB を選ぶと、Photoshop のユーザーにレイヤー付きのファイルを渡せます。GIMP の XCF ファイルも読み込み・書き出しできます。"
             ]
           }
-        }
+        },
+        "converter": "統合された画像だけが必要な場合は、Focale Convert をお使いください。PSD に保存された統合画像を、ブラウザー上で PNG に変換できます。"
       },
       "batchProcessing": {
         "title": "複数の写真をまとめて編集する",

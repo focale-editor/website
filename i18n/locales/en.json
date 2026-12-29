@@ -36,6 +36,10 @@
     "saveHint": "Save or export your work to download a copy. Capabilities vary by browser.",
     "discover": "Discover the web version"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "Open Focale Convert"
+  },
   "principles": {
     "advanced": {
       "title": "An advanced editor",
@@ -206,9 +210,11 @@
     "copyright": "Copyright © {year} Hugo Delaunay, all rights reserved.",
     "madeIn": "Made in Europe",
     "sections": {
-      "product": "Product",
+      "products": "Products",
+      "explore": "Explore",
       "openSource": "Open source"
-    }
+    },
+    "desktop": "Focale for desktop"
   },
   "social": {
     "title": "Follow the project",
@@ -795,7 +801,8 @@
               "PNG and JPEG offer daily-export metadata and sRGB profile options. Metadata support is not universal across raster encoders. Prefer .focale when retaining editable colour information matters."
             ]
           }
-        }
+        },
+        "converter": "To change only the format of an image, use Focale Convert. It reads HEIC, AVIF, JPEG XL, PSD and more in your browser, without uploading your files."
       },
       "projectFormat": {
         "title": "The .focale project format",
@@ -2628,7 +2635,8 @@
               "Save a .fvector project, or export SVG or PDF for the web, print or other software."
             ]
           }
-        }
+        },
+        "converter": "For a simple black logo, Focale Convert creates an SVG directly in your browser."
       },
       "exportForWeb": {
         "title": "Export images for the web",
@@ -2693,7 +2701,8 @@
               "File → Export → Export selected assets… exports chosen layers, groups or artboards as separate files. File → Export → Save for web… exports slices of a web design."
             ]
           }
-        }
+        },
+        "converter": "Need to convert a single image? Focale Convert exports WebP with adjustable quality, right in your browser."
       },
       "openPsdFiles": {
         "title": "Open and edit PSD files without Photoshop",
@@ -2728,7 +2737,8 @@
               "Choose File → Export → Export as… and select PSD or PSB to share a layered file with someone who uses Photoshop. GIMP files (XCF) can be opened and exported too."
             ]
           }
-        }
+        },
+        "converter": "Only need a flat image? Focale Convert turns a PSD into a PNG in your browser, using the merged image saved in the file."
       },
       "batchProcessing": {
         "title": "Batch edit many photos",

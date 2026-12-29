@@ -36,6 +36,10 @@
     "saveHint": "Speichern oder exportieren Sie Ihre Arbeit, um eine Kopie herunterzuladen. Die Möglichkeiten hängen vom Browser ab.",
     "discover": "Die Webversion entdecken"
   },
+  "converter": {
+    "name": "Focale Convert",
+    "action": "Focale Convert öffnen"
+  },
   "principles": {
     "advanced": {
       "title": "Ein fortgeschrittener Editor",
@@ -206,9 +210,11 @@
     "copyright": "Copyright © {year} Hugo Delaunay, alle Rechte vorbehalten.",
     "madeIn": "Made in Europe",
     "sections": {
-      "product": "Produkt",
+      "products": "Produkte",
+      "explore": "Entdecken",
       "openSource": "Open Source"
-    }
+    },
+    "desktop": "Focale für den Desktop"
   },
   "social": {
     "title": "Dem Projekt folgen",
@@ -795,7 +801,8 @@
               "PNG und JPEG bieten Metadaten und sRGB-Profiloptionen. Nicht jeder Codec unterstützt sie. Nutzen Sie .focale für editierbare Farbinformationen."
             ]
           }
-        }
+        },
+        "converter": "Wenn Sie nur das Format eines Bildes ändern möchten, nutzen Sie Focale Convert. Es liest HEIC, AVIF, JPEG XL, PSD und weitere Formate in Ihrem Browser, ohne Ihre Dateien hochzuladen."
       },
       "projectFormat": {
         "title": "Das Projektformat .focale",
@@ -2628,7 +2635,8 @@
               "Speichern Sie ein .fvector-Projekt oder exportieren Sie SVG bzw. PDF für Web, Druck oder andere Programme."
             ]
           }
-        }
+        },
+        "converter": "Für ein einfaches schwarzes Logo erstellt Focale Convert direkt in Ihrem Browser eine SVG."
       },
       "exportForWeb": {
         "title": "Bilder für das Web exportieren",
@@ -2693,7 +2701,8 @@
               "Datei → Exportieren → Ausgewählte Elemente exportieren… exportiert die gewählten Ebenen, Gruppen oder Zeichenflächen als einzelne Dateien. Datei → Exportieren → Für Web speichern… exportiert die Slices eines Webentwurfs."
             ]
           }
-        }
+        },
+        "converter": "Nur ein einzelnes Bild umwandeln? Focale Convert exportiert WebP mit einstellbarer Qualität direkt in Ihrem Browser."
       },
       "openPsdFiles": {
         "title": "PSD-Dateien ohne Photoshop öffnen und bearbeiten",
@@ -2728,7 +2737,8 @@
               "Wählen Sie Datei → Exportieren → Exportieren als… und PSD oder PSB, um eine Datei mit Ebenen an jemanden weiterzugeben, der Photoshop nutzt. GIMP-Dateien (XCF) lassen sich ebenfalls öffnen und exportieren."
             ]
           }
-        }
+        },
+        "converter": "Ein reduziertes Bild genügt? Focale Convert wandelt eine PSD in Ihrem Browser in PNG um und nutzt dafür das in der Datei gespeicherte zusammengefügte Bild."
       },
       "batchProcessing": {
         "title": "Viele Fotos stapelweise bearbeiten",
