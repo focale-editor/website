@@ -1,0 +1,41 @@
+@use 'tokens' as t;
+
+@mixin mark {
+  .focale-logo {
+    display: inline-grid;
+    flex: none;
+    place-items: center;
+    width: var(--focale-logo-plate-size);
+    height: var(--focale-logo-plate-size);
+  }
+
+  .focale-logo-plated {
+    background: t.$brand-navy;
+    border-radius: calc(var(--focale-logo-plate-size) * 160 / 1024);
+  }
+
+  .focale-logo-ring {
+    grid-area: 1 / 1;
+    width: var(--focale-logo-artwork-size);
+    height: var(--focale-logo-artwork-size);
+  }
+
+  .focale-logo-animated .focale-logo-ring {
+    @media (prefers-reduced-motion: no-preference) {
+      animation: focale-logo-spin 120s linear infinite;
+    }
+  }
+
+  .focale-logo-letter {
+    z-index: 1;
+    grid-area: 1 / 1;
+    width: var(--focale-logo-letter-size);
+    height: var(--focale-logo-letter-size);
+  }
+
+  @keyframes focale-logo-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+}

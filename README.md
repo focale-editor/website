@@ -109,6 +109,7 @@ app/
 ├── pages/        one route per file
 └── theme/        the OpenVue preset, aligned with the editor's palette
 i18n/locales/     one JSON file per language
+packages/focale-web-theme/   shared Sass sources for the site and Focale Convert
 public/           favicon.ico, apple-touch-icon, og-image, CNAME
 ```
 

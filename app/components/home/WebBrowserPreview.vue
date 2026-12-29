@@ -1,5 +1,4 @@
 <script setup lang="ts">
-
 const preview = useTemplateRef('preview')
 const clipPrefix = useId()
 useWebDrawingAnimation(preview)

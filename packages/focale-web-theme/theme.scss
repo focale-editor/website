@@ -1,0 +1,5 @@
+// Standalone entry point for consumers that use the website's CSS variables and logo.
+@use 'root';
+@use 'logo';
+
+@include logo.mark;

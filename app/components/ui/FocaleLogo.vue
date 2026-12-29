@@ -48,41 +48,7 @@ const letterSize = computed(() => `${size * (plate ? 0.425 : 0.5)}px`)
 </template>
 
 <style scoped lang="scss">
-.focale-logo {
-  display: inline-grid;
-  flex: none;
-  place-items: center;
-  width: var(--focale-logo-plate-size);
-  height: var(--focale-logo-plate-size);
-}
+@use '../../../packages/focale-web-theme/logo';
 
-.focale-logo-plated {
-  background: $brand-navy;
-  border-radius: calc(var(--focale-logo-plate-size) * 160 / 1024);
-}
-
-.focale-logo-ring {
-  grid-area: 1 / 1;
-  width: var(--focale-logo-artwork-size);
-  height: var(--focale-logo-artwork-size);
-}
-
-.focale-logo-animated .focale-logo-ring {
-  @include motion-safe {
-    animation: focale-logo-spin 120s linear infinite;
-  }
-}
-
-.focale-logo-letter {
-  z-index: 1;
-  grid-area: 1 / 1;
-  width: var(--focale-logo-letter-size);
-  height: var(--focale-logo-letter-size);
-}
-
-@keyframes focale-logo-spin {
-  to {
-    transform: rotate(360deg);
-  }
-}
+@include logo.mark;
 </style>
