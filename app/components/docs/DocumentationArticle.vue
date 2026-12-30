@@ -1,11 +1,17 @@
 <script setup lang="ts">
 import { type DocumentationArticleId, documentationExtras } from '~/utils/documentation'
-import { onlineToolUrl } from '~/utils/productLinks'
+import { type OnlineTool, onlineToolUrl } from '~/utils/productLinks'
 import { editorScreenshots } from '~/utils/screenshotGallery'
 
 const props = defineProps<{ article: DocumentationArticleId }>()
 const { t, tm, rt, locale } = useI18n()
 type Message = Parameters<typeof rt>[0]
+
+const onlineToolIcons: Record<OnlineTool, string> = {
+  converter: 'lucide:arrow-right-left',
+  compressor: 'lucide:file-down',
+  booklet: 'lucide:book-open',
+}
 
 interface ArticleSection {
   title: Message
@@ -205,7 +211,7 @@ function captureFor(section: string) {
         class="article-tip"
       >
         <Icon
-          :name="extras.onlineTool.name === 'booklet' ? 'lucide:book-open' : 'lucide:arrow-right-left'"
+          :name="onlineToolIcons[extras.onlineTool.name]"
           aria-hidden="true"
         />
         <p>

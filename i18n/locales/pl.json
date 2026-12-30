@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Otwórz Focale Convert"
   },
+  "compressor": {
+    "name": "Focale Compress",
+    "action": "Otwórz Focale Compress"
+  },
   "booklet": {
     "name": "Focale Booklet",
     "action": "Otwórz Focale Booklet"
@@ -2449,7 +2453,8 @@
               "W menu Plik → Eksportuj → Eksportuj jako… dodaj wpisy w polu Rozmiary wyjściowe, na przykład 1x i 2x z przyrostkiem nazwy pliku. Aby zmienić rozmiar całego folderu ze zdjęciami, zobacz Przetwarzanie wsadowe. Pobierz"
             ]
           }
-        }
+        },
+        "compressor": "Chcesz tylko zmniejszyć rozmiar pliku? Focale Compress skompresuje obrazy JPEG, PNG, WebP i AVIF bezpośrednio w przeglądarce i pozwoli porównać efekt."
       },
       "fixExposureAndColor": {
         "title": "Korekta ekspozycji i kolorów",

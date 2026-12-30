@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "打开 Focale Convert"
   },
+  "compressor": {
+    "name": "Focale Compress",
+    "action": "打开 Focale Compress"
+  },
   "booklet": {
     "name": "Focale Booklet",
     "action": "打开 Focale Booklet"
@@ -2449,7 +2453,8 @@
               "在“文件 → 导出 → 导出为…”的“输出尺寸”下添加多个条目，例如 1x 和 2x，并设置文件名后缀。若要调整整个文件夹中照片的尺寸，请参阅《批处理》。"
             ]
           }
-        }
+        },
+        "compressor": "只想减小文件大小？Focale Compress 可直接在浏览器中压缩 JPEG、PNG、WebP 和 AVIF 图片，并对比压缩效果。"
       },
       "fixExposureAndColor": {
         "title": "校正曝光和颜色",

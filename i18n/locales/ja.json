@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Focale Convert を開く"
   },
+  "compressor": {
+    "name": "Focale Compress",
+    "action": "Focale Compress を開く"
+  },
   "booklet": {
     "name": "Focale Booklet",
     "action": "Focale Booklet を開く"
@@ -2449,7 +2453,8 @@
               "「ファイル」→「書き出し」→「書き出し形式…」の「出力サイズ」に、たとえば 1 倍と 2 倍を追加し、ファイル名の接尾辞を指定します。フォルダー内の写真をまとめてリサイズする方法は「バッチ処理」をご覧ください。"
             ]
           }
-        }
+        },
+        "compressor": "ファイルサイズだけを小さくしたい場合は、Focale Compress をお使いください。JPEG、PNG、WebP、AVIF の画像をブラウザー上で圧縮し、圧縮前後を比較できます。"
       },
       "fixExposureAndColor": {
         "title": "露出と色を整える",

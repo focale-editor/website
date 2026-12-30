@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Ouvrir Focale Convert"
   },
+  "compressor": {
+    "name": "Focale Compress",
+    "action": "Ouvrir Focale Compress"
+  },
   "booklet": {
     "name": "Focale Booklet",
     "action": "Ouvrir Focale Booklet"
@@ -2449,7 +2453,8 @@
               "Dans Fichier → Exporter → Exporter sous…, ajoutez des entrées sous Tailles de sortie, par exemple 1x et 2x avec un suffixe de nom de fichier. Pour redimensionner tout un dossier de photos, voir Traiter des photos par lots."
             ]
           }
-        }
+        },
+        "compressor": "Vous voulez seulement un fichier plus léger ? Focale Compress allège les images JPEG, PNG, WebP et AVIF directement dans votre navigateur et vous permet de comparer le résultat."
       },
       "fixExposureAndColor": {
         "title": "Corriger l’exposition et les couleurs",

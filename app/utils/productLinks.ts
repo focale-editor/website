@@ -4,6 +4,7 @@ export const FOCALE_WEB_URL = 'https://web.focale-editor.app'
 /** Public origins of the online tools, keyed by their translation namespace. */
 const onlineTools = {
   converter: 'https://convert.focale-editor.app',
+  compressor: 'https://compress.focale-editor.app',
   booklet: 'https://booklet.focale-editor.app',
 } as const
 

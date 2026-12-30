@@ -45,6 +45,7 @@ export function useSiteNavigation() {
         { label: 'footer.desktop', to: home('#downloads') },
         { label: 'webEdition.name', to: FOCALE_WEB_URL, external: true },
         { label: 'converter.name', to: onlineToolUrl('converter', locale.value), external: true },
+        { label: 'compressor.name', to: onlineToolUrl('compressor', locale.value), external: true },
         { label: 'booklet.name', to: onlineToolUrl('booklet', locale.value), external: true },
       ],
     },
@@ -67,8 +68,7 @@ export function useSiteNavigation() {
       links: [
         { label: 'github.com/focale-editor', to: 'https://github.com/focale-editor', external: true, raw: true },
         { label: 'github.com/focale-editor/website', to: config.repositoryUrl, external: true, raw: true },
-        { label: 'github.com/focale-editor/convert', to: 'https://github.com/focale-editor/convert', external: true, raw: true },
-        { label: 'github.com/focale-editor/booklet', to: 'https://github.com/focale-editor/booklet', external: true, raw: true },
+        { label: 'github.com/focale-editor/tools', to: 'https://github.com/focale-editor/tools', external: true, raw: true },
         { label: 'pub.dev/publishers/focale-editor.app', to: config.packagesUrl, external: true, raw: true },
       ],
     },

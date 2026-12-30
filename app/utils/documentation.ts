@@ -84,7 +84,7 @@ export const documentationExtras: Partial<Record<DocumentationArticleId, Documen
   removeBackground: { schema: 'howTo', related: ['selectionsAndMasks', 'exportForWeb', 'removeObjects'] },
   removeObjects: { schema: 'howTo', related: ['removeBackground', 'nonDestructiveEditing', 'selectionsAndMasks'] },
   cropAndStraighten: { schema: 'howTo', related: ['resizeImage', 'removeObjects', 'exportForWeb'] },
-  resizeImage: { schema: 'howTo', related: ['cropAndStraighten', 'exportForWeb', 'batchProcessing'] },
+  resizeImage: { schema: 'howTo', onlineTool: { name: 'compressor', section: 'resize' }, related: ['cropAndStraighten', 'exportForWeb', 'batchProcessing'] },
   fixExposureAndColor: { schema: 'howTo', images: { curves: 'curves' }, related: ['nonDestructiveEditing', 'blackAndWhite', 'editRawPhotos'] },
   blackAndWhite: { schema: 'howTo', related: ['fixExposureAndColor', 'colorModesAndBitDepth', 'nonDestructiveEditing'] },
   editRawPhotos: { schema: 'howTo', related: ['fixExposureAndColor', 'panoramaAndHdr', 'colorModesAndBitDepth'] },

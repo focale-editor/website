@@ -40,6 +40,10 @@
     "name": "Focale Convert",
     "action": "Focale Convert öffnen"
   },
+  "compressor": {
+    "name": "Focale Compress",
+    "action": "Focale Compress öffnen"
+  },
   "booklet": {
     "name": "Focale Booklet",
     "action": "Focale Booklet öffnen"
@@ -2449,7 +2453,8 @@
               "Fügen Sie in Datei → Exportieren → Exportieren als… unter Ausgabegrößen Einträge hinzu, zum Beispiel 1x und 2x mit einem Dateinamensuffix. Um einen ganzen Ordner mit Fotos zu verkleinern, siehe Viele Fotos stapelweise bearbeiten."
             ]
           }
-        }
+        },
+        "compressor": "Soll nur die Datei kleiner werden? Focale Compress verkleinert JPEG-, PNG-, WebP- und AVIF-Dateien direkt in Ihrem Browser und lässt Sie das Ergebnis vergleichen."
       },
       "fixExposureAndColor": {
         "title": "Belichtung und Farben korrigieren",
